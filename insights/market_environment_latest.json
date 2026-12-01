@@ -1,5 +1,5 @@
 {
-  "data_as_of": "2026-11-23",
+  "data_as_of": "2026-11-30",
   "definitions": {
     "monthly": {
       "directions": [
@@ -105,12 +105,12 @@
     }
   },
   "engine_version": "market_environment_engine_v4",
-  "generated_at": "2026-11-28T11:52:57Z",
+  "generated_at": "2026-11-30T23:45:49Z",
   "source": {
-    "build_fingerprint": "4c36d4b87f2124e66be3924fdf1f33720130690d0578c9fad25a100d60f83672",
+    "build_fingerprint": "62613d9ed4399145b48c00bf3853dea58564630041ce91b5cc3e11ddad85664e",
     "build_fingerprint_version": "capitalbench_insights_build_fingerprint_v2",
-    "capitalbench_generated_at": "2026-11-28T11:52:57Z",
-    "data_fingerprint": "8747abb221e6695e77ad92b581b3455f422e710c5cb189ac9b7289cd5d6bdfee",
+    "capitalbench_generated_at": "2026-11-30T23:45:49Z",
+    "data_fingerprint": "fdb6e136b6d7274a789ec1ca1fdbdb6c6512238c67e9d7ac5a0ecdc83bb7eb53",
     "data_fingerprint_version": "capitalbench_insights_data_fingerprint_v3",
     "input_version": "capitalbench_insights_input_v1",
     "type": "deterministic"
@@ -127,12 +127,12 @@
       "balanced_sample": {
         "categories": [
           {
-            "count": 17,
+            "count": 18,
             "key": "down",
             "label": "Down",
             "missing": 0,
             "range_label": "S&P < -1.0%",
-            "selected_count": 17
+            "selected_count": 18
           },
           {
             "count": 32,
@@ -140,7 +140,7 @@
             "label": "Flat",
             "missing": 0,
             "range_label": "-1.0% to +1.0%",
-            "selected_count": 17
+            "selected_count": 18
           },
           {
             "count": 31,
@@ -148,15 +148,15 @@
             "label": "Up",
             "missing": 0,
             "range_label": "S&P > +1.0%",
-            "selected_count": 17
+            "selected_count": 18
           }
         ],
         "leaderboard": [
           {
-            "average_alpha": 0.0015493144369203582,
-            "average_return": 0.013555859447726333,
-            "average_sp500_return": 0.012006545010805976,
-            "hit_rate": 0.5,
+            "average_alpha": 0.0023513623513918692,
+            "average_return": 0.014181840306723165,
+            "average_sp500_return": 0.011830477955331296,
+            "hit_rate": 0.5357142857142857,
             "maturity": "ready",
             "model_id": "anthropic-claude-fable-5",
             "model_label": "Claude Fable 5",
@@ -176,6 +176,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-08-21-1M",
               "CB-2026-08-20-1M",
               "CB-2026-07-31-1M",
@@ -187,19 +188,20 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 5.660031490057054,
+            "score": 5.966073288411571,
             "status": "forming",
-            "tests": 26,
-            "tests_included": 26,
-            "tests_required": 51
+            "tests": 28,
+            "tests_included": 28,
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.0009760891977940311,
-            "average_return": 0.010808898126098102,
-            "average_sp500_return": 0.011784987323892134,
-            "hit_rate": 0.37037037037037035,
+            "average_alpha": -0.0007237613029896175,
+            "average_return": 0.01090651008367964,
+            "average_sp500_return": 0.011630271386669258,
+            "hit_rate": 0.3793103448275862,
             "maturity": "ready",
             "model_id": "openai-gpt-5-6-sol",
             "model_label": "GPT-5.6 Sol",
@@ -220,6 +222,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-08-21-1M",
               "CB-2026-08-20-1M",
               "CB-2026-07-31-1M",
@@ -231,19 +234,20 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 4.5870433245681275,
+            "score": 4.657427368448582,
             "status": "forming",
-            "tests": 27,
-            "tests_included": 27,
-            "tests_required": 51
+            "tests": 29,
+            "tests_included": 29,
+            "tests_required": 54
           },
           {
-            "average_alpha": 0.002606230496908901,
-            "average_return": 0.010889888434080543,
-            "average_sp500_return": 0.008283657937171642,
-            "hit_rate": 0.38095238095238093,
+            "average_alpha": 0.0035577151817645864,
+            "average_return": 0.011950759927370037,
+            "average_sp500_return": 0.008393044745605451,
+            "hit_rate": 0.43478260869565216,
             "maturity": "ready",
             "model_id": "anthropic-claude-opus-4-8",
             "model_label": "Claude Opus 4.8",
@@ -260,6 +264,7 @@
               "CB-2026-05-28-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-07-31-1M",
               "CB-2026-07-30-1M",
               "CB-2026-07-29-1M",
@@ -269,19 +274,20 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 4.124934549429021,
+            "score": 4.6019717493587695,
             "status": "forming",
-            "tests": 21,
-            "tests_included": 21,
-            "tests_required": 51
+            "tests": 23,
+            "tests_included": 23,
+            "tests_required": 54
           },
           {
-            "average_alpha": 0.0004531788958600824,
-            "average_return": 0.009738167347436991,
-            "average_sp500_return": 0.009284988451576909,
-            "hit_rate": 0.55,
+            "average_alpha": 0.0006432495317407215,
+            "average_return": 0.009951566872643407,
+            "average_sp500_return": 0.009308317340902685,
+            "hit_rate": 0.5454545454545454,
             "maturity": "ready",
             "model_id": "openai-gpt-5-5",
             "model_label": "GPT-5.5",
@@ -297,6 +303,7 @@
               "CB-2026-05-24-1M",
               "CB-2026-05-10-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-07-31-1M",
               "CB-2026-07-30-1M",
               "CB-2026-07-29-1M",
@@ -306,19 +313,20 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 4.110544265850987,
+            "score": 4.237226468453398,
             "status": "forming",
-            "tests": 20,
-            "tests_included": 20,
-            "tests_required": 51
+            "tests": 22,
+            "tests_included": 22,
+            "tests_required": 54
           },
           {
-            "average_alpha": 0.0012545316779551483,
-            "average_return": 0.003952203751191244,
-            "average_sp500_return": 0.0026976720732360964,
-            "hit_rate": 0.40816326530612246,
+            "average_alpha": 0.002266969934116191,
+            "average_return": 0.005233031582290497,
+            "average_sp500_return": 0.002966061648174306,
+            "hit_rate": 0.43137254901960786,
             "maturity": "ready",
             "model_id": "xai-grok-4-3",
             "model_label": "Grok 4.3",
@@ -356,6 +364,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-09-15-1M",
               "CB-2026-09-13-1M",
               "CB-2026-09-11-1M",
@@ -372,19 +381,20 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 0.6849303585081964,
+            "score": 0.9298175287681142,
             "status": "forming",
-            "tests": 49,
-            "tests_included": 49,
-            "tests_required": 51
+            "tests": 51,
+            "tests_included": 51,
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.005218134970763557,
-            "average_return": 0.00444211474045855,
-            "average_sp500_return": 0.009660249711222106,
-            "hit_rate": 0.41935483870967744,
+            "average_alpha": -0.00554282400794958,
+            "average_return": 0.0035205265878778293,
+            "average_sp500_return": 0.00906335059582741,
+            "hit_rate": 0.40625,
             "maturity": "ready",
             "model_id": "anthropic-claude-opus-5",
             "model_label": "Claude Opus 5",
@@ -408,6 +418,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-09-15-1M",
               "CB-2026-09-13-1M",
               "CB-2026-09-11-1M",
@@ -422,22 +433,23 @@
               "CB-2026-07-27-1M",
               "CB-2026-07-24-1M"
             ],
-            "score": 0.6569002777983991,
+            "score": 0.5299842109353528,
             "status": "forming",
-            "tests": 31,
-            "tests_included": 31,
-            "tests_required": 51
+            "tests": 32,
+            "tests_included": 32,
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.0022724528484497756,
-            "average_return": 0.0014826222634283363,
-            "average_sp500_return": 0.003755075111878112,
-            "hit_rate": 0.4883720930232558,
+            "average_alpha": -0.0037395615515053624,
+            "average_return": -0.0009232874943274862,
+            "average_sp500_return": 0.0028162740571778763,
+            "hit_rate": 0.5,
             "maturity": "ready",
             "model_id": "xai-grok-4-5",
             "model_label": "Grok 4.5",
             "provider": "xai",
             "round_ids": [
+              "CB-2026-10-27-1M",
               "CB-2026-10-22-1M",
               "CB-2026-10-19-1M",
               "CB-2026-10-12-1M",
@@ -464,6 +476,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-09-15-1M",
               "CB-2026-09-13-1M",
               "CB-2026-09-11-1M",
@@ -480,24 +493,26 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": 0.23446709348191266,
+            "score": -0.1529877578505271,
             "status": "forming",
-            "tests": 43,
-            "tests_included": 43,
-            "tests_required": 51
+            "tests": 46,
+            "tests_included": 46,
+            "tests_required": 54
           },
           {
-            "average_alpha": 0.010123015723140026,
-            "average_return": 0.0003276139772444766,
-            "average_sp500_return": -0.009795401745895549,
-            "hit_rate": 0.4375,
+            "average_alpha": 0.003924286702212235,
+            "average_return": -0.008295081743859893,
+            "average_sp500_return": -0.012219368446072128,
+            "hit_rate": 0.4117647058823529,
             "maturity": "ready",
             "model_id": "openai-gpt-6-astra",
             "model_label": "GPT-6 Astra",
             "provider": "openai",
             "round_ids": [
+              "CB-2026-10-27-1M",
               "CB-2026-10-22-1M",
               "CB-2026-10-19-1M",
               "CB-2026-10-12-1M",
@@ -515,56 +530,50 @@
               "CB-2026-09-10-1M",
               "CB-2026-09-09-1M"
             ],
-            "score": 0.025166931903032125,
-            "status": "forming",
-            "tests": 16,
-            "tests_included": 16,
-            "tests_required": 51
-          },
-          {
-            "average_alpha": 0.0001041559311909128,
-            "average_return": -0.00876066409646771,
-            "average_sp500_return": -0.008864820027658623,
-            "hit_rate": 0.5294117647058824,
-            "maturity": "ready",
-            "model_id": "anthropic-claude-fable-5-1",
-            "model_label": "Claude Fable 5.1",
-            "provider": "anthropic",
-            "round_ids": [
-              "CB-2026-10-22-1M",
-              "CB-2026-10-19-1M",
-              "CB-2026-10-12-1M",
-              "CB-2026-10-10-1M",
-              "CB-2026-10-06-1M",
-              "CB-2026-10-04-1M",
-              "CB-2026-10-01-1M",
-              "CB-2026-09-28-1M",
-              "CB-2026-09-21-1M",
-              "CB-2026-09-16-1M",
-              "CB-2026-09-04-1M",
-              "CB-2026-09-03-1M",
-              "CB-2026-09-15-1M",
-              "CB-2026-09-13-1M",
-              "CB-2026-09-11-1M",
-              "CB-2026-09-10-1M",
-              "CB-2026-09-09-1M"
-            ],
-            "score": -0.7104329791011673,
+            "score": -0.6724631340314321,
             "status": "forming",
             "tests": 17,
             "tests_included": 17,
-            "tests_required": 51
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.0026249775664244713,
-            "average_return": -0.00808058602081014,
-            "average_sp500_return": -0.0054556084543856695,
-            "hit_rate": 0.22580645161290322,
+            "average_alpha": 0.006091469613995669,
+            "average_return": -0.0015926924335655467,
+            "average_sp500_return": -0.007684162047561216,
+            "hit_rate": 0.6,
+            "maturity": "ready",
+            "model_id": "anthropic-claude-opus-4-7",
+            "model_label": "Claude Opus 4.7",
+            "provider": "anthropic",
+            "round_ids": [
+              "CB-2026-06-29-1M",
+              "CB-2026-06-03-1M",
+              "CB-2026-06-02-1M",
+              "CB-2026-06-01-1M",
+              "CB-2026-05-29-1M",
+              "CB-2026-05-28-1M",
+              "CB-2026-05-24-1M",
+              "CB-2026-05-10-1M",
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
+            ],
+            "score": -0.9717318494974632,
+            "status": "forming",
+            "tests": 10,
+            "tests_included": 10,
+            "tests_required": 54
+          },
+          {
+            "average_alpha": -0.0025429470174737063,
+            "average_return": -0.009421906321687868,
+            "average_sp500_return": -0.006878959304214161,
+            "hit_rate": 0.21875,
             "maturity": "ready",
             "model_id": "xai-grok-4-6",
             "model_label": "Grok 4.6",
             "provider": "xai",
             "round_ids": [
+              "CB-2026-10-27-1M",
               "CB-2026-10-22-1M",
               "CB-2026-10-19-1M",
               "CB-2026-10-12-1M",
@@ -597,17 +606,52 @@
               "CB-2026-08-21-1M",
               "CB-2026-08-20-1M"
             ],
-            "score": -1.0544855472514463,
+            "score": -1.2616478958360275,
             "status": "forming",
-            "tests": 31,
-            "tests_included": 31,
-            "tests_required": 51
+            "tests": 32,
+            "tests_included": 32,
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.013123377164899145,
-            "average_return": -0.010425705091663049,
-            "average_sp500_return": 0.0026976720732360964,
-            "hit_rate": 0.3877551020408163,
+            "average_alpha": -0.006469199446669772,
+            "average_return": -0.017675020342174993,
+            "average_sp500_return": -0.011205820895505222,
+            "hit_rate": 0.5,
+            "maturity": "ready",
+            "model_id": "anthropic-claude-fable-5-1",
+            "model_label": "Claude Fable 5.1",
+            "provider": "anthropic",
+            "round_ids": [
+              "CB-2026-10-27-1M",
+              "CB-2026-10-22-1M",
+              "CB-2026-10-19-1M",
+              "CB-2026-10-12-1M",
+              "CB-2026-10-10-1M",
+              "CB-2026-10-06-1M",
+              "CB-2026-10-04-1M",
+              "CB-2026-10-01-1M",
+              "CB-2026-09-28-1M",
+              "CB-2026-09-21-1M",
+              "CB-2026-09-16-1M",
+              "CB-2026-09-04-1M",
+              "CB-2026-09-03-1M",
+              "CB-2026-09-15-1M",
+              "CB-2026-09-13-1M",
+              "CB-2026-09-11-1M",
+              "CB-2026-09-10-1M",
+              "CB-2026-09-09-1M"
+            ],
+            "score": -1.5074383865040795,
+            "status": "forming",
+            "tests": 18,
+            "tests_included": 18,
+            "tests_required": 54
+          },
+          {
+            "average_alpha": -0.011590922034382422,
+            "average_return": -0.008624860386208117,
+            "average_sp500_return": 0.002966061648174306,
+            "hit_rate": 0.4117647058823529,
             "maturity": "ready",
             "model_id": "google-gemini-3-1-pro",
             "model_label": "Gemini 3.1 Pro",
@@ -645,6 +689,7 @@
               "CB-2026-08-19-1M",
               "CB-2026-08-18-1M",
               "CB-2026-08-11-1M",
+              "CB-2026-08-07-1M",
               "CB-2026-09-15-1M",
               "CB-2026-09-13-1M",
               "CB-2026-09-11-1M",
@@ -661,24 +706,26 @@
               "CB-2026-07-23-1M",
               "CB-2026-07-22-1M",
               "CB-2026-07-21-1M",
-              "CB-2026-07-17-1M"
+              "CB-2026-07-17-1M",
+              "CB-2026-07-15-1M"
             ],
-            "score": -1.8068101686258324,
+            "score": -1.5324857578566113,
             "status": "forming",
-            "tests": 49,
-            "tests_included": 49,
-            "tests_required": 51
+            "tests": 51,
+            "tests_included": 51,
+            "tests_required": 54
           },
           {
-            "average_alpha": 0.012077183434158166,
-            "average_return": -0.02075269884849295,
-            "average_sp500_return": -0.032829882282651116,
-            "hit_rate": 0.375,
+            "average_alpha": 0.0001513433156258782,
+            "average_return": -0.034697756007719266,
+            "average_sp500_return": -0.03484909932334515,
+            "hit_rate": 0.3333333333333333,
             "maturity": "ready",
             "model_id": "anthropic-claude-opus-5-5",
             "model_label": "anthropic-claude-opus-5-5",
             "provider": "anthropic",
             "round_ids": [
+              "CB-2026-10-27-1M",
               "CB-2026-10-22-1M",
               "CB-2026-10-19-1M",
               "CB-2026-10-12-1M",
@@ -688,60 +735,36 @@
               "CB-2026-10-01-1M",
               "CB-2026-09-28-1M"
             ],
-            "score": -3.178958656029763,
-            "status": "forming",
-            "tests": 8,
-            "tests_included": 8,
-            "tests_required": 51
-          },
-          {
-            "average_alpha": 0.005673685077029765,
-            "average_return": -0.006033576581341488,
-            "average_sp500_return": -0.011707261658371252,
-            "hit_rate": 0.5555555555555556,
-            "maturity": "ready",
-            "model_id": "anthropic-claude-opus-4-7",
-            "model_label": "Claude Opus 4.7",
-            "provider": "anthropic",
-            "round_ids": [
-              "CB-2026-06-29-1M",
-              "CB-2026-06-03-1M",
-              "CB-2026-06-02-1M",
-              "CB-2026-06-01-1M",
-              "CB-2026-05-29-1M",
-              "CB-2026-05-28-1M",
-              "CB-2026-05-24-1M",
-              "CB-2026-05-10-1M",
-              "CB-2026-07-17-1M"
-            ],
-            "score": -3.6106448760701926,
+            "score": -5.821309251144935,
             "status": "forming",
             "tests": 9,
             "tests_included": 9,
-            "tests_required": 51
+            "tests_required": 54
           },
           {
-            "average_alpha": -0.07138836938702144,
-            "average_return": -0.12919338170851458,
-            "average_sp500_return": -0.057805012321493154,
+            "average_alpha": -0.08857149934461987,
+            "average_return": -0.14410911944191443,
+            "average_sp500_return": -0.05553762009729457,
             "hit_rate": 0.0,
-            "maturity": "forming",
+            "maturity": "ready",
             "model_id": "google-gemini-4-argon",
             "model_label": "google-gemini-4-argon",
             "provider": "google",
             "round_ids": [
+              "CB-2026-10-27-1M",
               "CB-2026-10-22-1M",
               "CB-2026-10-19-1M"
             ],
-            "score": -117.70904687714707,
+            "score": -119.61786002493118,
             "status": "forming",
-            "tests": 2,
-            "tests_included": 2,
-            "tests_required": 51
+            "tests": 3,
+            "tests_included": 3,
+            "tests_required": 54
           }
         ],
-        "sample_size": 17,
+        "sample_size": 18,
         "selected_round_ids": [
+          "CB-2026-10-27-1M",
           "CB-2026-10-22-1M",
           "CB-2026-10-19-1M",
           "CB-2026-10-12-1M",
@@ -776,6 +799,7 @@
           "CB-2026-08-19-1M",
           "CB-2026-08-18-1M",
           "CB-2026-08-11-1M",
+          "CB-2026-08-07-1M",
           "CB-2026-09-15-1M",
           "CB-2026-09-13-1M",
           "CB-2026-09-11-1M",
@@ -792,184 +816,159 @@
           "CB-2026-07-23-1M",
           "CB-2026-07-22-1M",
           "CB-2026-07-21-1M",
-          "CB-2026-07-17-1M"
+          "CB-2026-07-17-1M",
+          "CB-2026-07-15-1M"
         ],
         "status": "ready"
       },
       "confidence": {
-        "detail": "4 environments count now, including up and down environments.",
+        "detail": "5 environments count now, including up and down environments.",
         "label": "More balanced",
         "status": "ready"
       },
-      "data_as_of": "2026-11-23",
+      "data_as_of": "2026-11-30",
       "directions": [
         {
-          "average_sp500_return": -0.02672147578165455,
+          "average_sp500_return": -0.0280704402187236,
           "comparison": {
-            "cohort_id": "portfolio-v3-roster-0b6d5af936fa",
+            "cohort_id": "portfolio-v3-roster-5f7392bbcea6",
             "cohort_source": "frozen_roster",
-            "cohort_started_round_id": "CB-2026-10-04-1M",
+            "cohort_started_round_id": "CB-2026-10-19-1M",
             "confidence": "medium",
-            "eligible_model_count": 7,
+            "eligible_model_count": 6,
             "eligible_model_ids": [
               "anthropic-claude-fable-5-1",
               "anthropic-claude-opus-5-5",
-              "google-gemini-3-1-pro",
+              "google-gemini-4-argon",
               "openai-gpt-6-astra",
-              "xai-grok-4-3",
               "xai-grok-4-5",
               "xai-grok-4-6"
             ],
             "established_observation_threshold": 6,
-            "leader_ci_95_high": 0.0524116457140077,
-            "leader_ci_95_low": -0.030600076597374716,
-            "leader_margin": 0.0028821354974022176,
-            "leader_margin_ci_95_high": 0.02963289293555141,
-            "leader_margin_ci_95_low": -0.023868621940746976,
-            "leader_margin_standard_error": 0.013648345631708773,
-            "leader_model_id": "xai-grok-4-5",
-            "leader_standard_error": 0.02117645977331184,
-            "leave_one_out_stability": 0.5,
+            "leader_ci_95_high": -0.04522452102288757,
+            "leader_ci_95_low": -0.06585071917170157,
+            "leader_margin": 0.0317517925442108,
+            "leader_margin_ci_95_high": 0.09398530593086399,
+            "leader_margin_ci_95_low": -0.030481720842442384,
+            "leader_margin_standard_error": 0.03175179254421081,
+            "leader_model_id": "xai-grok-4-6",
+            "leader_standard_error": 0.005261785242044386,
+            "leave_one_out_stability": 1.0,
             "model_rows": [
               {
-                "average_alpha": 0.045708998189876324,
-                "average_return": 0.010905784558316492,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
-                "maturity": "ready",
-                "model_id": "xai-grok-4-5",
-                "model_label": "Grok 4.5",
-                "provider": "xai",
-                "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
-                ],
-                "score": 2.347925521658442,
-                "tests": 4
-              },
-              {
-                "average_alpha": 0.042826862692474106,
-                "average_return": 0.008023649060914274,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
-                "maturity": "ready",
-                "model_id": "google-gemini-3-1-pro",
-                "model_label": "Gemini 3.1 Pro",
-                "provider": "google",
-                "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
-                ],
-                "score": 1.7274255058142785,
-                "tests": 4
-              },
-              {
-                "average_alpha": 0.04187082260182239,
-                "average_return": 0.007067608970262561,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
-                "maturity": "ready",
-                "model_id": "openai-gpt-6-astra",
-                "model_label": "GPT-6 Astra",
-                "provider": "openai",
-                "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
-                ],
-                "score": 1.521597954704437,
-                "tests": 4
-              },
-              {
-                "average_alpha": 0.04134701815294618,
-                "average_return": 0.006543804521386349,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
+                "average_alpha": 0.0,
+                "average_return": -0.05553762009729457,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
                 "maturity": "ready",
                 "model_id": "xai-grok-4-6",
                 "model_label": "Grok 4.6",
                 "provider": "xai",
                 "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": 1.408827174454901,
-                "tests": 4
+                "score": -46.09903448611158,
+                "tests": 3
               },
               {
-                "average_alpha": 0.03363767067150086,
-                "average_return": -0.0011655429600589658,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.5,
-                "maturity": "ready",
-                "model_id": "xai-grok-4-3",
-                "model_label": "Grok 4.3",
-                "provider": "xai",
-                "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
-                ],
-                "score": -0.25093179201168975,
-                "tests": 4
-              },
-              {
-                "average_alpha": 0.024154366868316332,
-                "average_return": -0.0106488467632435,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
+                "average_alpha": -0.03175179254421081,
+                "average_return": -0.08728941264150537,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
                 "maturity": "ready",
                 "model_id": "anthropic-claude-opus-5-5",
                 "model_label": "anthropic-claude-opus-5-5",
                 "provider": "anthropic",
                 "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -2.2926089322553906,
-                "tests": 4
+                "score": -72.4546287108403,
+                "tests": 3
               },
               {
-                "average_alpha": 0.017342645686721114,
-                "average_return": -0.017460567944838717,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
+                "average_alpha": -0.04939180033450783,
+                "average_return": -0.10492942043180241,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
+                "maturity": "ready",
+                "model_id": "openai-gpt-6-astra",
+                "model_label": "GPT-6 Astra",
+                "provider": "openai",
+                "round_ids": [
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
+                ],
+                "score": -87.09672763469737,
+                "tests": 3
+              },
+              {
+                "average_alpha": -0.0854655656544413,
+                "average_return": -0.14100318575173587,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
                 "maturity": "ready",
                 "model_id": "anthropic-claude-fable-5-1",
                 "model_label": "Claude Fable 5.1",
                 "provider": "anthropic",
                 "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -3.7591163552809643,
-                "tests": 4
+                "score": -117.03977792410862,
+                "tests": 3
+              },
+              {
+                "average_alpha": -0.08796273295321504,
+                "average_return": -0.1435003530505096,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
+                "maturity": "ready",
+                "model_id": "xai-grok-4-5",
+                "model_label": "Grok 4.5",
+                "provider": "xai",
+                "round_ids": [
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
+                ],
+                "score": -119.11255312085078,
+                "tests": 3
+              },
+              {
+                "average_alpha": -0.08857149934461987,
+                "average_return": -0.14410911944191443,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
+                "maturity": "ready",
+                "model_id": "google-gemini-4-argon",
+                "model_label": "google-gemini-4-argon",
+                "provider": "google",
+                "round_ids": [
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
+                ],
+                "score": -119.61786002493118,
+                "tests": 3
               }
             ],
-            "round_count": 4,
+            "round_count": 3,
             "round_ids": [
-              "CB-2026-10-04-1M",
-              "CB-2026-10-06-1M",
-              "CB-2026-10-10-1M",
-              "CB-2026-10-12-1M"
+              "CB-2026-10-19-1M",
+              "CB-2026-10-22-1M",
+              "CB-2026-10-27-1M"
             ],
-            "runner_up_model_id": "google-gemini-3-1-pro",
+            "runner_up_model_id": "anthropic-claude-opus-5-5",
             "stability_threshold": 0.8,
             "status": "ready"
           },
-          "count": 17,
+          "count": 18,
           "key": "down",
           "label": "Down",
           "model_rows": [
@@ -1025,28 +1024,6 @@
               "tests": 8
             },
             {
-              "average_alpha": 0.02453610134307556,
-              "average_return": -0.011677633708426949,
-              "average_sp500_return": -0.03621373505150251,
-              "hit_rate": 0.5,
-              "maturity": "ready",
-              "model_id": "xai-grok-4-6",
-              "model_label": "Grok 4.6",
-              "provider": "xai",
-              "round_ids": [
-                "CB-2026-08-13-1M",
-                "CB-2026-08-15-1M",
-                "CB-2026-10-04-1M",
-                "CB-2026-10-06-1M",
-                "CB-2026-10-10-1M",
-                "CB-2026-10-12-1M",
-                "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
-              ],
-              "score": -3.450773977363501,
-              "tests": 8
-            },
-            {
               "average_alpha": 0.0040544727081830295,
               "average_return": -0.014128822709725423,
               "average_sp500_return": -0.018183295417908456,
@@ -1091,6 +1068,29 @@
               ],
               "score": -5.561622625981336,
               "tests": 15
+            },
+            {
+              "average_alpha": 0.021809867860511607,
+              "average_return": -0.016047100590701444,
+              "average_sp500_return": -0.03785696845121305,
+              "hit_rate": 0.4444444444444444,
+              "maturity": "ready",
+              "model_id": "xai-grok-4-6",
+              "model_label": "Grok 4.6",
+              "provider": "xai",
+              "round_ids": [
+                "CB-2026-08-13-1M",
+                "CB-2026-08-15-1M",
+                "CB-2026-10-04-1M",
+                "CB-2026-10-06-1M",
+                "CB-2026-10-10-1M",
+                "CB-2026-10-12-1M",
+                "CB-2026-10-19-1M",
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
+              ],
+              "score": -5.068998743555225,
+              "tests": 9
             },
             {
               "average_alpha": 0.0014521601139452901,
@@ -1139,26 +1139,6 @@
               "tests": 9
             },
             {
-              "average_alpha": 0.019093877839399746,
-              "average_return": -0.02337660202213786,
-              "average_sp500_return": -0.042470479861537604,
-              "hit_rate": 0.5,
-              "maturity": "ready",
-              "model_id": "openai-gpt-6-astra",
-              "model_label": "GPT-6 Astra",
-              "provider": "openai",
-              "round_ids": [
-                "CB-2026-10-04-1M",
-                "CB-2026-10-06-1M",
-                "CB-2026-10-10-1M",
-                "CB-2026-10-12-1M",
-                "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
-              ],
-              "score": -6.7515050939324155,
-              "tests": 6
-            },
-            {
               "average_alpha": -0.005430217365994919,
               "average_return": -0.023613512783903372,
               "average_sp500_return": -0.018183295417908456,
@@ -1193,10 +1173,10 @@
               "tests": 3
             },
             {
-              "average_alpha": 0.009173299631893658,
-              "average_return": -0.025201452081767564,
-              "average_sp500_return": -0.03437475171366122,
-              "hit_rate": 0.5555555555555556,
+              "average_alpha": -0.004318017056505639,
+              "average_return": -0.04035557716369048,
+              "average_sp500_return": -0.03603756010718484,
+              "hit_rate": 0.5,
               "maturity": "ready",
               "model_id": "xai-grok-4-5",
               "model_label": "Grok 4.5",
@@ -1210,16 +1190,38 @@
                 "CB-2026-10-10-1M",
                 "CB-2026-10-12-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -7.510769141635166,
-              "tests": 9
+              "score": -12.763688726221103,
+              "tests": 10
             },
             {
-              "average_alpha": 0.01610291124554422,
-              "average_return": -0.026367568615993386,
-              "average_sp500_return": -0.042470479861537604,
-              "hit_rate": 0.5,
+              "average_alpha": 0.002758269914823723,
+              "average_return": -0.04093111791633671,
+              "average_sp500_return": -0.043689387831160435,
+              "hit_rate": 0.42857142857142855,
+              "maturity": "ready",
+              "model_id": "openai-gpt-6-astra",
+              "model_label": "GPT-6 Astra",
+              "provider": "openai",
+              "round_ids": [
+                "CB-2026-10-04-1M",
+                "CB-2026-10-06-1M",
+                "CB-2026-10-10-1M",
+                "CB-2026-10-12-1M",
+                "CB-2026-10-19-1M",
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
+              ],
+              "score": -12.909885811188262,
+              "tests": 7
+            },
+            {
+              "average_alpha": 0.0001945842629475577,
+              "average_return": -0.04349480356821288,
+              "average_sp500_return": -0.043689387831160435,
+              "hit_rate": 0.42857142857142855,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
               "model_label": "anthropic-claude-opus-5-5",
@@ -1230,16 +1232,17 @@
                 "CB-2026-10-10-1M",
                 "CB-2026-10-12-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -7.615340059128546,
-              "tests": 6
+              "score": -13.718485495398038,
+              "tests": 7
             },
             {
-              "average_alpha": -0.011468312224356333,
-              "average_return": -0.05393879208589394,
-              "average_sp500_return": -0.042470479861537604,
-              "hit_rate": 0.5,
+              "average_alpha": -0.026718016316634202,
+              "average_return": -0.07040740414779463,
+              "average_sp500_return": -0.043689387831160435,
+              "hit_rate": 0.42857142857142855,
               "maturity": "ready",
               "model_id": "anthropic-claude-fable-5-1",
               "model_label": "Claude Fable 5.1",
@@ -1250,26 +1253,28 @@
                 "CB-2026-10-10-1M",
                 "CB-2026-10-12-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -15.578313271689522,
-              "tests": 6
+              "score": -22.206858597610513,
+              "tests": 7
             },
             {
-              "average_alpha": -0.07138836938702144,
-              "average_return": -0.12919338170851458,
-              "average_sp500_return": -0.057805012321493154,
+              "average_alpha": -0.08857149934461987,
+              "average_return": -0.14410911944191443,
+              "average_sp500_return": -0.05553762009729457,
               "hit_rate": 0.0,
-              "maturity": "forming",
+              "maturity": "ready",
               "model_id": "google-gemini-4-argon",
               "model_label": "google-gemini-4-argon",
               "provider": "google",
               "round_ids": [
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -117.70904687714707,
-              "tests": 2
+              "score": -119.61786002493118,
+              "tests": 3
             }
           ],
           "range_label": "S&P < -1.0%",
@@ -1290,7 +1295,8 @@
             "CB-2026-10-10-1M",
             "CB-2026-10-12-1M",
             "CB-2026-10-19-1M",
-            "CB-2026-10-22-1M"
+            "CB-2026-10-22-1M",
+            "CB-2026-10-27-1M"
           ],
           "status": "ready"
         },
@@ -2484,12 +2490,12 @@
       ],
       "environments": [
         {
-          "average_sp500_return": -0.04730916196988897,
+          "average_sp500_return": -0.04792477424972371,
           "comparison": {
             "cohort_id": "portfolio-v3-roster-5f7392bbcea6",
             "cohort_source": "frozen_roster",
             "cohort_started_round_id": "CB-2026-10-19-1M",
-            "confidence": "low",
+            "confidence": "medium",
             "eligible_model_count": 6,
             "eligible_model_ids": [
               "anthropic-claude-fable-5-1",
@@ -2500,123 +2506,130 @@
               "xai-grok-4-6"
             ],
             "established_observation_threshold": 6,
-            "leader_ci_95_high": -0.041685761009768174,
-            "leader_ci_95_low": -0.07392426363321813,
-            "leader_margin": 0.0,
-            "leader_margin_ci_95_high": 0.0,
-            "leader_margin_ci_95_low": 0.0,
-            "leader_margin_standard_error": 0.0,
+            "leader_ci_95_high": -0.04522452102288757,
+            "leader_ci_95_low": -0.06585071917170157,
+            "leader_margin": 0.0317517925442108,
+            "leader_margin_ci_95_high": 0.09398530593086399,
+            "leader_margin_ci_95_low": -0.030481720842442384,
+            "leader_margin_standard_error": 0.03175179254421081,
             "leader_model_id": "xai-grok-4-6",
-            "leader_standard_error": 0.008224107812104585,
-            "leave_one_out_stability": 0.5,
+            "leader_standard_error": 0.005261785242044386,
+            "leave_one_out_stability": 1.0,
             "model_rows": [
               {
                 "average_alpha": 0.0,
-                "average_return": -0.057805012321493154,
-                "average_sp500_return": -0.057805012321493154,
+                "average_return": -0.05553762009729457,
+                "average_sp500_return": -0.05553762009729457,
                 "hit_rate": 0.0,
-                "maturity": "forming",
+                "maturity": "ready",
                 "model_id": "xai-grok-4-6",
                 "model_label": "Grok 4.6",
                 "provider": "xai",
                 "round_ids": [
                   "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -52.66657482839361,
-                "tests": 2
+                "score": -46.09903448611158,
+                "tests": 3
               },
               {
-                "average_alpha": 0.0,
-                "average_return": -0.057805012321493154,
-                "average_sp500_return": -0.057805012321493154,
+                "average_alpha": -0.03175179254421081,
+                "average_return": -0.08728941264150537,
+                "average_sp500_return": -0.05553762009729457,
                 "hit_rate": 0.0,
-                "maturity": "forming",
+                "maturity": "ready",
                 "model_id": "anthropic-claude-opus-5-5",
                 "model_label": "anthropic-claude-opus-5-5",
                 "provider": "anthropic",
                 "round_ids": [
                   "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -52.66657482839361,
-                "tests": 2
+                "score": -72.4546287108403,
+                "tests": 3
               },
               {
-                "average_alpha": -0.026460011685445546,
-                "average_return": -0.0842650240069387,
-                "average_sp500_return": -0.057805012321493154,
+                "average_alpha": -0.04939180033450783,
+                "average_return": -0.10492942043180241,
+                "average_sp500_return": -0.05553762009729457,
                 "hit_rate": 0.0,
-                "maturity": "forming",
+                "maturity": "ready",
                 "model_id": "openai-gpt-6-astra",
                 "model_label": "GPT-6 Astra",
                 "provider": "openai",
                 "round_ids": [
                   "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -76.77448743709886,
-                "tests": 2
+                "score": -87.09672763469737,
+                "tests": 3
               },
               {
-                "average_alpha": -0.0690741658037729,
-                "average_return": -0.12687917812526606,
-                "average_sp500_return": -0.057805012321493154,
+                "average_alpha": -0.0854655656544413,
+                "average_return": -0.14100318575173587,
+                "average_sp500_return": -0.05553762009729457,
                 "hit_rate": 0.0,
-                "maturity": "forming",
-                "model_id": "xai-grok-4-5",
-                "model_label": "Grok 4.5",
-                "provider": "xai",
-                "round_ids": [
-                  "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
-                ],
-                "score": -115.60055885352327,
-                "tests": 2
-              },
-              {
-                "average_alpha": -0.06909022804651123,
-                "average_return": -0.12689524036800437,
-                "average_sp500_return": -0.057805012321493154,
-                "hit_rate": 0.0,
-                "maturity": "forming",
+                "maturity": "ready",
                 "model_id": "anthropic-claude-fable-5-1",
                 "model_label": "Claude Fable 5.1",
                 "provider": "anthropic",
                 "round_ids": [
                   "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -115.61519328183864,
-                "tests": 2
+                "score": -117.03977792410862,
+                "tests": 3
               },
               {
-                "average_alpha": -0.07138836938702144,
-                "average_return": -0.12919338170851458,
-                "average_sp500_return": -0.057805012321493154,
+                "average_alpha": -0.08796273295321504,
+                "average_return": -0.1435003530505096,
+                "average_sp500_return": -0.05553762009729457,
                 "hit_rate": 0.0,
-                "maturity": "forming",
+                "maturity": "ready",
+                "model_id": "xai-grok-4-5",
+                "model_label": "Grok 4.5",
+                "provider": "xai",
+                "round_ids": [
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
+                ],
+                "score": -119.11255312085078,
+                "tests": 3
+              },
+              {
+                "average_alpha": -0.08857149934461987,
+                "average_return": -0.14410911944191443,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
+                "maturity": "ready",
                 "model_id": "google-gemini-4-argon",
                 "model_label": "google-gemini-4-argon",
                 "provider": "google",
                 "round_ids": [
                   "CB-2026-10-19-1M",
-                  "CB-2026-10-22-1M"
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": -117.70904687714707,
-                "tests": 2
+                "score": -119.61786002493118,
+                "tests": 3
               }
             ],
-            "round_count": 2,
+            "round_count": 3,
             "round_ids": [
               "CB-2026-10-19-1M",
-              "CB-2026-10-22-1M"
+              "CB-2026-10-22-1M",
+              "CB-2026-10-27-1M"
             ],
             "runner_up_model_id": "anthropic-claude-opus-5-5",
             "stability_threshold": 0.8,
-            "status": "forming"
+            "status": "ready"
           },
-          "count": 5,
+          "count": 6,
           "direction": "down",
           "key": "sharp_down",
           "label": "Sharp Down",
@@ -2701,10 +2714,10 @@
               "tests": 1
             },
             {
-              "average_alpha": 0.03244827730377123,
-              "average_return": -0.01881919472181168,
-              "average_sp500_return": -0.051267472025582905,
-              "hit_rate": 0.5,
+              "average_alpha": 0.025958621843016984,
+              "average_return": -0.025255922907228823,
+              "average_sp500_return": -0.051214544750245804,
+              "hit_rate": 0.4,
               "maturity": "ready",
               "model_id": "xai-grok-4-6",
               "model_label": "Grok 4.6",
@@ -2713,16 +2726,17 @@
                 "CB-2026-10-06-1M",
                 "CB-2026-10-10-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -17.016155766689174,
-              "tests": 4
+              "score": -21.612310731337978,
+              "tests": 5
             },
             {
-              "average_alpha": 0.00812048701747712,
-              "average_return": -0.043146985008105786,
-              "average_sp500_return": -0.051267472025582905,
-              "hit_rate": 0.25,
+              "average_alpha": -0.01255468591254479,
+              "average_return": -0.06376923066279058,
+              "average_sp500_return": -0.051214544750245804,
+              "hit_rate": 0.2,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
               "model_label": "anthropic-claude-opus-5-5",
@@ -2731,16 +2745,17 @@
                 "CB-2026-10-06-1M",
                 "CB-2026-10-10-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -39.01313677943873,
-              "tests": 4
+              "score": -54.569394800778525,
+              "tests": 5
             },
             {
-              "average_alpha": 0.00210884967184379,
-              "average_return": -0.04915862235373911,
-              "average_sp500_return": -0.051267472025582905,
-              "hit_rate": 0.25,
+              "average_alpha": -0.01736399578905145,
+              "average_return": -0.06857854053929727,
+              "average_sp500_return": -0.051214544750245804,
+              "hit_rate": 0.2,
               "maturity": "ready",
               "model_id": "openai-gpt-6-astra",
               "model_label": "GPT-6 Astra",
@@ -2749,16 +2764,17 @@
                 "CB-2026-10-06-1M",
                 "CB-2026-10-10-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -44.44880812448207,
-              "tests": 4
+              "score": -58.684876932876925,
+              "tests": 5
             },
             {
-              "average_alpha": -0.01001990251203044,
-              "average_return": -0.06128737453761335,
-              "average_sp500_return": -0.051267472025582905,
-              "hit_rate": 0.5,
+              "average_alpha": -0.03316389546004421,
+              "average_return": -0.08437844021029002,
+              "average_sp500_return": -0.051214544750245804,
+              "hit_rate": 0.4,
               "maturity": "ready",
               "model_id": "xai-grok-4-5",
               "model_label": "Grok 4.5",
@@ -2767,16 +2783,17 @@
                 "CB-2026-10-06-1M",
                 "CB-2026-10-10-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -55.415522666054514,
-              "tests": 4
+              "score": -72.20536250245091,
+              "tests": 5
             },
             {
-              "average_alpha": -0.02287517742369689,
-              "average_return": -0.0741426494492798,
-              "average_sp500_return": -0.051267472025582905,
-              "hit_rate": 0.5,
+              "average_alpha": -0.0419433901130178,
+              "average_return": -0.0931579348632636,
+              "average_sp500_return": -0.051214544750245804,
+              "hit_rate": 0.4,
               "maturity": "ready",
               "model_id": "anthropic-claude-fable-5-1",
               "model_label": "Claude Fable 5.1",
@@ -2785,26 +2802,28 @@
                 "CB-2026-10-06-1M",
                 "CB-2026-10-10-1M",
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -67.0391528773407,
-              "tests": 4
+              "score": -79.71826025721384,
+              "tests": 5
             },
             {
-              "average_alpha": -0.07138836938702144,
-              "average_return": -0.12919338170851458,
-              "average_sp500_return": -0.057805012321493154,
+              "average_alpha": -0.08857149934461987,
+              "average_return": -0.14410911944191443,
+              "average_sp500_return": -0.05553762009729457,
               "hit_rate": 0.0,
-              "maturity": "forming",
+              "maturity": "ready",
               "model_id": "google-gemini-4-argon",
               "model_label": "google-gemini-4-argon",
               "provider": "google",
               "round_ids": [
                 "CB-2026-10-19-1M",
-                "CB-2026-10-22-1M"
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
-              "score": -117.70904687714707,
-              "tests": 2
+              "score": -119.61786002493118,
+              "tests": 3
             }
           ],
           "range_label": "S&P <= -3.0%",
@@ -2813,7 +2832,8 @@
             "CB-2026-10-06-1M",
             "CB-2026-10-10-1M",
             "CB-2026-10-19-1M",
-            "CB-2026-10-22-1M"
+            "CB-2026-10-22-1M",
+            "CB-2026-10-27-1M"
           ],
           "status": "ready"
         },
@@ -4750,130 +4770,24 @@
       ],
       "label": "Monthly",
       "raw_ready_environment_count": 5,
-      "ready_environment_count": 4,
+      "ready_environment_count": 5,
       "regime_leaderboard": [
-        {
-          "all_round_score": 0.6089553073561399,
-          "average_alpha": -0.006626840431070165,
-          "average_return": 0.0051059049313564135,
-          "average_sp500_return": 0.01181872233918658,
-          "environment_scores": [
-            {
-              "average_return": -0.016336613216054344,
-              "average_sp500_return": -0.016553395456641896,
-              "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
-              "maturity": "ready",
-              "score": -8.54367502516086,
-              "tests": 5
-            },
-            {
-              "average_return": -0.004348696663723893,
-              "average_sp500_return": 0.003137913534946265,
-              "comparison_confidence": "medium",
-              "key": "flat",
-              "label": "Flat",
-              "maturity": "ready",
-              "score": -0.23116405873556833,
-              "tests": 3
-            },
-            {
-              "average_return": 0.021870110935205984,
-              "average_sp500_return": 0.01929977794440827,
-              "comparison_confidence": "medium",
-              "key": "up",
-              "label": "Up",
-              "maturity": "ready",
-              "score": 1.0976707669670673,
-              "tests": 5
-            },
-            {
-              "average_return": 0.01923881866999791,
-              "average_sp500_return": 0.04139059333403368,
-              "comparison_confidence": "medium",
-              "key": "sharp_up",
-              "label": "Sharp Up",
-              "maturity": "ready",
-              "score": 6.700231733895863,
-              "tests": 5
-            }
-          ],
-          "hit_rate": 0.3333333333333333,
-          "model_id": "xai-grok-4-3",
-          "model_label": "Grok 4.3",
-          "provider": "xai",
-          "ready_environments_covered": 4,
-          "ready_environments_required": 4,
-          "regime_balanced_score": -0.24423414575837465,
-          "sp500_regime_score": 1.7233418919856505,
-          "status": "ready",
-          "tests_included": 18
-        },
-        {
-          "all_round_score": -2.3114925752428057,
-          "average_alpha": -0.028992109189297257,
-          "average_return": -0.019409775387626668,
-          "average_sp500_return": 0.01181872233918658,
-          "environment_scores": [
-            {
-              "average_return": -0.05957136358946881,
-              "average_sp500_return": -0.016553395456641896,
-              "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
-              "maturity": "ready",
-              "score": -31.154460510453735,
-              "tests": 5
-            },
-            {
-              "average_return": -0.04821808102951086,
-              "average_sp500_return": 0.003137913534946265,
-              "comparison_confidence": "medium",
-              "key": "flat",
-              "label": "Flat",
-              "maturity": "ready",
-              "score": -2.5631328595996874,
-              "tests": 3
-            },
-            {
-              "average_return": -0.0027460095949266472,
-              "average_sp500_return": 0.01929977794440827,
-              "comparison_confidence": "medium",
-              "key": "up",
-              "label": "Up",
-              "maturity": "ready",
-              "score": -0.1378234645033212,
-              "tests": 5
-            },
-            {
-              "average_return": 0.032896352663399644,
-              "average_sp500_return": 0.04139059333403368,
-              "comparison_confidence": "medium",
-              "key": "sharp_up",
-              "label": "Sharp Up",
-              "maturity": "ready",
-              "score": 11.456690237871241,
-              "tests": 5
-            }
-          ],
-          "hit_rate": 0.16666666666666666,
-          "model_id": "google-gemini-3-1-pro",
-          "model_label": "Gemini 3.1 Pro",
-          "provider": "google",
-          "ready_environments_covered": 4,
-          "ready_environments_required": 4,
-          "regime_balanced_score": -5.599681649171376,
-          "sp500_regime_score": 1.7233418919856505,
-          "status": "ready",
-          "tests_included": 18
-        },
         {
           "all_round_score": 5.703902883750282,
           "average_alpha": -0.007513387556427141,
           "average_return": 0.033877205777606535,
           "average_sp500_return": 0.04139059333403368,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": null,
               "average_sp500_return": null,
@@ -4920,9 +4834,9 @@
           "model_label": "Claude Fable 5",
           "provider": "anthropic",
           "ready_environments_covered": 1,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": 11.798288299312935,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 5
         },
@@ -4932,6 +4846,16 @@
           "average_return": 0.029915049776375175,
           "average_sp500_return": 0.04139059333403368,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": null,
               "average_sp500_return": null,
@@ -4978,9 +4902,9 @@
           "model_label": "GPT-5.6 Sol",
           "provider": "openai",
           "ready_environments_covered": 1,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": 10.418402983615472,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 5
         },
@@ -4990,6 +4914,16 @@
           "average_return": 0.01680285561105818,
           "average_sp500_return": 0.021276094937796072,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": null,
               "average_sp500_return": null,
@@ -5036,183 +4970,9 @@
           "model_label": "Claude Opus 5",
           "provider": "anthropic",
           "ready_environments_covered": 3,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": 4.261916492643167,
-          "sp500_regime_score": 1.7233418919856505,
-          "status": "forming",
-          "tests_included": 13
-        },
-        {
-          "all_round_score": 0.025166931903032125,
-          "average_alpha": 0.0015498089878949123,
-          "average_return": 0.012032496391135352,
-          "average_sp500_return": 0.011218845739677267,
-          "environment_scores": [
-            {
-              "average_return": null,
-              "average_sp500_return": null,
-              "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
-            },
-            {
-              "average_return": 0.001006930840657039,
-              "average_sp500_return": 0.003137913534946265,
-              "comparison_confidence": "medium",
-              "key": "flat",
-              "label": "Flat",
-              "maturity": "ready",
-              "score": 0.05352551304256197,
-              "tests": 3
-            },
-            {
-              "average_return": 0.023058061941613663,
-              "average_sp500_return": 0.01929977794440827,
-              "comparison_confidence": "medium",
-              "key": "up",
-              "label": "Up",
-              "maturity": "ready",
-              "score": 1.1572945656842337,
-              "tests": 5
-            },
-            {
-              "average_return": null,
-              "average_sp500_return": null,
-              "comparison_confidence": "medium",
-              "key": "sharp_up",
-              "label": "Sharp Up",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
-            }
-          ],
-          "hit_rate": 0.375,
-          "model_id": "openai-gpt-6-astra",
-          "model_label": "GPT-6 Astra",
-          "provider": "openai",
-          "ready_environments_covered": 2,
-          "ready_environments_required": 4,
-          "regime_balanced_score": 0.6054100393633979,
-          "sp500_regime_score": 1.7233418919856505,
-          "status": "forming",
-          "tests_included": 8
-        },
-        {
-          "all_round_score": -0.7104329791011673,
-          "average_alpha": -0.001738887337609559,
-          "average_return": 0.008159211263555446,
-          "average_sp500_return": 0.011218845739677267,
-          "environment_scores": [
-            {
-              "average_return": null,
-              "average_sp500_return": null,
-              "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
-            },
-            {
-              "average_return": -0.005204709495224609,
-              "average_sp500_return": 0.003137913534946265,
-              "comparison_confidence": "medium",
-              "key": "flat",
-              "label": "Flat",
-              "maturity": "ready",
-              "score": -0.27666720962445623,
-              "tests": 3
-            },
-            {
-              "average_return": 0.021523132022335502,
-              "average_sp500_return": 0.01929977794440827,
-              "comparison_confidence": "medium",
-              "key": "up",
-              "label": "Up",
-              "maturity": "ready",
-              "score": 1.0802557382760685,
-              "tests": 5
-            },
-            {
-              "average_return": null,
-              "average_sp500_return": null,
-              "comparison_confidence": "medium",
-              "key": "sharp_up",
-              "label": "Sharp Up",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
-            }
-          ],
-          "hit_rate": 0.5,
-          "model_id": "anthropic-claude-fable-5-1",
-          "model_label": "Claude Fable 5.1",
-          "provider": "anthropic",
-          "ready_environments_covered": 2,
-          "ready_environments_required": 4,
-          "regime_balanced_score": 0.4017942643258061,
-          "sp500_regime_score": 1.7233418919856505,
-          "status": "forming",
-          "tests_included": 8
-        },
-        {
-          "all_round_score": 0.9272491256651827,
-          "average_alpha": -0.012519468099308921,
-          "average_return": 0.007063633496647401,
-          "average_sp500_return": 0.021276094937796072,
-          "environment_scores": [
-            {
-              "average_return": null,
-              "average_sp500_return": null,
-              "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
-            },
-            {
-              "average_return": -0.02207900462816076,
-              "average_sp500_return": 0.003137913534946265,
-              "comparison_confidence": "medium",
-              "key": "flat",
-              "label": "Flat",
-              "maturity": "ready",
-              "score": -1.1736556300334067,
-              "tests": 3
-            },
-            {
-              "average_return": 0.006912596059700857,
-              "average_sp500_return": 0.01929977794440827,
-              "comparison_confidence": "medium",
-              "key": "up",
-              "label": "Up",
-              "maturity": "ready",
-              "score": 0.3469463251039473,
-              "tests": 5
-            },
-            {
-              "average_return": 0.03635730905840211,
-              "average_sp500_return": 0.04139059333403368,
-              "comparison_confidence": "medium",
-              "key": "sharp_up",
-              "label": "Sharp Up",
-              "maturity": "ready",
-              "score": 12.662024633147176,
-              "tests": 5
-            }
-          ],
-          "hit_rate": 0.3076923076923077,
-          "model_id": "xai-grok-4-5",
-          "model_label": "Grok 4.5",
-          "provider": "xai",
-          "ready_environments_covered": 3,
-          "ready_environments_required": 4,
-          "regime_balanced_score": 3.945105109405906,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 13
         },
@@ -5222,6 +4982,16 @@
           "average_return": 0.006159237130113904,
           "average_sp500_return": 0.012418598938695891,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": -0.021791367218831362,
               "average_sp500_return": -0.016553395456641896,
@@ -5268,69 +5038,79 @@
           "model_label": "Claude Opus 4.8",
           "provider": "anthropic",
           "ready_environments_covered": 2,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": 0.24146043660757321,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 10
         },
         {
-          "all_round_score": -1.0544855472514463,
-          "average_alpha": -0.009547296554955452,
-          "average_return": 0.00021235865060322337,
-          "average_sp500_return": 0.011218845739677267,
+          "all_round_score": 0.6089553073561399,
+          "average_alpha": -0.006626840431070165,
+          "average_return": 0.0051059049313564135,
+          "average_sp500_return": 0.01181872233918658,
           "environment_scores": [
             {
               "average_return": null,
               "average_sp500_return": null,
               "comparison_confidence": "medium",
-              "key": "down",
-              "label": "Down",
+              "key": "sharp_down",
+              "label": "Sharp Down",
               "maturity": "forming",
               "score": null,
               "tests": 0
             },
             {
-              "average_return": -0.013705335690602142,
+              "average_return": -0.016336613216054344,
+              "average_sp500_return": -0.016553395456641896,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "ready",
+              "score": -8.54367502516086,
+              "tests": 5
+            },
+            {
+              "average_return": -0.004348696663723893,
               "average_sp500_return": 0.003137913534946265,
               "comparison_confidence": "medium",
               "key": "flat",
               "label": "Flat",
               "maturity": "ready",
-              "score": -0.7285357590014212,
+              "score": -0.23116405873556833,
               "tests": 3
             },
             {
-              "average_return": 0.014130052991808589,
+              "average_return": 0.021870110935205984,
               "average_sp500_return": 0.01929977794440827,
               "comparison_confidence": "medium",
               "key": "up",
               "label": "Up",
               "maturity": "ready",
-              "score": 0.7091937553840194,
+              "score": 1.0976707669670673,
               "tests": 5
             },
             {
-              "average_return": null,
-              "average_sp500_return": null,
+              "average_return": 0.01923881866999791,
+              "average_sp500_return": 0.04139059333403368,
               "comparison_confidence": "medium",
               "key": "sharp_up",
               "label": "Sharp Up",
-              "maturity": "forming",
-              "score": null,
-              "tests": 0
+              "maturity": "ready",
+              "score": 6.700231733895863,
+              "tests": 5
             }
           ],
-          "hit_rate": 0.25,
-          "model_id": "xai-grok-4-6",
-          "model_label": "Grok 4.6",
+          "hit_rate": 0.3333333333333333,
+          "model_id": "xai-grok-4-3",
+          "model_label": "Grok 4.3",
           "provider": "xai",
-          "ready_environments_covered": 2,
-          "ready_environments_required": 4,
-          "regime_balanced_score": -0.009671001808700896,
-          "sp500_regime_score": 1.7233418919856505,
+          "ready_environments_covered": 4,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -0.24423414575837465,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
-          "tests_included": 8
+          "tests_included": 18
         },
         {
           "all_round_score": -5.5164977861829705,
@@ -5338,6 +5118,16 @@
           "average_return": -0.017034415674148592,
           "average_sp500_return": 0.012418598938695891,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": -0.05853186269274287,
               "average_sp500_return": -0.016553395456641896,
@@ -5384,11 +5174,147 @@
           "model_label": "GPT-5.5",
           "provider": "openai",
           "ready_environments_covered": 2,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": -11.045588245932517,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 10
+        },
+        {
+          "all_round_score": -1.2616478958360275,
+          "average_alpha": -0.006943488403603965,
+          "average_return": -0.018370967598696043,
+          "average_sp500_return": -0.011033309539313344,
+          "environment_scores": [
+            {
+              "average_return": -0.05553762009729457,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -46.09903448611158,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": -0.013705335690602142,
+              "average_sp500_return": 0.003137913534946265,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "ready",
+              "score": -0.7285357590014212,
+              "tests": 3
+            },
+            {
+              "average_return": 0.014130052991808589,
+              "average_sp500_return": 0.01929977794440827,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "ready",
+              "score": 0.7091937553840194,
+              "tests": 5
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            }
+          ],
+          "hit_rate": 0.18181818181818182,
+          "model_id": "xai-grok-4-6",
+          "model_label": "Grok 4.6",
+          "provider": "xai",
+          "ready_environments_covered": 3,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -15.372792163242993,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 11
+        },
+        {
+          "all_round_score": -2.3114925752428057,
+          "average_alpha": -0.028992109189297257,
+          "average_return": -0.019409775387626668,
+          "average_sp500_return": 0.01181872233918658,
+          "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": -0.05957136358946881,
+              "average_sp500_return": -0.016553395456641896,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "ready",
+              "score": -31.154460510453735,
+              "tests": 5
+            },
+            {
+              "average_return": -0.04821808102951086,
+              "average_sp500_return": 0.003137913534946265,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "ready",
+              "score": -2.5631328595996874,
+              "tests": 3
+            },
+            {
+              "average_return": -0.0027460095949266472,
+              "average_sp500_return": 0.01929977794440827,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "ready",
+              "score": -0.1378234645033212,
+              "tests": 5
+            },
+            {
+              "average_return": 0.032896352663399644,
+              "average_sp500_return": 0.04139059333403368,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "ready",
+              "score": 11.456690237871241,
+              "tests": 5
+            }
+          ],
+          "hit_rate": 0.16666666666666666,
+          "model_id": "google-gemini-3-1-pro",
+          "model_label": "Gemini 3.1 Pro",
+          "provider": "google",
+          "ready_environments_covered": 4,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -5.599681649171376,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 18
         },
         {
           "all_round_score": -5.104942996626739,
@@ -5396,6 +5322,16 @@
           "average_return": -0.0246113779368756,
           "average_sp500_return": -0.016553395456641896,
           "environment_scores": [
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
             {
               "average_return": -0.0246113779368756,
               "average_sp500_return": -0.016553395456641896,
@@ -5442,14 +5378,354 @@
           "model_label": "Claude Opus 4.7",
           "provider": "anthropic",
           "ready_environments_covered": 1,
-          "ready_environments_required": 4,
+          "ready_environments_required": 5,
           "regime_balanced_score": -12.871187695589231,
-          "sp500_regime_score": 1.7233418919856505,
+          "sp500_regime_score": -7.841133383633794,
           "status": "forming",
           "tests_included": 5
+        },
+        {
+          "all_round_score": -0.6724631340314321,
+          "average_alpha": -0.0123433571909422,
+          "average_return": -0.02695480921651057,
+          "average_sp500_return": -0.011033309539313344,
+          "environment_scores": [
+            {
+              "average_return": -0.10492942043180241,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -87.09672763469737,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": 0.001006930840657039,
+              "average_sp500_return": 0.003137913534946265,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "ready",
+              "score": 0.05352551304256197,
+              "tests": 3
+            },
+            {
+              "average_return": 0.023058061941613663,
+              "average_sp500_return": 0.01929977794440827,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "ready",
+              "score": 1.1572945656842337,
+              "tests": 5
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            }
+          ],
+          "hit_rate": 0.2727272727272727,
+          "model_id": "openai-gpt-6-astra",
+          "model_label": "GPT-6 Astra",
+          "provider": "openai",
+          "ready_environments_covered": 3,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -28.628635851990193,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 11
+        },
+        {
+          "all_round_score": 0.31393525415996804,
+          "average_alpha": -0.02666508025941632,
+          "average_return": -0.030577363140141846,
+          "average_sp500_return": 0.002072666179023411,
+          "environment_scores": [
+            {
+              "average_return": -0.1435003530505096,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -119.11255312085078,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": -0.02207900462816076,
+              "average_sp500_return": 0.003137913534946265,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "ready",
+              "score": -1.1736556300334067,
+              "tests": 3
+            },
+            {
+              "average_return": 0.006912596059700857,
+              "average_sp500_return": 0.01929977794440827,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "ready",
+              "score": 0.3469463251039473,
+              "tests": 5
+            },
+            {
+              "average_return": 0.03635730905840211,
+              "average_sp500_return": 0.04139059333403368,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "ready",
+              "score": 12.662024633147176,
+              "tests": 5
+            }
+          ],
+          "hit_rate": 0.25,
+          "model_id": "xai-grok-4-5",
+          "model_label": "Grok 4.5",
+          "provider": "xai",
+          "ready_environments_covered": 4,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -26.819309448158265,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 16
+        },
+        {
+          "all_round_score": -1.5074383865040795,
+          "average_alpha": -0.024573435969472757,
+          "average_return": -0.04156158774154166,
+          "average_sp500_return": -0.011033309539313344,
+          "environment_scores": [
+            {
+              "average_return": -0.14100318575173587,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -117.03977792410862,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": -0.005204709495224609,
+              "average_sp500_return": 0.003137913534946265,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "ready",
+              "score": -0.27666720962445623,
+              "tests": 3
+            },
+            {
+              "average_return": 0.021523132022335502,
+              "average_sp500_return": 0.01929977794440827,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "ready",
+              "score": 1.0802557382760685,
+              "tests": 5
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            }
+          ],
+          "hit_rate": 0.36363636363636365,
+          "model_id": "anthropic-claude-fable-5-1",
+          "model_label": "Claude Fable 5.1",
+          "provider": "anthropic",
+          "ready_environments_covered": 3,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -38.74539646515233,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 11
+        },
+        {
+          "all_round_score": -5.821309251144935,
+          "average_alpha": -0.03175179254421081,
+          "average_return": -0.08728941264150537,
+          "average_sp500_return": -0.05553762009729457,
+          "environment_scores": [
+            {
+              "average_return": -0.08728941264150537,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -72.4546287108403,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            }
+          ],
+          "hit_rate": 0.0,
+          "model_id": "anthropic-claude-opus-5-5",
+          "model_label": "anthropic-claude-opus-5-5",
+          "provider": "anthropic",
+          "ready_environments_covered": 1,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -72.4546287108403,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 3
+        },
+        {
+          "all_round_score": -119.61786002493118,
+          "average_alpha": -0.08857149934461987,
+          "average_return": -0.14410911944191443,
+          "average_sp500_return": -0.05553762009729457,
+          "environment_scores": [
+            {
+              "average_return": -0.14410911944191443,
+              "average_sp500_return": -0.05553762009729457,
+              "comparison_confidence": "medium",
+              "key": "sharp_down",
+              "label": "Sharp Down",
+              "maturity": "ready",
+              "score": -119.61786002493118,
+              "tests": 3
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "down",
+              "label": "Down",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "flat",
+              "label": "Flat",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "up",
+              "label": "Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            },
+            {
+              "average_return": null,
+              "average_sp500_return": null,
+              "comparison_confidence": "medium",
+              "key": "sharp_up",
+              "label": "Sharp Up",
+              "maturity": "forming",
+              "score": null,
+              "tests": 0
+            }
+          ],
+          "hit_rate": 0.0,
+          "model_id": "google-gemini-4-argon",
+          "model_label": "google-gemini-4-argon",
+          "provider": "google",
+          "ready_environments_covered": 1,
+          "ready_environments_required": 5,
+          "regime_balanced_score": -119.61786002493118,
+          "sp500_regime_score": -7.841133383633794,
+          "status": "forming",
+          "tests_included": 3
         }
       ],
-      "round_count": 80,
+      "round_count": 81,
       "rounds": [
         {
           "average_alpha": 0.024239613460301457,
@@ -13426,53 +13702,147 @@
           "round_id": "CB-2026-10-22-1M",
           "sp500_return": -0.04958090450938857,
           "track": "monthly"
+        },
+        {
+          "average_alpha": -0.09290077044124706,
+          "comparison_cohort_id": "portfolio-v3-roster-5f7392bbcea6",
+          "comparison_cohort_source": "frozen_roster",
+          "comparison_model_ids": [
+            "anthropic-claude-fable-5-1",
+            "anthropic-claude-opus-5-5",
+            "google-gemini-4-argon",
+            "openai-gpt-6-astra",
+            "xai-grok-4-5",
+            "xai-grok-4-6"
+          ],
+          "decision_date": "2026-10-28",
+          "decision_deadline_utc": "2026-10-28T13:25:00Z",
+          "direction_key": "down",
+          "entry_date": "2026-10-28",
+          "environment_key": "sharp_down",
+          "exit_date": "2026-11-30",
+          "expected_model_ids": [
+            "anthropic-claude-fable-5-1",
+            "anthropic-claude-opus-5-5",
+            "google-gemini-4-argon",
+            "openai-gpt-6-astra",
+            "xai-grok-4-5",
+            "xai-grok-4-6"
+          ],
+          "hit_rate": 0.0,
+          "max_possible_return": 0.14191066467193836,
+          "model_count": 6,
+          "model_roster_version": "portfolio-v3-roster-5f7392bbcea6",
+          "results": [
+            {
+              "alpha_vs_sp500": 0.0,
+              "beats_sp500": false,
+              "capitalbench_score": -35.94010060258902,
+              "model_id": "xai-grok-4-6",
+              "model_label": "Grok 4.6",
+              "portfolio_return": -0.051002835648897404,
+              "provider": "xai",
+              "sp500_return": -0.051002835648897404
+            },
+            {
+              "alpha_vs_sp500": -0.09525537763263242,
+              "beats_sp500": false,
+              "capitalbench_score": -103.0635813169094,
+              "model_id": "openai-gpt-6-astra",
+              "model_label": "GPT-6 Astra",
+              "portfolio_return": -0.14625821328152983,
+              "provider": "openai",
+              "sp500_return": -0.051002835648897404
+            },
+            {
+              "alpha_vs_sp500": -0.09525537763263242,
+              "beats_sp500": false,
+              "capitalbench_score": -103.0635813169094,
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "anthropic-claude-opus-5-5",
+              "portfolio_return": -0.14625821328152983,
+              "provider": "anthropic",
+              "sp500_return": -0.051002835648897404
+            },
+            {
+              "alpha_vs_sp500": -0.11821624087030141,
+              "beats_sp500": false,
+              "capitalbench_score": -119.24338238453791,
+              "model_id": "anthropic-claude-fable-5-1",
+              "model_label": "Claude Fable 5.1",
+              "portfolio_return": -0.16921907651919882,
+              "provider": "anthropic",
+              "sp500_return": -0.051002835648897404
+            },
+            {
+              "alpha_vs_sp500": -0.12293775925981676,
+              "beats_sp500": false,
+              "capitalbench_score": -122.5704884906437,
+              "model_id": "google-gemini-4-argon",
+              "model_label": "google-gemini-4-argon",
+              "portfolio_return": -0.17394059490871416,
+              "provider": "google",
+              "sp500_return": -0.051002835648897404
+            },
+            {
+              "alpha_vs_sp500": -0.12573986725209932,
+              "beats_sp500": false,
+              "capitalbench_score": -124.54504621592835,
+              "model_id": "xai-grok-4-5",
+              "model_label": "Grok 4.5",
+              "portfolio_return": -0.17674270290099672,
+              "provider": "xai",
+              "sp500_return": -0.051002835648897404
+            }
+          ],
+          "round_id": "CB-2026-10-27-1M",
+          "sp500_return": -0.051002835648897404,
+          "track": "monthly"
         }
       ],
       "signals": [
         {
-          "average_sp500_return": -0.03480321363155983,
+          "average_sp500_return": -0.05553762009729457,
           "comparison": {
-            "leader_ci_95_high": 0.0524116457140077,
-            "leader_ci_95_low": -0.030600076597374716,
-            "leader_margin": 0.0028821354974022176,
-            "leader_margin_ci_95_high": 0.02963289293555141,
-            "leader_margin_ci_95_low": -0.023868621940746976,
-            "leader_margin_standard_error": 0.013648345631708773,
-            "leader_standard_error": 0.02117645977331184,
-            "leave_one_out_stability": 0.5
+            "leader_ci_95_high": -0.04522452102288757,
+            "leader_ci_95_low": -0.06585071917170157,
+            "leader_margin": 0.0317517925442108,
+            "leader_margin_ci_95_high": 0.09398530593086399,
+            "leader_margin_ci_95_low": -0.030481720842442384,
+            "leader_margin_standard_error": 0.03175179254421081,
+            "leader_standard_error": 0.005261785242044386,
+            "leave_one_out_stability": 1.0
           },
-          "comparison_round_count": 4,
+          "comparison_round_count": 3,
           "confidence": "medium",
           "direction": "down",
-          "eligible_model_count": 7,
-          "environment_round_count": 17,
+          "eligible_model_count": 6,
+          "environment_round_count": 18,
           "key": "monthly-down-leader",
           "kind": "direction_leader",
           "maturity": "ready",
           "model": {
-            "average_alpha": 0.045708998189876324,
-            "average_return": 0.010905784558316492,
-            "average_sp500_return": -0.03480321363155983,
-            "hit_rate": 0.75,
+            "average_alpha": 0.0,
+            "average_return": -0.05553762009729457,
+            "average_sp500_return": -0.05553762009729457,
+            "hit_rate": 0.0,
             "maturity": "ready",
-            "model_id": "xai-grok-4-5",
-            "model_label": "Grok 4.5",
+            "model_id": "xai-grok-4-6",
+            "model_label": "Grok 4.6",
             "provider": "xai",
             "round_ids": [
-              "CB-2026-10-04-1M",
-              "CB-2026-10-06-1M",
-              "CB-2026-10-10-1M",
-              "CB-2026-10-12-1M"
+              "CB-2026-10-19-1M",
+              "CB-2026-10-22-1M",
+              "CB-2026-10-27-1M"
             ],
-            "score": 2.347925521658442,
-            "tests": 4
+            "score": -46.09903448611158,
+            "tests": 3
           },
           "range_label": "S&P < -1.0%",
           "round_ids": [
-            "CB-2026-10-04-1M",
-            "CB-2026-10-06-1M",
-            "CB-2026-10-10-1M",
-            "CB-2026-10-12-1M"
+            "CB-2026-10-19-1M",
+            "CB-2026-10-22-1M",
+            "CB-2026-10-27-1M"
           ],
           "track": "monthly"
         },
@@ -13572,37 +13942,35 @@
         },
         {
           "candidate": {
-            "average_return": 0.010377533917511087,
-            "average_score": 0.9108060111437442,
-            "average_sp500_return": -0.0041218407174017655,
+            "average_return": 0.008760707135741046,
+            "average_score": 0.4332533541157495,
+            "average_sp500_return": 0.011218845739677267,
             "confidence": "medium",
             "direction_tests": {
-              "down": 4,
               "flat": 3,
               "up": 5
             },
-            "directions_covered": 3,
-            "floor_score": 0.05352551304256197,
+            "directions_covered": 2,
+            "floor_score": -0.23116405873556833,
             "maturity": "ready",
             "model": {
-              "average_alpha": 0.04187082260182239,
-              "average_return": 0.007067608970262561,
-              "average_sp500_return": -0.03480321363155983,
-              "hit_rate": 0.75,
+              "average_alpha": -0.007486610198670157,
+              "average_return": -0.004348696663723893,
+              "average_sp500_return": 0.003137913534946265,
+              "hit_rate": 0.0,
               "maturity": "ready",
-              "model_id": "openai-gpt-6-astra",
-              "model_label": "GPT-6 Astra",
-              "provider": "openai",
+              "model_id": "xai-grok-4-3",
+              "model_label": "Grok 4.3",
+              "provider": "xai",
               "round_ids": [
-                "CB-2026-10-04-1M",
-                "CB-2026-10-06-1M",
-                "CB-2026-10-10-1M",
-                "CB-2026-10-12-1M"
+                "CB-2026-09-04-1M",
+                "CB-2026-09-16-1M",
+                "CB-2026-09-21-1M"
               ],
-              "score": 1.521597954704437,
-              "tests": 4
+              "score": -0.23116405873556833,
+              "tests": 3
             },
-            "ready_directions": 3,
+            "ready_directions": 2,
             "round_ids": [
               "CB-2026-09-04-1M",
               "CB-2026-09-09-1M",
@@ -13611,11 +13979,7 @@
               "CB-2026-09-13-1M",
               "CB-2026-09-15-1M",
               "CB-2026-09-16-1M",
-              "CB-2026-09-21-1M",
-              "CB-2026-10-04-1M",
-              "CB-2026-10-06-1M",
-              "CB-2026-10-10-1M",
-              "CB-2026-10-12-1M"
+              "CB-2026-09-21-1M"
             ]
           },
           "confidence": "medium",
@@ -13626,21 +13990,21 @@
         },
         {
           "candidate": {
-            "absolute_score_gap": 4.839372093557033,
+            "absolute_score_gap": 119.45949944595472,
             "confidence": "medium",
-            "down_return": -0.017460567944838717,
-            "down_score": -3.7591163552809643,
-            "down_tests": 4,
+            "down_return": -0.1435003530505096,
+            "down_score": -119.11255312085078,
+            "down_tests": 3,
             "maturity": "ready",
             "model": {
-              "average_alpha": 0.0022233540779272296,
-              "average_return": 0.021523132022335502,
+              "average_alpha": -0.012387181884707412,
+              "average_return": 0.006912596059700857,
               "average_sp500_return": 0.01929977794440827,
-              "hit_rate": 0.6,
+              "hit_rate": 0.4,
               "maturity": "ready",
-              "model_id": "anthropic-claude-fable-5-1",
-              "model_label": "Claude Fable 5.1",
-              "provider": "anthropic",
+              "model_id": "xai-grok-4-5",
+              "model_label": "Grok 4.5",
+              "provider": "xai",
               "round_ids": [
                 "CB-2026-09-09-1M",
                 "CB-2026-09-10-1M",
@@ -13648,28 +14012,27 @@
                 "CB-2026-09-13-1M",
                 "CB-2026-09-15-1M"
               ],
-              "score": 1.0802557382760685,
+              "score": 0.3469463251039473,
               "tests": 5
             },
-            "return_gap": 0.03898369996717422,
+            "return_gap": 0.15041294911021044,
             "round_ids": [
               "CB-2026-09-09-1M",
               "CB-2026-09-10-1M",
               "CB-2026-09-11-1M",
               "CB-2026-09-13-1M",
               "CB-2026-09-15-1M",
-              "CB-2026-10-04-1M",
-              "CB-2026-10-06-1M",
-              "CB-2026-10-10-1M",
-              "CB-2026-10-12-1M"
+              "CB-2026-10-19-1M",
+              "CB-2026-10-22-1M",
+              "CB-2026-10-27-1M"
             ],
-            "score_gap": 4.839372093557033,
-            "up_return": 0.021523132022335502,
-            "up_score": 1.0802557382760685,
+            "score_gap": 119.45949944595472,
+            "up_return": 0.006912596059700857,
+            "up_score": 0.3469463251039473,
             "up_tests": 5
           },
           "confidence": "medium",
-          "down_environment_round_count": 17,
+          "down_environment_round_count": 18,
           "key": "monthly-split",
           "kind": "split",
           "maturity": "ready",
@@ -13680,49 +14043,47 @@
           "confidence": "medium",
           "directions": [
             {
-              "average_sp500_return": -0.03480321363155983,
+              "average_sp500_return": -0.05553762009729457,
               "comparison": {
-                "leader_ci_95_high": 0.0524116457140077,
-                "leader_ci_95_low": -0.030600076597374716,
-                "leader_margin": 0.0028821354974022176,
-                "leader_margin_ci_95_high": 0.02963289293555141,
-                "leader_margin_ci_95_low": -0.023868621940746976,
-                "leader_margin_standard_error": 0.013648345631708773,
-                "leader_standard_error": 0.02117645977331184,
-                "leave_one_out_stability": 0.5
+                "leader_ci_95_high": -0.04522452102288757,
+                "leader_ci_95_low": -0.06585071917170157,
+                "leader_margin": 0.0317517925442108,
+                "leader_margin_ci_95_high": 0.09398530593086399,
+                "leader_margin_ci_95_low": -0.030481720842442384,
+                "leader_margin_standard_error": 0.03175179254421081,
+                "leader_standard_error": 0.005261785242044386,
+                "leave_one_out_stability": 1.0
               },
-              "comparison_round_count": 4,
+              "comparison_round_count": 3,
               "confidence": "medium",
               "direction": "down",
-              "eligible_model_count": 7,
-              "environment_round_count": 17,
+              "eligible_model_count": 6,
+              "environment_round_count": 18,
               "key": "monthly-down-leader",
               "kind": "direction_leader",
               "maturity": "ready",
               "model": {
-                "average_alpha": 0.045708998189876324,
-                "average_return": 0.010905784558316492,
-                "average_sp500_return": -0.03480321363155983,
-                "hit_rate": 0.75,
+                "average_alpha": 0.0,
+                "average_return": -0.05553762009729457,
+                "average_sp500_return": -0.05553762009729457,
+                "hit_rate": 0.0,
                 "maturity": "ready",
-                "model_id": "xai-grok-4-5",
-                "model_label": "Grok 4.5",
+                "model_id": "xai-grok-4-6",
+                "model_label": "Grok 4.6",
                 "provider": "xai",
                 "round_ids": [
-                  "CB-2026-10-04-1M",
-                  "CB-2026-10-06-1M",
-                  "CB-2026-10-10-1M",
-                  "CB-2026-10-12-1M"
+                  "CB-2026-10-19-1M",
+                  "CB-2026-10-22-1M",
+                  "CB-2026-10-27-1M"
                 ],
-                "score": 2.347925521658442,
-                "tests": 4
+                "score": -46.09903448611158,
+                "tests": 3
               },
               "range_label": "S&P < -1.0%",
               "round_ids": [
-                "CB-2026-10-04-1M",
-                "CB-2026-10-06-1M",
-                "CB-2026-10-10-1M",
-                "CB-2026-10-12-1M"
+                "CB-2026-10-19-1M",
+                "CB-2026-10-22-1M",
+                "CB-2026-10-27-1M"
               ],
               "track": "monthly"
             },
@@ -13780,7 +14141,7 @@
           "kind": "synthesis",
           "maturity": "ready",
           "model_ids": [
-            "xai-grok-4-5",
+            "xai-grok-4-6",
             "anthropic-claude-opus-5"
           ],
           "round_ids": [
@@ -13789,10 +14150,9 @@
             "CB-2026-09-11-1M",
             "CB-2026-09-13-1M",
             "CB-2026-09-15-1M",
-            "CB-2026-10-04-1M",
-            "CB-2026-10-06-1M",
-            "CB-2026-10-10-1M",
-            "CB-2026-10-12-1M"
+            "CB-2026-10-19-1M",
+            "CB-2026-10-22-1M",
+            "CB-2026-10-27-1M"
           ],
           "track": "monthly"
         }

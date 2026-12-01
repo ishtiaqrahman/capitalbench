@@ -1,8 +1,8 @@
 {
-  "data_as_of": "2026-11-27",
+  "data_as_of": "2026-11-30",
   "engine_version": "deterministic_insights_v4",
-  "generated_at": "2026-11-28T11:52:57Z",
-  "insight_count": 27,
+  "generated_at": "2026-11-30T23:45:49Z",
+  "insight_count": 22,
   "insights": [
     {
       "audiences": [
@@ -16,58 +16,58 @@
           "formula": "sum(average_model_allocation * asset_return)",
           "name": "consensus_portfolio_return",
           "unit": "percent",
-          "value": -8.2339
+          "value": -14.3904
         },
         {
           "formula": "average resolved model portfolio return",
           "name": "average_model_return",
           "unit": "percent",
-          "value": -8.2339
+          "value": -14.3904
         },
         {
           "formula": "100 * consensus_return / oracle_return",
           "name": "consensus_capitalbench_score",
           "unit": "points",
-          "value": -67.3497
+          "value": -101.4044
         }
       ],
       "category": "consensus_performance",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-11-23",
-        "decision_date": "2026-10-23",
-        "entry_date": "2026-10-23",
-        "exit_date": "2026-11-23",
+        "data_as_of": "2026-11-30",
+        "decision_date": "2026-10-28",
+        "entry_date": "2026-10-28",
+        "exit_date": "2026-11-30",
         "model_count": 6,
         "oracle_asset": {
           "display": "India Equities (INDA)",
           "name": "India Equities",
           "option_id": "INDIA",
-          "return_pct": 12.2256,
+          "return_pct": 14.1911,
           "ticker": "INDA"
         },
         "primary_label": "Monthly result",
         "result_count": 6,
-        "round_id": "CB-2026-10-22-1M",
-        "run_id": "official-20261022-1M",
+        "round_id": "CB-2026-10-27-1M",
+        "run_id": "official-20261027-1M",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-10-22-1M",
+          "href": "/rounds/CB-2026-10-27-1M",
           "label": "Monthly result",
-          "source": "rounds/CB-2026-10-22-1M/runs/official-20261022-1M/results"
+          "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "consensus-performance-CB-2026-10-22-1M",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "consensus-performance-CB-2026-10-27-1M",
       "importance_score": 92.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -79,8 +79,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "If the monthly model allocations were averaged into one consensus portfolio, it returned -8.23% versus -4.96% for the S&P 500 and +12.23% for the hindsight best asset.",
-      "title": "AI consensus portfolio scored -67.3 versus the oracle",
+      "summary": "If the monthly model allocations were averaged into one consensus portfolio, it returned -14.39% versus -5.10% for the S&P 500 and +14.19% for the hindsight best asset.",
+      "title": "AI consensus portfolio scored -101.4 versus the oracle",
       "why_it_matters": "The consensus portfolio tests whether the combined AI view is more useful than any single model's portfolio or the S&P 500 benchmark."
     },
     {
@@ -137,7 +137,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/rounds/CB-2026-10-27-1W",
@@ -145,7 +145,7 @@
           "source": "rounds/CB-2026-10-27-1W/runs/official-20261027-1W/results"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "consensus-performance-CB-2026-10-27-1W",
       "importance_score": 92.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -173,58 +173,58 @@
           "formula": "max(scored asset returns)",
           "name": "oracle_return",
           "unit": "percent",
-          "value": 12.2256
+          "value": 14.1911
         },
         {
           "formula": "min(scored asset returns)",
           "name": "worst_asset_return",
           "unit": "percent",
-          "value": -77.9098
+          "value": -78.5634
         },
         {
           "formula": "positive asset count / scored asset count",
           "name": "positive_universe_share",
           "unit": "percent",
-          "value": 21.4286
+          "value": 28.5714
         }
       ],
       "category": "benchmark_difficulty",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-11-23",
-        "decision_date": "2026-10-23",
-        "entry_date": "2026-10-23",
-        "exit_date": "2026-11-23",
+        "data_as_of": "2026-11-30",
+        "decision_date": "2026-10-28",
+        "entry_date": "2026-10-28",
+        "exit_date": "2026-11-30",
         "model_count": 6,
         "oracle_asset": {
           "display": "India Equities (INDA)",
           "name": "India Equities",
           "option_id": "INDIA",
-          "return_pct": 12.2256,
+          "return_pct": 14.1911,
           "ticker": "INDA"
         },
         "primary_label": "Monthly result",
         "result_count": 6,
-        "round_id": "CB-2026-10-22-1M",
-        "run_id": "official-20261022-1M",
+        "round_id": "CB-2026-10-27-1M",
+        "run_id": "official-20261027-1M",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-10-22-1M",
+          "href": "/rounds/CB-2026-10-27-1M",
           "label": "Monthly result",
-          "source": "rounds/CB-2026-10-22-1M/runs/official-20261022-1M/results/returns.csv"
+          "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results/returns.csv"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "benchmark-difficulty-CB-2026-10-22-1M",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "benchmark-difficulty-CB-2026-10-27-1M",
       "importance_score": 90.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -236,8 +236,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The best scored asset returned +12.23%, the worst returned -77.91%, and +21.43% of the universe was positive. The S&P 500 ranked 40 out of 70 options.",
-      "title": "Monthly round had +90.14% asset dispersion",
+      "summary": "The best scored asset returned +14.19%, the worst returned -78.56%, and +28.57% of the universe was positive. The S&P 500 ranked 44 out of 70 options.",
+      "title": "Monthly round had +92.75% asset dispersion",
       "why_it_matters": "Benchmark difficulty matters because model scores should be interpreted against the opportunity set and the market window they faced."
     },
     {
@@ -293,7 +293,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/rounds/CB-2026-10-27-1W",
@@ -301,7 +301,7 @@
           "source": "rounds/CB-2026-10-27-1W/runs/official-20261027-1W/results/returns.csv"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "benchmark-difficulty-CB-2026-10-27-1W",
       "importance_score": 90.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -343,39 +343,39 @@
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-11-23",
-        "decision_date": "2026-10-23",
-        "entry_date": "2026-10-23",
-        "exit_date": "2026-11-23",
+        "data_as_of": "2026-11-30",
+        "decision_date": "2026-10-28",
+        "entry_date": "2026-10-28",
+        "exit_date": "2026-11-30",
         "model_count": 6,
         "oracle_asset": {
           "display": "India Equities (INDA)",
           "name": "India Equities",
           "option_id": "INDIA",
-          "return_pct": 12.2256,
+          "return_pct": 14.1911,
           "ticker": "INDA"
         },
         "primary_label": "Monthly result",
         "result_count": 6,
-        "round_id": "CB-2026-10-22-1M",
-        "run_id": "official-20261022-1M",
+        "round_id": "CB-2026-10-27-1M",
+        "run_id": "official-20261027-1M",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-10-22-1M",
+          "href": "/rounds/CB-2026-10-27-1M",
           "label": "Monthly result",
-          "source": "rounds/CB-2026-10-22-1M/runs/official-20261022-1M/results"
+          "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "missed-oracle-CB-2026-10-22-1M",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "missed-oracle-CB-2026-10-27-1M",
       "importance_score": 89.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -387,7 +387,7 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The hindsight best asset was India Equities (INDA) at +12.23%. 0 of 6 models held it, with +0.00% average allocation.",
+      "summary": "The hindsight best asset was India Equities (INDA) at +14.19%. 0 of 6 models held it, with +0.00% average allocation.",
       "title": "Models missed the monthly oracle asset",
       "why_it_matters": "This shows whether models identified the eventual best asset before scoring, even when portfolio weights were too small to fully capture the oracle return."
     },
@@ -439,7 +439,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/rounds/CB-2026-10-27-1W",
@@ -447,7 +447,7 @@
           "source": "rounds/CB-2026-10-27-1W/runs/official-20261027-1W/results"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "missed-oracle-CB-2026-10-27-1W",
       "importance_score": 89.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -540,7 +540,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-synthesis",
@@ -548,7 +548,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-synthesis",
       "importance_score": 88.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -577,19 +577,19 @@
           "formula": "average model return on the shared monthly down comparison cohort",
           "name": "down_leader_average_return",
           "unit": "percent",
-          "value": 1.0906
+          "value": -5.5538
         },
         {
           "formula": "resolved rounds shared by every eligible model in the comparison",
           "name": "down_shared_rounds",
           "unit": "count",
-          "value": 4
+          "value": 3
         },
         {
           "formula": "share of leave-one-round-out samples retaining the same leader",
           "name": "down_leader_stability",
           "unit": "ratio",
-          "value": 0.5
+          "value": 1.0
         },
         {
           "formula": "average model return on the shared monthly up comparison cohort",
@@ -614,27 +614,26 @@
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-11-23",
+        "data_as_of": "2026-11-30",
         "insight_kind": "synthesis",
         "maturity": "ready",
-        "minimum_shared_round_count": 4,
+        "minimum_shared_round_count": 3,
         "model_count": 2,
         "model_ids": [
-          "xai-grok-4-5",
+          "xai-grok-4-6",
           "anthropic-claude-opus-5"
         ],
         "primary_label": "Monthly market environments",
-        "round_count": 9,
+        "round_count": 8,
         "round_ids": [
           "CB-2026-09-09-1M",
           "CB-2026-09-10-1M",
           "CB-2026-09-11-1M",
           "CB-2026-09-13-1M",
           "CB-2026-09-15-1M",
-          "CB-2026-10-04-1M",
-          "CB-2026-10-06-1M",
-          "CB-2026-10-10-1M",
-          "CB-2026-10-12-1M"
+          "CB-2026-10-19-1M",
+          "CB-2026-10-22-1M",
+          "CB-2026-10-27-1M"
         ],
         "scope": "resolved_history",
         "status": "resolved",
@@ -642,8 +641,8 @@
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-synthesis",
@@ -651,7 +650,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-synthesis",
       "importance_score": 86.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -664,68 +663,9 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "Grok 4.5 leads down environments at +1.09% across 4 tests; Claude Opus 5 leads up environments at +3.19% across 5 tests.",
+      "summary": "Grok 4.6 leads down environments at -5.55% across 3 tests; Claude Opus 5 leads up environments at +3.19% across 5 tests.",
       "title": "Monthly model leadership changes with the S&P 500 environment",
       "why_it_matters": "Leadership that changes with the broad-market backdrop shows why a single all-history ranking can hide meaningful model strengths and weaknesses."
-    },
-    {
-      "audiences": [
-        "investors",
-        "capital_allocators",
-        "traders"
-      ],
-      "calculations": [
-        {
-          "formula": "50 + 50 * weighted average asset risk-on loading",
-          "name": "live_risk_taking_score",
-          "unit": "points",
-          "value": 86.5833
-        }
-      ],
-      "category": "risk_regime",
-      "confidence": "medium",
-      "context": {
-        "data_as_of": "2026-10-28",
-        "decision_dates": [
-          "2026-10-28"
-        ],
-        "model_count": 6,
-        "primary_label": "Latest live portfolios",
-        "round_count": 1,
-        "round_ids": [
-          "CB-2026-10-27-1M"
-        ],
-        "scope": "live_rounds",
-        "status": "active",
-        "status_label": "Live portfolios",
-        "track": "monthly",
-        "track_label": "Monthly"
-      },
-      "data_as_of": "2026-10-28",
-      "date": "2026-11-28",
-      "evidence": [
-        {
-          "href": "/rounds/CB-2026-10-27-1M",
-          "label": "Monthly live round",
-          "source": "rounds/CB-2026-10-27-1M"
-        }
-      ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "active-risk-2026-10-28",
-      "importance_score": 86.0,
-      "publication_reason": "The finding is useful in its category without displacing broader signals.",
-      "publication_tier": "category",
-      "related": [
-        {
-          "href": "/risk-appetite",
-          "label": "AI Risk Appetite"
-        }
-      ],
-      "source_type": "deterministic",
-      "status": "published",
-      "summary": "The newest live portfolios have a deterministic risk-taking score of 86.6 out of 100.",
-      "title": "Live AI risk posture is aggressive",
-      "why_it_matters": "The score translates allocations into a common risk scale, so readers can see whether models are collectively leaning defensive, balanced, or aggressive."
     },
     {
       "audiences": [
@@ -738,43 +678,43 @@
           "formula": "average return for confidence >= median confidence",
           "name": "high_confidence_average_return",
           "unit": "percent",
-          "value": -0.1705
+          "value": -0.2335
         },
         {
           "formula": "average return for confidence < median confidence",
           "name": "low_confidence_average_return",
           "unit": "percent",
-          "value": 0.0735
+          "value": -0.0268
         },
         {
           "formula": "average CapitalBench Score for confidence >= median confidence",
           "name": "high_confidence_average_capitalbench_score",
           "unit": "points",
-          "value": -4.2438
+          "value": -4.6769
         },
         {
           "formula": "average CapitalBench Score for confidence < median confidence",
           "name": "low_confidence_average_capitalbench_score",
           "unit": "points",
-          "value": -4.4096
+          "value": -5.0782
         }
       ],
       "category": "confidence_calibration",
       "confidence": "high",
       "context": {
-        "data_as_of": "2026-11-27",
+        "data_as_of": "2026-11-30",
         "median_confidence": 0.57,
         "primary_label": "All resolved official results",
-        "result_count": 1059,
-        "round_count": 161,
+        "result_count": 1065,
+        "round_count": 162,
         "scope": "resolved_history",
         "status": "resolved",
         "status_label": "Resolved history",
         "track": "all",
         "track_label": "Weekly + Monthly"
       },
-      "data_as_of": "2026-11-27",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/latest",
@@ -782,8 +722,8 @@
           "source": "resolved official leaderboard rows"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "confidence-calibration-2026-11-27",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "confidence-calibration-2026-11-30",
       "importance_score": 85.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
       "publication_tier": "category",
@@ -795,7 +735,7 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "Across resolved official results, submissions at or above the median confidence of 0.57 averaged -0.17%, while lower-confidence submissions averaged +0.07%.",
+      "summary": "Across resolved official results, submissions at or above the median confidence of 0.57 averaged -0.23%, while lower-confidence submissions averaged -0.03%.",
       "title": "High-confidence model calls have underperformed lower-confidence calls",
       "why_it_matters": "Confidence calibration helps readers judge whether model self-reported confidence carries useful information about realized benchmark performance."
     },
@@ -829,7 +769,7 @@
       "category": "model_behavior",
       "confidence": "high",
       "context": {
-        "data_as_of": "2026-11-27",
+        "data_as_of": "2026-11-30",
         "highest_risk_model_id": "google-gemini-4-argon",
         "model_count": 14,
         "most_concentrated_model_id": "anthropic-claude-opus-5-5",
@@ -838,8 +778,8 @@
         "primary_label": "Model behavior profiles",
         "scope": "all official portfolios"
       },
-      "data_as_of": "2026-11-27",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/models/patterns",
@@ -852,8 +792,8 @@
           "source": "asset risk model and behavior formulas"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "model-behavior-profiles-2026-11-27",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "model-behavior-profiles-2026-11-30",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
       "publication_tier": "category",
@@ -888,49 +828,49 @@
           "formula": "allocation weight * asset return",
           "name": "largest_positive_contribution",
           "unit": "percent",
-          "value": -4.9581
+          "value": -5.1003
         },
         {
           "formula": "allocation weight * asset return",
           "name": "largest_negative_contribution",
           "unit": "percent",
-          "value": -4.9581
+          "value": -5.1003
         }
       ],
       "category": "performance_attribution",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-11-23",
-        "decision_date": "2026-10-23",
-        "entry_date": "2026-10-23",
-        "exit_date": "2026-11-23",
+        "data_as_of": "2026-11-30",
+        "decision_date": "2026-10-28",
+        "entry_date": "2026-10-28",
+        "exit_date": "2026-11-30",
         "model": {
-          "label": "anthropic-claude-opus-5-5",
-          "model_id": "anthropic-claude-opus-5-5"
+          "label": "Grok 4.6",
+          "model_id": "xai-grok-4-6"
         },
         "model_count": 6,
         "primary_label": "Monthly result",
         "result_count": 6,
-        "round_id": "CB-2026-10-22-1M",
-        "run_id": "official-20261022-1M",
+        "round_id": "CB-2026-10-27-1M",
+        "run_id": "official-20261027-1M",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-10-22-1M",
+          "href": "/rounds/CB-2026-10-27-1M",
           "label": "Monthly result",
-          "source": "rounds/CB-2026-10-22-1M/runs/official-20261022-1M/results/allocations.csv"
+          "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results/allocations.csv"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "attribution-CB-2026-10-22-1M-anthropic-claude-opus-5-5",
+      "generated_at": "2026-11-30T23:45:49Z",
+      "id": "attribution-CB-2026-10-27-1M-xai-grok-4-6",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
       "publication_tier": "category",
@@ -942,8 +882,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "In the latest monthly result, S&P 500 contributed -4.96% to anthropic-claude-opus-5-5's portfolio. The largest drag came from S&P 500 at -4.96%.",
-      "title": "anthropic-claude-opus-5-5's result was driven by S&P 500",
+      "summary": "In the latest monthly result, S&P 500 contributed -5.10% to Grok 4.6's portfolio. The largest drag came from S&P 500 at -5.10%.",
+      "title": "Grok 4.6's result was driven by S&P 500",
       "why_it_matters": "Attribution turns a model score into an explanation of which holdings actually helped or hurt the frozen portfolio."
     },
     {
@@ -990,7 +930,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/rounds/CB-2026-10-27-1W",
@@ -998,7 +938,7 @@
           "source": "rounds/CB-2026-10-27-1W/runs/official-20261027-1W/results/allocations.csv"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "attribution-CB-2026-10-27-1W-google-gemini-4-argon",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -1027,73 +967,72 @@
           "formula": "average model return across resolved monthly down environments",
           "name": "average_model_return",
           "unit": "percent",
-          "value": 1.0906
+          "value": -5.5538
         },
         {
           "formula": "average S&P 500 return across the same monthly environments",
           "name": "average_sp500_return",
           "unit": "percent",
-          "value": -3.4803
+          "value": -5.5538
         },
         {
           "formula": "100 * summed model return / summed hindsight-best eligible return",
           "name": "capitalbench_score",
           "unit": "points",
-          "value": 2.3479
+          "value": -46.099
         },
         {
           "formula": "resolved rounds shared by every eligible model in the comparison",
           "name": "model_observations",
           "unit": "count",
-          "value": 4
+          "value": 3
         },
         {
           "formula": "leader average return minus runner-up average return on the shared cohort",
           "name": "leader_margin",
           "unit": "percentage_points",
-          "value": 0.2882
+          "value": 3.1752
         },
         {
           "formula": "lower bound of the paired 95% confidence interval for the leader margin",
           "name": "leader_margin_ci_95_low",
           "unit": "percentage_points",
-          "value": -2.3869
+          "value": -3.0482
         },
         {
           "formula": "share of leave-one-round-out samples retaining the same leader",
           "name": "leave_one_out_stability",
           "unit": "ratio",
-          "value": 0.5
+          "value": 1.0
         }
       ],
       "category": "market_environment",
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "comparison_round_count": 4,
-        "data_as_of": "2026-11-23",
-        "eligible_model_count": 7,
+        "comparison_round_count": 3,
+        "data_as_of": "2026-11-30",
+        "eligible_model_count": 6,
         "environment_key": "down",
-        "environment_round_count": 17,
+        "environment_round_count": 18,
         "insight_kind": "direction_leader",
-        "leave_one_out_stability": 0.5,
+        "leave_one_out_stability": 1.0,
         "maturity": "ready",
         "model": {
-          "label": "Grok 4.5",
-          "model_id": "xai-grok-4-5"
+          "label": "Grok 4.6",
+          "model_id": "xai-grok-4-6"
         },
         "model_count": 1,
         "model_ids": [
-          "xai-grok-4-5"
+          "xai-grok-4-6"
         ],
-        "model_observation_count": 4,
+        "model_observation_count": 3,
         "primary_label": "Monthly down environments",
-        "round_count": 4,
+        "round_count": 3,
         "round_ids": [
-          "CB-2026-10-04-1M",
-          "CB-2026-10-06-1M",
-          "CB-2026-10-10-1M",
-          "CB-2026-10-12-1M"
+          "CB-2026-10-19-1M",
+          "CB-2026-10-22-1M",
+          "CB-2026-10-27-1M"
         ],
         "scope": "resolved_history",
         "status": "resolved",
@@ -1101,8 +1040,8 @@
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-down-leader",
@@ -1110,15 +1049,15 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-down-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
       "publication_tier": "category",
       "related": [
         {
-          "href": "/models/xai-grok-4-5/",
-          "label": "Grok 4.5"
+          "href": "/models/xai-grok-4-6/",
+          "label": "Grok 4.6"
         },
         {
           "href": "/leaderboards/market-regime-benchmark/",
@@ -1127,8 +1066,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The model averaged +1.09% across 4 shared-cohort rounds drawn from 17 resolved monthly down environments. The sample meets publication thresholds.",
-      "title": "Grok 4.5 leads when the S&P 500 is negative",
+      "summary": "The model averaged -5.55% across 3 shared-cohort rounds drawn from 18 resolved monthly down environments. The sample meets publication thresholds.",
+      "title": "Grok 4.6 leads when the S&P 500 is negative",
       "why_it_matters": "Environment-specific returns show whether a model's all-history result is broad or depends on a particular market direction."
     },
     {
@@ -1187,7 +1126,7 @@
       "context": {
         "comparison_method": "shared_round_cohort",
         "comparison_round_count": 5,
-        "data_as_of": "2026-11-23",
+        "data_as_of": "2026-11-30",
         "eligible_model_count": 7,
         "environment_key": "up",
         "environment_round_count": 31,
@@ -1218,8 +1157,8 @@
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-up-leader",
@@ -1227,7 +1166,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-up-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1334,7 +1273,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-down-leader",
@@ -1342,7 +1281,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-down-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1450,7 +1389,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-up-leader",
@@ -1458,7 +1397,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-up-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1483,68 +1422,6 @@
       "audiences": [
         "investors",
         "capital_allocators",
-        "traders"
-      ],
-      "calculations": [
-        {
-          "formula": "average allocation across newest live model portfolios",
-          "name": "aggregate_live_allocation",
-          "unit": "percentage_points",
-          "value": 29.1667
-        }
-      ],
-      "category": "current_positioning",
-      "confidence": "medium",
-      "context": {
-        "asset_label": "Taiwan Equities",
-        "asset_option_id": "TAIWAN",
-        "asset_ticker": "EWT",
-        "data_as_of": "2026-10-28",
-        "decision_dates": [
-          "2026-10-28"
-        ],
-        "model_count": 6,
-        "primary_label": "Latest live portfolios",
-        "round_count": 1,
-        "round_ids": [
-          "CB-2026-10-27-1M"
-        ],
-        "scope": "live_rounds",
-        "status": "active",
-        "status_label": "Live portfolios",
-        "track": "monthly",
-        "track_label": "Monthly"
-      },
-      "data_as_of": "2026-10-28",
-      "date": "2026-11-28",
-      "evidence": [
-        {
-          "href": "/rounds/CB-2026-10-27-1M",
-          "label": "Monthly live round",
-          "source": "rounds/CB-2026-10-27-1M"
-        }
-      ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "active-positioning-2026-10-28",
-      "importance_score": 78.0,
-      "publication_reason": "The finding is useful in its category without displacing broader signals.",
-      "publication_tier": "category",
-      "related": [
-        {
-          "href": "/risk-appetite",
-          "label": "AI Risk Appetite"
-        }
-      ],
-      "source_type": "deterministic",
-      "status": "published",
-      "summary": "Across the newest live weekly and monthly portfolios, Taiwan Equities (EWT) is the largest aggregate allocation at +29.17%.",
-      "title": "Live AI portfolios are concentrated in Taiwan Equities (EWT)",
-      "why_it_matters": "This shows the current crowding point in model capital allocation, before the open rounds receive their final market scores."
-    },
-    {
-      "audiences": [
-        "investors",
-        "capital_allocators",
         "ai_researchers"
       ],
       "calculations": [
@@ -1552,41 +1429,41 @@
           "formula": "minimum direction-level CapitalBench Score across tested market directions",
           "name": "score_floor",
           "unit": "points",
-          "value": 0.0535
+          "value": -0.2312
         },
         {
           "formula": "average of direction-level model returns",
           "name": "average_model_return",
           "unit": "percent",
-          "value": 1.0378
+          "value": 0.8761
         },
         {
           "formula": "market directions with scored model observations",
           "name": "directions_covered",
           "unit": "count",
-          "value": 3
+          "value": 2
         }
       ],
       "category": "market_environment",
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-11-23",
-        "environment_count": 3,
+        "data_as_of": "2026-11-30",
+        "environment_count": 2,
         "insight_kind": "consistency",
         "maturity": "ready",
         "minimum_direction_observations": 3,
         "model": {
-          "label": "GPT-6 Astra",
-          "model_id": "openai-gpt-6-astra"
+          "label": "Grok 4.3",
+          "model_id": "xai-grok-4-3"
         },
         "model_count": 1,
         "model_ids": [
-          "openai-gpt-6-astra"
+          "xai-grok-4-3"
         ],
-        "model_observation_count": 12,
+        "model_observation_count": 8,
         "primary_label": "Monthly environment consistency",
-        "round_count": 12,
+        "round_count": 8,
         "round_ids": [
           "CB-2026-09-04-1M",
           "CB-2026-09-09-1M",
@@ -1595,11 +1472,7 @@
           "CB-2026-09-13-1M",
           "CB-2026-09-15-1M",
           "CB-2026-09-16-1M",
-          "CB-2026-09-21-1M",
-          "CB-2026-10-04-1M",
-          "CB-2026-10-06-1M",
-          "CB-2026-10-10-1M",
-          "CB-2026-10-12-1M"
+          "CB-2026-09-21-1M"
         ],
         "scope": "resolved_history",
         "status": "resolved",
@@ -1607,8 +1480,8 @@
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-steady",
@@ -1616,15 +1489,15 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-consistency",
       "importance_score": 78.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
       "publication_tier": "category",
       "related": [
         {
-          "href": "/models/openai-gpt-6-astra/",
-          "label": "GPT-6 Astra"
+          "href": "/models/xai-grok-4-3/",
+          "label": "Grok 4.3"
         },
         {
           "href": "/leaderboards/market-regime-benchmark/",
@@ -1633,8 +1506,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "Its lowest CapitalBench Score across 3 tested market directions is 0.1, with at least 3 model observations in each included direction.",
-      "title": "GPT-6 Astra has the strongest monthly score floor",
+      "summary": "Its lowest CapitalBench Score across 2 tested market directions is -0.2, with at least 3 model observations in each included direction.",
+      "title": "Grok 4.3 has the strongest monthly score floor",
       "why_it_matters": "A stronger floor identifies models whose benchmark performance is less dependent on one favorable market direction."
     },
     {
@@ -1706,7 +1579,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-steady",
@@ -1714,7 +1587,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-consistency",
       "importance_score": 78.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1737,149 +1610,6 @@
     },
     {
       "audiences": [
-        "traders",
-        "ai_researchers",
-        "capital_allocators"
-      ],
-      "calculations": [
-        {
-          "formula": "allocation-weighted percentile of 21 trading sessions relative to SPY",
-          "name": "leader_recent_winner_tilt_score",
-          "unit": "score_100",
-          "value": 50.0
-        },
-        {
-          "formula": "allocation to the top 20% by 21 trading sessions relative to SPY",
-          "name": "leader_top_recent_winner_quintile_allocation",
-          "unit": "percentage_points",
-          "value": 0.0
-        },
-        {
-          "formula": "model tilt score minus the median score of other models in the same round",
-          "name": "leader_peer_delta",
-          "unit": "score_points",
-          "value": 38.209
-        }
-      ],
-      "category": "model_behavior",
-      "confidence": "high",
-      "context": {
-        "asset_count": 70,
-        "data_as_of": "2026-10-28",
-        "decision_date": "2026-10-28",
-        "entry_date": "2026-10-28",
-        "exit_date": "2026-11-30",
-        "model_count": 6,
-        "primary_label": "Monthly live round",
-        "result_count": 0,
-        "round_id": "CB-2026-10-27-1M",
-        "run_id": "official-20261027-1M",
-        "scope": "round",
-        "status": "active",
-        "status_label": "Live portfolios",
-        "track": "monthly",
-        "track_label": "Monthly"
-      },
-      "data_as_of": "2026-10-28",
-      "date": "2026-11-28",
-      "evidence": [
-        {
-          "href": "/rounds/CB-2026-10-27-1M",
-          "label": "Monthly round",
-          "source": "rounds/CB-2026-10-27-1M/market_data/universe_decision_context.json"
-        }
-      ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "recent-winner-tilt-CB-2026-10-27-1M",
-      "importance_score": 78.0,
-      "publication_reason": "The finding is useful in its category without displacing broader signals.",
-      "publication_tier": "category",
-      "related": [
-        {
-          "href": "/models/patterns/#recent-winner-title",
-          "label": "Model behavior patterns"
-        }
-      ],
-      "source_type": "deterministic",
-      "status": "published",
-      "summary": "Its score is 50.0 out of 100, with 0.0% in the top recent-return quintile. Claude Fable 5.1 is lowest at 4.7.",
-      "title": "Grok 4.6 has the strongest current monthly recent-winner tilt",
-      "why_it_matters": "This compares how strongly current model portfolios favor assets that had already outperformed. It describes the allocation and does not infer why the model chose it."
-    },
-    {
-      "audiences": [
-        "traders",
-        "investors",
-        "capital_allocators"
-      ],
-      "calculations": [
-        {
-          "formula": "interim model return - interim S&P 500 return",
-          "name": "best_live_alpha",
-          "unit": "percentage_points",
-          "value": 0.0
-        },
-        {
-          "formula": "interim model return - interim S&P 500 return",
-          "name": "worst_live_alpha",
-          "unit": "percentage_points",
-          "value": -14.7541
-        }
-      ],
-      "category": "live_performance",
-      "confidence": "medium",
-      "context": {
-        "best": {
-          "model_id": "xai-grok-4-6",
-          "model_label": "Grok 4.6",
-          "round_id": "CB-2026-10-27-1M"
-        },
-        "data_as_of": "2026-11-27",
-        "model_count": 6,
-        "primary_label": "Open-round interim performance",
-        "round_count": 1,
-        "round_ids": [
-          "CB-2026-10-27-1M"
-        ],
-        "scope": "live_interim",
-        "status": "active",
-        "status_label": "Interim, not final",
-        "track": "all_live",
-        "track_label": "Open weekly + monthly",
-        "worst": {
-          "model_id": "anthropic-claude-fable-5-1",
-          "model_label": "Claude Fable 5.1",
-          "round_id": "CB-2026-10-27-1M"
-        }
-      },
-      "data_as_of": "2026-11-27",
-      "date": "2026-11-28",
-      "evidence": [
-        {
-          "href": "/",
-          "label": "Live performance",
-          "source": "weekly_performance.csv"
-        }
-      ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "live-path-2026-11-27",
-      "importance_score": 77.0,
-      "publication_reason": "The finding is useful in its category without displacing broader signals.",
-      "publication_tier": "category",
-      "related": [
-        {
-          "href": "/rounds",
-          "label": "Rounds"
-        }
-      ],
-      "source_type": "deterministic",
-      "status": "published",
-      "summary": "Using the latest available interim close, Grok 4.6 in CB-2026-10-27-1M is ahead of the S&P 500 by +0.00 percentage points, while Claude Fable 5.1 in CB-2026-10-27-1M is at -14.75 percentage points.",
-      "title": "Grok 4.6 has the strongest live alpha",
-      "why_it_matters": "Live alpha is provisional, but it shows how open model portfolios are moving before the final official score."
-    },
-    {
-      "audiences": [
         "investors",
         "capital_allocators",
         "traders",
@@ -1890,50 +1620,49 @@
           "formula": "absolute difference between average up- and down-environment model returns",
           "name": "average_return_gap",
           "unit": "percentage_points",
-          "value": 3.8984
+          "value": 15.0413
         },
         {
           "formula": "average model return in down environments",
           "name": "down_average_return",
           "unit": "percent",
-          "value": -1.7461
+          "value": -14.35
         },
         {
           "formula": "average model return in up environments",
           "name": "up_average_return",
           "unit": "percent",
-          "value": 2.1523
+          "value": 0.6913
         }
       ],
       "category": "market_environment",
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-11-23",
-        "down_environment_round_count": 17,
-        "down_model_observation_count": 4,
+        "data_as_of": "2026-11-30",
+        "down_environment_round_count": 18,
+        "down_model_observation_count": 3,
         "insight_kind": "split",
         "maturity": "ready",
         "model": {
-          "label": "Claude Fable 5.1",
-          "model_id": "anthropic-claude-fable-5-1"
+          "label": "Grok 4.5",
+          "model_id": "xai-grok-4-5"
         },
         "model_count": 1,
         "model_ids": [
-          "anthropic-claude-fable-5-1"
+          "xai-grok-4-5"
         ],
         "primary_label": "Monthly up/down split",
-        "round_count": 9,
+        "round_count": 8,
         "round_ids": [
           "CB-2026-09-09-1M",
           "CB-2026-09-10-1M",
           "CB-2026-09-11-1M",
           "CB-2026-09-13-1M",
           "CB-2026-09-15-1M",
-          "CB-2026-10-04-1M",
-          "CB-2026-10-06-1M",
-          "CB-2026-10-10-1M",
-          "CB-2026-10-12-1M"
+          "CB-2026-10-19-1M",
+          "CB-2026-10-22-1M",
+          "CB-2026-10-27-1M"
         ],
         "scope": "resolved_history",
         "status": "resolved",
@@ -1943,8 +1672,8 @@
         "up_environment_round_count": 31,
         "up_model_observation_count": 5
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-split",
@@ -1952,15 +1681,15 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-split",
       "importance_score": 76.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
       "publication_tier": "category",
       "related": [
         {
-          "href": "/models/anthropic-claude-fable-5-1/",
-          "label": "Claude Fable 5.1"
+          "href": "/models/xai-grok-4-5/",
+          "label": "Grok 4.5"
         },
         {
           "href": "/leaderboards/market-regime-benchmark/",
@@ -1969,8 +1698,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The model averaged -1.75% in down environments and +2.15% in up environments, a 3.9 percentage-point gap.",
-      "title": "Claude Fable 5.1 changes most between monthly up and down environments",
+      "summary": "The model averaged -14.35% in down environments and +0.69% in up environments, a 15.0 percentage-point gap.",
+      "title": "Grok 4.5 changes most between monthly up and down environments",
       "why_it_matters": "A large directional split identifies models whose benchmark behavior is especially sensitive to the market backdrop."
     },
     {
@@ -2037,7 +1766,7 @@
         "up_model_observation_count": 4
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-split",
@@ -2045,7 +1774,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-split",
       "importance_score": 76.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2065,70 +1794,6 @@
       "summary": "The model averaged -1.51% in down environments and +1.30% in up environments, a 2.8 percentage-point gap.",
       "title": "GPT-6 Astra changes most between weekly up and down environments",
       "why_it_matters": "A large directional split identifies models whose benchmark behavior is especially sensitive to the market backdrop."
-    },
-    {
-      "audiences": [
-        "ai_researchers",
-        "capital_allocators"
-      ],
-      "calculations": [
-        {
-          "formula": "cosine similarity between live allocation vectors",
-          "name": "closest_pair_cosine_similarity",
-          "unit": "ratio",
-          "value": 1.0
-        },
-        {
-          "formula": "1 - average cosine similarity versus other live model allocation vectors",
-          "name": "outlier_average_distance",
-          "unit": "ratio",
-          "value": 0.7927
-        }
-      ],
-      "category": "model_similarity",
-      "confidence": "medium",
-      "context": {
-        "data_as_of": "2026-10-28",
-        "decision_dates": [
-          "2026-10-28"
-        ],
-        "model_count": 6,
-        "primary_label": "Latest live portfolios",
-        "round_count": 1,
-        "round_ids": [
-          "CB-2026-10-27-1M"
-        ],
-        "scope": "live_rounds",
-        "status": "active",
-        "status_label": "Live portfolios",
-        "track": "monthly",
-        "track_label": "Monthly"
-      },
-      "data_as_of": "2026-10-28",
-      "date": "2026-11-28",
-      "evidence": [
-        {
-          "href": "/models",
-          "label": "Models",
-          "source": "live parsed submissions"
-        }
-      ],
-      "generated_at": "2026-11-28T11:52:57Z",
-      "id": "model-similarity-2026-10-28",
-      "importance_score": 76.0,
-      "publication_reason": "The finding is useful in its category without displacing broader signals.",
-      "publication_tier": "category",
-      "related": [
-        {
-          "href": "/risk-appetite",
-          "label": "AI Risk Appetite"
-        }
-      ],
-      "source_type": "deterministic",
-      "status": "published",
-      "summary": "The closest live allocation pair is anthropic-claude-opus-5-5 and GPT-6 Astra with +100.00% cosine similarity. The current allocation outlier is Grok 4.6.",
-      "title": "Live model portfolios are tightly clustered",
-      "why_it_matters": "Similarity analysis shows whether models are independently converging on the same portfolio or expressing meaningfully different capital-allocation behavior."
     },
     {
       "audiences": [
@@ -2186,7 +1851,7 @@
       "context": {
         "comparison_method": "shared_round_cohort",
         "comparison_round_count": 3,
-        "data_as_of": "2026-11-23",
+        "data_as_of": "2026-11-30",
         "eligible_model_count": 7,
         "environment_key": "flat",
         "environment_round_count": 32,
@@ -2215,8 +1880,8 @@
         "track": "monthly",
         "track_label": "Monthly"
       },
-      "data_as_of": "2026-11-23",
-      "date": "2026-11-28",
+      "data_as_of": "2026-11-30",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-monthly-flat-leader",
@@ -2224,7 +1889,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-monthly-flat-leader",
       "importance_score": 74.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2335,7 +2000,7 @@
         "track_label": "Weekly"
       },
       "data_as_of": "2026-11-04",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "evidence": [
         {
           "href": "/leaderboards/market-regime-benchmark/#market-environment-insight-weekly-flat-leader",
@@ -2343,7 +2008,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2026-11-28T11:52:57Z",
+      "generated_at": "2026-11-30T23:45:49Z",
       "id": "market-environment-weekly-flat-leader",
       "importance_score": 74.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2366,13 +2031,13 @@
     }
   ],
   "publication_policy_version": "capitalbench_publication_policy_v1",
-  "run_date": "2026-11-28",
-  "run_id": "20261128T115257Z-4c36d4b87f21",
+  "run_date": "2026-11-30",
+  "run_id": "20261130T234549Z-62613d9ed439",
   "source": {
-    "build_fingerprint": "4c36d4b87f2124e66be3924fdf1f33720130690d0578c9fad25a100d60f83672",
+    "build_fingerprint": "62613d9ed4399145b48c00bf3853dea58564630041ce91b5cc3e11ddad85664e",
     "build_fingerprint_version": "capitalbench_insights_build_fingerprint_v2",
-    "capitalbench_generated_at": "2026-11-28T11:52:57Z",
-    "data_fingerprint": "8747abb221e6695e77ad92b581b3455f422e710c5cb189ac9b7289cd5d6bdfee",
+    "capitalbench_generated_at": "2026-11-30T23:45:49Z",
+    "data_fingerprint": "fdb6e136b6d7274a789ec1ca1fdbdb6c6512238c67e9d7ac5a0ecdc83bb7eb53",
     "data_fingerprint_version": "capitalbench_insights_data_fingerprint_v3",
     "input_version": "capitalbench_insights_input_v1",
     "llm": {
