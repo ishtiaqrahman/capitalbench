@@ -1,0 +1,5 @@
+# Briefing audit | CB-2026-12-14-1W
+
+Labour, inflation, monetary policy and market observations carry separate publication and observation dates. Calendars distinguish pre-entry releases from weekly and monthly holding-period events. Data on the upcoming releases were unavailable at cutoff. The model-facing text includes no links, source ledger, rankings, option mapping, manually selected return rows, quality scores, or candidate-slate commentary. The source ledger identifies the breadth data gap.
+
+The option file matches the prior Tiingo-validated October 12 universe byte for byte. Fresh Yahoo fallback histories cover all 69 noncash symbols through December 11, each with at least 252 sessions. Tiingo reported hourly allocation exhaustion. The weekly context covers 70 options in frozen order. All 68 eligible active options have quality evidence using the fixed 45/30/15/10 weights. The mechanical tables, deterministic five-lane slate with SPY, economic clusters and the description of trailing history are supplied by the production builder. Separate input verification records single inclusion and coverage before calls.

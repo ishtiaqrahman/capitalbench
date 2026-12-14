@@ -47,6 +47,12 @@ TRACK_DEFINITIONS: dict[str, dict[str, list[dict[str, str]]]] = {
 
 
 MODEL_LABELS = {
+    "openai-gpt-6-3-astra": "GPT-6.3 Astra",
+    "anthropic-claude-opus-5-5": "Claude Opus 5.5",
+    "anthropic-claude-fable-5-2": "Claude Fable 5.2",
+    "google-gemini-4-carbon": "Gemini 4 Carbon",
+    "google-gemini-4-neon": "Gemini 4 Neon",
+    "xai-grok-4-7": "Grok 4.7",
     "anthropic-claude-fable-5": "Claude Fable 5",
     "anthropic-claude-fable-5-1": "Claude Fable 5.1",
     "anthropic-claude-opus-4-7": "Claude Opus 4.7",

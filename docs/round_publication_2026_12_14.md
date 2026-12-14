@@ -1,0 +1,5 @@
+# December 14, 2026 round publication
+
+Both Portfolio V3 rounds use research frozen December 14 at 16:16:08 UTC and a prospective December 15 close entry. Weekly exit is December 22 and monthly exit is January 15, 2027. All 69 securities used fresh Yahoo fallback histories through December 11 after Tiingo rate limiting. The unchanged universe matches the October 12 Tiingo validation. The source ledger records the unavailable constituent breadth count.
+
+Each round has six valid decisions. Opus 5.5, Fable 5.2, Carbon and Grok 4.7 passed on their first attempt. GPT-6.3 Astra passed after two credit rejections. Gemini 4 Neon exhausted its 6,000-token combined reasoning and output allowance three times per horizon. The fourth attempt used a 10,000-token ceiling for Neon only, with low thinking, the same 180-second timeout and the frozen prompt and schema. This gave Neon more generation capacity than the other models. Each clean run uses the first valid response for each participant. The assembly provenance records the source of every decision. Failed attempts are ineligible.

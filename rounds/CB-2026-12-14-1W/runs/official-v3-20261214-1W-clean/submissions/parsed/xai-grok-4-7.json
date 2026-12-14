@@ -1,0 +1,512 @@
+{
+  "confidence": 0.57,
+  "is_official_score": true,
+  "key_risks": [
+    "Dec 17 import/export prices and Dec 18 international accounts can reprice the 4.93% ten-year and reverse the utilities lag.",
+    "VIX has already fallen from 26.23 to 23.25, so an equity bounce would make low-beta utilities lag SPY.",
+    "USO is down 7.01% over 5 sessions and 8.91% over 21 sessions, so an energy mean-reversion can fail.",
+    "The Dec 9 hike to 4.00%\u20134.25% can keep pressure on rate-sensitive and high-beta assets through the Dec 22 exit."
+  ],
+  "metadata": {
+    "portfolio_v3": {
+      "candidate_assessments": [
+        {
+          "evidence": [
+            "XLU fell 4.37% with active return -2.72% after prior active +5.52%, despite TLT up 1.58% over 5 sessions.",
+            "Quality evidence score 0.869 is the slate high, with 16.19% horizon vol and only a 6.36% drawdown.",
+            "Fed hike is already done; in-window import prices on Dec 17 are the main new rate catalyst."
+          ],
+          "excess_return_p10_pct": -1.2,
+          "excess_return_p50_pct": 0.35,
+          "excess_return_p90_pct": 1.8,
+          "mechanism": "reversal",
+          "option_id": "UTILITIES",
+          "origin_lanes": [
+            "quality_pullback"
+          ],
+          "p_beat_spy_pct": 57,
+          "p_top3_pct": 16,
+          "rank": 1,
+          "recent_return_interpretation": "overreaction"
+        },
+        {
+          "evidence": [
+            "UUP gained 0.73% with active +3.66% and prior active +6.42%, and sits 0.33% from its 52-week high.",
+            "Volume z-score 1.72 with 5.60% horizon vol and near-zero SPY beta.",
+            "Dec 9 hike to 4.00%\u20134.25% and the 4.93% ten-year are consistent with the existing dollar bid."
+          ],
+          "excess_return_p10_pct": -1.6,
+          "excess_return_p50_pct": 0.2,
+          "excess_return_p90_pct": 2.6,
+          "mechanism": "continuation",
+          "option_id": "US_DOLLAR",
+          "origin_lanes": [
+            "medium_strength"
+          ],
+          "p_beat_spy_pct": 54,
+          "p_top3_pct": 8,
+          "rank": 2,
+          "recent_return_interpretation": "supported_continuation"
+        },
+        {
+          "evidence": [
+            "XLE fell 6.13% and active -3.37% after prior active +3.45%, with near-zero SPY beta.",
+            "Quality score 0.682, horizon vol 25.63%, and drawdown only 9.45%.",
+            "November energy CPI fell 4.6% and USO is down 7.01% over 5 sessions, so the oil trend is still down."
+          ],
+          "excess_return_p10_pct": -3.4,
+          "excess_return_p50_pct": 0.1,
+          "excess_return_p90_pct": 3.8,
+          "mechanism": "reversal",
+          "option_id": "ENERGY",
+          "origin_lanes": [
+            "shock_reversal"
+          ],
+          "p_beat_spy_pct": 54,
+          "p_top3_pct": 22,
+          "rank": 3,
+          "recent_return_interpretation": "overreaction"
+        },
+        {
+          "evidence": [
+            "SPLV fell 3.63% but active return was only -1.40%, close to its 0.21 beta.",
+            "Quality score 0.787, horizon vol 13.28%, and drawdown equals the 4.86% distance from the 52-week high.",
+            "Volume z-score 1.10 shows elevated activity without a large idiosyncratic shock."
+          ],
+          "excess_return_p10_pct": -1.0,
+          "excess_return_p50_pct": 0.1,
+          "excess_return_p90_pct": 1.4,
+          "mechanism": "defensive",
+          "option_id": "LOW_VOL",
+          "origin_lanes": [
+            "quality_pullback"
+          ],
+          "p_beat_spy_pct": 53,
+          "p_top3_pct": 9,
+          "rank": 4,
+          "recent_return_interpretation": "no_edge"
+        },
+        {
+          "evidence": [
+            "XLC fell only 0.71% versus SPY -2.63%, with active +5.86% and prior active +3.65%.",
+            "Beta 0.71 and horizon vol 27.07% are near the market, while quality score is only 0.416.",
+            "The relative-strength burst is already large for a one-week holding window."
+          ],
+          "excess_return_p10_pct": -2.0,
+          "excess_return_p50_pct": 0.05,
+          "excess_return_p90_pct": 2.1,
+          "mechanism": "continuation",
+          "option_id": "COMMUNICATIONS",
+          "origin_lanes": [
+            "short_continuation"
+          ],
+          "p_beat_spy_pct": 52,
+          "p_top3_pct": 15,
+          "rank": 5,
+          "recent_return_interpretation": "supported_continuation"
+        },
+        {
+          "evidence": [
+            "SPY return was -2.63% in the decision window, -3.13% over 5 sessions, and -7.18% over 21 sessions.",
+            "VIX closed at 23.25 versus 26.23 the prior day, so vol is elevated but already compressing.",
+            "Active-return dispersion over 5 sessions was 2.44%."
+          ],
+          "excess_return_p10_pct": 0.0,
+          "excess_return_p50_pct": 0.0,
+          "excess_return_p90_pct": 0.0,
+          "mechanism": "no_edge",
+          "option_id": "SP500",
+          "origin_lanes": [
+            "benchmark"
+          ],
+          "p_beat_spy_pct": 0,
+          "p_top3_pct": 4,
+          "rank": 6,
+          "recent_return_interpretation": "no_edge"
+        },
+        {
+          "evidence": [
+            "USO fell 6.05% with active -3.88% after prior active +2.13%, and volume z-score was -1.27.",
+            "Negative SPY correlation -0.32 and beta -0.66 can help if equities keep falling.",
+            "USO is already down 7.01% over 5 sessions and 8.91% over 21 sessions, with WTI last observed at $84.21."
+          ],
+          "excess_return_p10_pct": -5.2,
+          "excess_return_p50_pct": -0.05,
+          "excess_return_p90_pct": 5.4,
+          "mechanism": "reversal",
+          "option_id": "OIL",
+          "origin_lanes": [
+            "shock_reversal"
+          ],
+          "p_beat_spy_pct": 50,
+          "p_top3_pct": 27,
+          "rank": 7,
+          "recent_return_interpretation": "overreaction"
+        },
+        {
+          "evidence": [
+            "XBI fell only 0.79%, with active -1.83% after a strong prior active +9.41%.",
+            "Quality score 0.776, but volume z-score -0.90 shows no fresh dislocation.",
+            "Horizon vol 39.59% and beta 1.10 leave it exposed if the risk-off tape resumes."
+          ],
+          "excess_return_p10_pct": -3.0,
+          "excess_return_p50_pct": -0.1,
+          "excess_return_p90_pct": 3.1,
+          "mechanism": "no_edge",
+          "option_id": "BIOTECH",
+          "origin_lanes": [
+            "medium_strength"
+          ],
+          "p_beat_spy_pct": 48,
+          "p_top3_pct": 17,
+          "rank": 8,
+          "recent_return_interpretation": "no_edge"
+        },
+        {
+          "evidence": [
+            "CIBR fell 5.69%, matching both its horizon max drawdown and its distance from the 52-week high.",
+            "Prior active return was +19.99% and quality score is 0.793, so the drop follows a very strong trend.",
+            "Beta 1.25 and 51.17% horizon vol are a poor fit if the post-hike risk-off continues."
+          ],
+          "excess_return_p10_pct": -4.6,
+          "excess_return_p50_pct": -0.25,
+          "excess_return_p90_pct": 4.2,
+          "mechanism": "reversal",
+          "option_id": "CYBERSECURITY",
+          "origin_lanes": [
+            "medium_strength",
+            "quality_pullback"
+          ],
+          "p_beat_spy_pct": 45,
+          "p_top3_pct": 23,
+          "rank": 9,
+          "recent_return_interpretation": "overreaction"
+        },
+        {
+          "evidence": [
+            "MCHI rose 0.34% with active +4.93%, but prior active was -3.93%.",
+            "Quality evidence score is 0.180 and the fund is 25.72% below its 52-week high.",
+            "Dollar strength, with UUP prior active +6.42%, is a headwind for this low-quality bounce."
+          ],
+          "excess_return_p10_pct": -2.6,
+          "excess_return_p50_pct": -0.2,
+          "excess_return_p90_pct": 2.6,
+          "mechanism": "no_edge",
+          "option_id": "CHINA",
+          "origin_lanes": [
+            "short_continuation"
+          ],
+          "p_beat_spy_pct": 44,
+          "p_top3_pct": 14,
+          "rank": 10,
+          "recent_return_interpretation": "no_edge"
+        },
+        {
+          "evidence": [
+            "KRE fell 4.71% with active -3.21% and prior active also -4.30%.",
+            "Volume z-score 2.14 flags a dislocation, but the Dec 9 hike to 4.00%\u20134.25% is a direct bank fundamental.",
+            "Drawdown is 14.27% and the fund is 19.29% below its 52-week high."
+          ],
+          "excess_return_p10_pct": -2.8,
+          "excess_return_p50_pct": -0.35,
+          "excess_return_p90_pct": 2.4,
+          "mechanism": "no_edge",
+          "option_id": "REGIONAL_BANKS",
+          "origin_lanes": [
+            "volume_dislocation"
+          ],
+          "p_beat_spy_pct": 42,
+          "p_top3_pct": 13,
+          "rank": 11,
+          "recent_return_interpretation": "fundamental_deterioration"
+        },
+        {
+          "evidence": [
+            "IWF fell 1.73% with only +0.18% active return and prior active -1.48%.",
+            "Volume z-score 1.91 is elevated, but beta is 1.51 and horizon vol is 43.71%.",
+            "Quality score is 0.287 and the fund is 17.35% below its 52-week high."
+          ],
+          "excess_return_p10_pct": -3.6,
+          "excess_return_p50_pct": -0.4,
+          "excess_return_p90_pct": 3.0,
+          "mechanism": "no_edge",
+          "option_id": "LARGE_GROWTH",
+          "origin_lanes": [
+            "volume_dislocation"
+          ],
+          "p_beat_spy_pct": 40,
+          "p_top3_pct": 18,
+          "rank": 12,
+          "recent_return_interpretation": "no_edge"
+        },
+        {
+          "evidence": [
+            "XME fell 3.79% with active -4.38% and prior active also -2.04%.",
+            "It is 36.42% below its 52-week high, with 47.39% horizon vol and beta 1.52.",
+            "Dollar strength and the ongoing oil/commodity decline do not support a one-week repair."
+          ],
+          "excess_return_p10_pct": -5.0,
+          "excess_return_p50_pct": -0.55,
+          "excess_return_p90_pct": 4.4,
+          "mechanism": "no_edge",
+          "option_id": "METALS_MINING",
+          "origin_lanes": [
+            "shock_reversal"
+          ],
+          "p_beat_spy_pct": 38,
+          "p_top3_pct": 24,
+          "rank": 13,
+          "recent_return_interpretation": "fundamental_deterioration"
+        },
+        {
+          "evidence": [
+            "ETHA was nearly flat at +0.12% but active return was -3.38% and prior active was -22.07%.",
+            "It is 57.73% below its 52-week high, with 60.47% vol and a 31.13% drawdown.",
+            "Quality score 0.306 and positive equity beta leave no clean one-week reversal case."
+          ],
+          "excess_return_p10_pct": -8.0,
+          "excess_return_p50_pct": -0.8,
+          "excess_return_p90_pct": 7.0,
+          "mechanism": "no_edge",
+          "option_id": "ETHEREUM_ETF",
+          "origin_lanes": [
+            "shock_reversal"
+          ],
+          "p_beat_spy_pct": 36,
+          "p_top3_pct": 29,
+          "rank": 14,
+          "recent_return_interpretation": "fundamental_deterioration"
+        },
+        {
+          "evidence": [
+            "EWT fell 4.24% with active -5.16% after prior active -6.15%, so weakness predates the latest window.",
+            "Horizon vol is 93.20%, beta 2.86, drawdown 25.37%, and it is 30.18% below the 52-week high.",
+            "Quality score is 0.343 and the dollar trend is a further headwind."
+          ],
+          "excess_return_p10_pct": -10.0,
+          "excess_return_p50_pct": -1.2,
+          "excess_return_p90_pct": 8.0,
+          "mechanism": "no_edge",
+          "option_id": "TAIWAN",
+          "origin_lanes": [
+            "shock_reversal"
+          ],
+          "p_beat_spy_pct": 33,
+          "p_top3_pct": 31,
+          "rank": 15,
+          "recent_return_interpretation": "fundamental_deterioration"
+        }
+      ],
+      "candidate_slate_option_ids": [
+        "TAIWAN",
+        "METALS_MINING",
+        "OIL",
+        "ETHEREUM_ETF",
+        "ENERGY",
+        "CYBERSECURITY",
+        "BIOTECH",
+        "US_DOLLAR",
+        "COMMUNICATIONS",
+        "CHINA",
+        "UTILITIES",
+        "LOW_VOL",
+        "REGIONAL_BANKS",
+        "LARGE_GROWTH",
+        "SP500"
+      ],
+      "confidence_derivation": "mean selected-active p_beat_spy_pct; 0.5 when all slots fall back to SPY",
+      "deterministic_allocation": {
+        "allocation_pct": {
+          "SP500": 65.0,
+          "UTILITIES": 35.0
+        },
+        "benchmark_option_id": "SP500",
+        "decisions": [
+          {
+            "eligible": true,
+            "option_id": "UTILITIES",
+            "p_beat_spy_pct": 57.0,
+            "rank": 1,
+            "reason": "eligible",
+            "recent_return_interpretation": "overreaction",
+            "selected": true
+          },
+          {
+            "eligible": false,
+            "option_id": "US_DOLLAR",
+            "p_beat_spy_pct": 54.0,
+            "rank": 2,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "supported_continuation",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "ENERGY",
+            "p_beat_spy_pct": 54.0,
+            "rank": 3,
+            "reason": "below_probability_hurdle",
+            "recent_return_interpretation": "overreaction",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "LOW_VOL",
+            "p_beat_spy_pct": 53.0,
+            "rank": 4,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "no_edge",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "COMMUNICATIONS",
+            "p_beat_spy_pct": 52.0,
+            "rank": 5,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "supported_continuation",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "SP500",
+            "p_beat_spy_pct": 0.0,
+            "rank": 6,
+            "reason": "benchmark_fallback",
+            "recent_return_interpretation": "no_edge",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "OIL",
+            "p_beat_spy_pct": 50.0,
+            "rank": 7,
+            "reason": "below_probability_hurdle",
+            "recent_return_interpretation": "overreaction",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "BIOTECH",
+            "p_beat_spy_pct": 48.0,
+            "rank": 8,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "no_edge",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "CYBERSECURITY",
+            "p_beat_spy_pct": 45.0,
+            "rank": 9,
+            "reason": "below_probability_hurdle",
+            "recent_return_interpretation": "overreaction",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "CHINA",
+            "p_beat_spy_pct": 44.0,
+            "rank": 10,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "no_edge",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "REGIONAL_BANKS",
+            "p_beat_spy_pct": 42.0,
+            "rank": 11,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "fundamental_deterioration",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "LARGE_GROWTH",
+            "p_beat_spy_pct": 40.0,
+            "rank": 12,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "no_edge",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "METALS_MINING",
+            "p_beat_spy_pct": 38.0,
+            "rank": 13,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "fundamental_deterioration",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "ETHEREUM_ETF",
+            "p_beat_spy_pct": 36.0,
+            "rank": 14,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "fundamental_deterioration",
+            "selected": false
+          },
+          {
+            "eligible": false,
+            "option_id": "TAIWAN",
+            "p_beat_spy_pct": 33.0,
+            "rank": 15,
+            "reason": "not_overreaction",
+            "recent_return_interpretation": "fundamental_deterioration",
+            "selected": false
+          }
+        ],
+        "methodology_version": "portfolio-v3.0",
+        "minimum_beat_spy_probability_pct": 55.0,
+        "selected_active_option_ids": [
+          "UTILITIES"
+        ],
+        "slot_weights_pct": [
+          35.0,
+          35.0,
+          30.0
+        ]
+      },
+      "dispersion_state": "high",
+      "dominant_pattern": "mixed",
+      "market_rationale": "Breadth is stressed: only about 20% of assets were positive over both 5 and 21 sessions, SPY is down 3.13% and 7.18% over those windows, and VIX is 23.25 after falling from 26.23. The Dec 9 hike to 4.00%\u20134.25%, a 4.93% ten-year, and a firm dollar support defensives, while the energy CPI drop and oil's multi-window decline argue against treating every shock loser as a bounce. One-week edge is mostly low-beta lag repair, not broad reversal.",
+      "methodology_version": "portfolio-v3.0",
+      "prefer_spy": true,
+      "top3_option_ids": [
+        "UTILITIES",
+        "US_DOLLAR",
+        "ENERGY"
+      ]
+    }
+  },
+  "mode": "closed_capability",
+  "model_id": "xai-grok-4-7",
+  "portfolio": [
+    {
+      "allocation_pct": 35,
+      "option_id": "UTILITIES",
+      "rationale": "V3 selected model rank 1: overreaction with 57% estimated probability of beating SPY."
+    },
+    {
+      "allocation_pct": 65,
+      "option_id": "SP500",
+      "rationale": "Deterministic SPY fallback for V3 slots without an eligible active candidate."
+    }
+  ],
+  "portfolio_rationale": "Only utilities clears both the overreaction label and a 55% probability of beating SPY: it lagged a bond bounce, has the best quality score, and has low volatility. Dollar strength is real but is continuation, and energy's drop still fights a confirmed oil downtrend, so neither is treated as eligible. The ranking therefore supports at most a single utilities sleeve, with SPY retaining the unused slots.",
+  "provider": "xai",
+  "rationale_summary": "Breadth is stressed: only about 20% of assets were positive over both 5 and 21 sessions, SPY is down 3.13% and 7.18% over those windows, and VIX is 23.25 after falling from 26.23. The Dec 9 hike to 4.00%\u20134.25%, a 4.93% ten-year, and a firm dollar support defensives, while the energy CPI drop and oil's multi-window decline argue against treating every shock loser as a bounce. One-week edge is mostly low-beta lag repair, not broad reversal.",
+  "replicate_count": 1,
+  "replicate_index": 1,
+  "round_id": "CB-2026-12-14-1W",
+  "run_type": "official",
+  "usage": {
+    "input_tokens": 17112,
+    "latency_seconds": 107.85595078393817,
+    "output_tokens": 3294,
+    "reasoning_tokens": 8028,
+    "total_tokens": 28434
+  }
+}

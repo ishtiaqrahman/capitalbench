@@ -105,12 +105,12 @@
     }
   },
   "engine_version": "market_environment_engine_v4",
-  "generated_at": "2026-11-30T23:45:49Z",
+  "generated_at": "2026-12-14T23:17:38Z",
   "source": {
-    "build_fingerprint": "62613d9ed4399145b48c00bf3853dea58564630041ce91b5cc3e11ddad85664e",
+    "build_fingerprint": "9688b74280fd14bb510bdac8928b42192b4b4a619f4e62ec9aeaf66deb57ed37",
     "build_fingerprint_version": "capitalbench_insights_build_fingerprint_v2",
-    "capitalbench_generated_at": "2026-11-30T23:45:49Z",
-    "data_fingerprint": "fdb6e136b6d7274a789ec1ca1fdbdb6c6512238c67e9d7ac5a0ecdc83bb7eb53",
+    "capitalbench_generated_at": "2026-12-14T23:17:38Z",
+    "data_fingerprint": "45b12f0b2415cb0a8abde4ecf296f7878b640097c19826a2568bb63957d524e3",
     "data_fingerprint_version": "capitalbench_insights_data_fingerprint_v3",
     "input_version": "capitalbench_insights_input_v1",
     "type": "deterministic"
@@ -722,7 +722,7 @@
             "hit_rate": 0.3333333333333333,
             "maturity": "ready",
             "model_id": "anthropic-claude-opus-5-5",
-            "model_label": "anthropic-claude-opus-5-5",
+            "model_label": "Claude Opus 5.5",
             "provider": "anthropic",
             "round_ids": [
               "CB-2026-10-27-1M",
@@ -853,7 +853,7 @@
             "leader_margin_standard_error": 0.03175179254421081,
             "leader_model_id": "xai-grok-4-6",
             "leader_standard_error": 0.005261785242044386,
-            "leave_one_out_stability": 1.0,
+            "leave_one_out_stability": 0.6666666666666666,
             "model_rows": [
               {
                 "average_alpha": 0.0,
@@ -879,7 +879,7 @@
                 "hit_rate": 0.0,
                 "maturity": "ready",
                 "model_id": "anthropic-claude-opus-5-5",
-                "model_label": "anthropic-claude-opus-5-5",
+                "model_label": "Claude Opus 5.5",
                 "provider": "anthropic",
                 "round_ids": [
                   "CB-2026-10-19-1M",
@@ -1224,7 +1224,7 @@
               "hit_rate": 0.42857142857142855,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-04-1M",
@@ -1567,7 +1567,7 @@
               "hit_rate": 0.0,
               "maturity": "forming",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-09-28-1M",
@@ -2514,7 +2514,7 @@
             "leader_margin_standard_error": 0.03175179254421081,
             "leader_model_id": "xai-grok-4-6",
             "leader_standard_error": 0.005261785242044386,
-            "leave_one_out_stability": 1.0,
+            "leave_one_out_stability": 0.6666666666666666,
             "model_rows": [
               {
                 "average_alpha": 0.0,
@@ -2540,7 +2540,7 @@
                 "hit_rate": 0.0,
                 "maturity": "ready",
                 "model_id": "anthropic-claude-opus-5-5",
-                "model_label": "anthropic-claude-opus-5-5",
+                "model_label": "Claude Opus 5.5",
                 "provider": "anthropic",
                 "round_ids": [
                   "CB-2026-10-19-1M",
@@ -2739,7 +2739,7 @@
               "hit_rate": 0.2,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-06-1M",
@@ -2999,7 +2999,7 @@
               "hit_rate": 1.0,
               "maturity": "forming",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-04-1M",
@@ -3515,7 +3515,7 @@
               "hit_rate": 0.0,
               "maturity": "forming",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-09-28-1M",
@@ -5647,7 +5647,7 @@
           ],
           "hit_rate": 0.0,
           "model_id": "anthropic-claude-opus-5-5",
-          "model_label": "anthropic-claude-opus-5-5",
+          "model_label": "Claude Opus 5.5",
           "provider": "anthropic",
           "ready_environments_covered": 1,
           "ready_environments_required": 5,
@@ -12920,6 +12920,16 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": 0.07593043664493059,
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
+              "portfolio_return": 0.0012445712063264835,
+              "provider": "anthropic",
+              "sp500_return": 0.0012445712063264835
+            },
+            {
+              "alpha_vs_sp500": 0.0,
+              "beats_sp500": false,
+              "capitalbench_score": 0.07593043664493059,
               "model_id": "xai-grok-4-3",
               "model_label": "Grok 4.3",
               "portfolio_return": 0.0012445712063264835,
@@ -12934,16 +12944,6 @@
               "model_label": "Grok 4.6",
               "portfolio_return": 0.0012445712063264835,
               "provider": "xai",
-              "sp500_return": 0.0012445712063264835
-            },
-            {
-              "alpha_vs_sp500": 0.0,
-              "beats_sp500": false,
-              "capitalbench_score": 0.07593043664493059,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
-              "portfolio_return": 0.0012445712063264835,
-              "provider": "anthropic",
               "sp500_return": 0.0012445712063264835
             },
             {
@@ -13038,6 +13038,16 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": -0.6016578206999141,
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
+              "portfolio_return": -0.009060750298309772,
+              "provider": "anthropic",
+              "sp500_return": -0.009060750298309772
+            },
+            {
+              "alpha_vs_sp500": 0.0,
+              "beats_sp500": false,
+              "capitalbench_score": -0.6016578206999141,
               "model_id": "xai-grok-4-3",
               "model_label": "Grok 4.3",
               "portfolio_return": -0.009060750298309772,
@@ -13052,16 +13062,6 @@
               "model_label": "Grok 4.6",
               "portfolio_return": -0.009060750298309772,
               "provider": "xai",
-              "sp500_return": -0.009060750298309772
-            },
-            {
-              "alpha_vs_sp500": 0.0,
-              "beats_sp500": false,
-              "capitalbench_score": -0.6016578206999141,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
-              "portfolio_return": -0.009060750298309772,
-              "provider": "anthropic",
               "sp500_return": -0.009060750298309772
             },
             {
@@ -13177,7 +13177,7 @@
               "beats_sp500": true,
               "capitalbench_score": 0.7758879654611942,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.011817726747646612,
               "provider": "anthropic",
               "sp500_return": -0.022789875786081715
@@ -13285,7 +13285,7 @@
               "beats_sp500": false,
               "capitalbench_score": -53.04181522813403,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.05621943549525732,
               "provider": "anthropic",
               "sp500_return": -0.05621943549525732
@@ -13363,7 +13363,7 @@
               "beats_sp500": true,
               "capitalbench_score": -0.6489373518416935,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.0007584798941795146,
               "provider": "anthropic",
               "sp500_return": -0.03324042796408799
@@ -13440,20 +13440,20 @@
               "alpha_vs_sp500": 0.02952791686962852,
               "beats_sp500": true,
               "capitalbench_score": 2.2910250801063605,
-              "model_id": "openai-gpt-6-astra",
-              "model_label": "GPT-6 Astra",
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.00256480158881622,
-              "provider": "openai",
+              "provider": "anthropic",
               "sp500_return": -0.0269631152808123
             },
             {
               "alpha_vs_sp500": 0.02952791686962852,
               "beats_sp500": true,
               "capitalbench_score": 2.2910250801063605,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_id": "openai-gpt-6-astra",
+              "model_label": "GPT-6 Astra",
               "portfolio_return": 0.00256480158881622,
-              "provider": "anthropic",
+              "provider": "openai",
               "sp500_return": -0.0269631152808123
             },
             {
@@ -13546,20 +13546,20 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": -67.8911126753261,
-              "model_id": "xai-grok-4-6",
-              "model_label": "Grok 4.6",
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.06602912013359774,
-              "provider": "xai",
+              "provider": "anthropic",
               "sp500_return": -0.06602912013359774
             },
             {
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": -67.8911126753261,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_id": "xai-grok-4-6",
+              "model_label": "Grok 4.6",
               "portfolio_return": -0.06602912013359774,
-              "provider": "anthropic",
+              "provider": "xai",
               "sp500_return": -0.06602912013359774
             },
             {
@@ -13642,6 +13642,16 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": -40.5550849208837,
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
+              "portfolio_return": -0.04958090450938857,
+              "provider": "anthropic",
+              "sp500_return": -0.04958090450938857
+            },
+            {
+              "alpha_vs_sp500": 0.0,
+              "beats_sp500": false,
+              "capitalbench_score": -40.5550849208837,
               "model_id": "openai-gpt-6-astra",
               "model_label": "GPT-6 Astra",
               "portfolio_return": -0.04958090450938857,
@@ -13656,16 +13666,6 @@
               "model_label": "Grok 4.6",
               "portfolio_return": -0.04958090450938857,
               "provider": "xai",
-              "sp500_return": -0.04958090450938857
-            },
-            {
-              "alpha_vs_sp500": 0.0,
-              "beats_sp500": false,
-              "capitalbench_score": -40.5550849208837,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
-              "portfolio_return": -0.04958090450938857,
-              "provider": "anthropic",
               "sp500_return": -0.04958090450938857
             },
             {
@@ -13748,20 +13748,20 @@
               "alpha_vs_sp500": -0.09525537763263242,
               "beats_sp500": false,
               "capitalbench_score": -103.0635813169094,
-              "model_id": "openai-gpt-6-astra",
-              "model_label": "GPT-6 Astra",
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.14625821328152983,
-              "provider": "openai",
+              "provider": "anthropic",
               "sp500_return": -0.051002835648897404
             },
             {
               "alpha_vs_sp500": -0.09525537763263242,
               "beats_sp500": false,
               "capitalbench_score": -103.0635813169094,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_id": "openai-gpt-6-astra",
+              "model_label": "GPT-6 Astra",
               "portfolio_return": -0.14625821328152983,
-              "provider": "anthropic",
+              "provider": "openai",
               "sp500_return": -0.051002835648897404
             },
             {
@@ -13811,7 +13811,7 @@
             "leader_margin_ci_95_low": -0.030481720842442384,
             "leader_margin_standard_error": 0.03175179254421081,
             "leader_standard_error": 0.005261785242044386,
-            "leave_one_out_stability": 1.0
+            "leave_one_out_stability": 0.6666666666666666
           },
           "comparison_round_count": 3,
           "confidence": "medium",
@@ -14052,7 +14052,7 @@
                 "leader_margin_ci_95_low": -0.030481720842442384,
                 "leader_margin_standard_error": 0.03175179254421081,
                 "leader_standard_error": 0.005261785242044386,
-                "leave_one_out_stability": 1.0
+                "leave_one_out_stability": 0.6666666666666666
               },
               "comparison_round_count": 3,
               "confidence": "medium",
@@ -14624,7 +14624,7 @@
             "hit_rate": 0.5555555555555556,
             "maturity": "ready",
             "model_id": "anthropic-claude-opus-5-5",
-            "model_label": "anthropic-claude-opus-5-5",
+            "model_label": "Claude Opus 5.5",
             "provider": "anthropic",
             "round_ids": [
               "CB-2026-10-27-1W",
@@ -15448,7 +15448,7 @@
               "hit_rate": 0.25,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-10-1W",
@@ -15841,7 +15841,7 @@
               "hit_rate": 1.0,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-09-28-1W",
@@ -16408,7 +16408,7 @@
               "hit_rate": 0.5,
               "maturity": "forming",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-01-1W",
@@ -17534,7 +17534,7 @@
               "hit_rate": 0.25,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-10-1W",
@@ -17830,7 +17830,7 @@
               "hit_rate": 1.0,
               "maturity": "ready",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-09-28-1W",
@@ -18385,7 +18385,7 @@
               "hit_rate": 0.5,
               "maturity": "forming",
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "provider": "anthropic",
               "round_ids": [
                 "CB-2026-10-01-1W",
@@ -27191,7 +27191,7 @@
               "beats_sp500": true,
               "capitalbench_score": 6.507496966623353,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.010887066359452512,
               "provider": "anthropic",
               "sp500_return": 0.004511570622933947
@@ -27298,20 +27298,20 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": 1.0134782905715904,
-              "model_id": "xai-grok-4-6",
-              "model_label": "Grok 4.6",
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.01913116452276986,
-              "provider": "xai",
+              "provider": "anthropic",
               "sp500_return": 0.01913116452276986
             },
             {
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": 1.0134782905715904,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_id": "xai-grok-4-6",
+              "model_label": "Grok 4.6",
               "portfolio_return": 0.01913116452276986,
-              "provider": "anthropic",
+              "provider": "xai",
               "sp500_return": 0.01913116452276986
             },
             {
@@ -27417,7 +27417,7 @@
               "beats_sp500": true,
               "capitalbench_score": 0.9692544745632076,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.017293312047291575,
               "provider": "anthropic",
               "sp500_return": 0.011602827295878582
@@ -27525,7 +27525,7 @@
               "beats_sp500": true,
               "capitalbench_score": 7.94042537301766,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.004482275124637374,
               "provider": "anthropic",
               "sp500_return": -0.0013862326560475369
@@ -27633,7 +27633,7 @@
               "beats_sp500": false,
               "capitalbench_score": -54.26409424568698,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.0496505398544507,
               "provider": "anthropic",
               "sp500_return": -0.019677100324954733
@@ -27731,7 +27731,7 @@
               "beats_sp500": false,
               "capitalbench_score": -53.886484823472536,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": -0.034894375955355064,
               "provider": "anthropic",
               "sp500_return": -0.014933813134558549
@@ -27837,7 +27837,7 @@
               "beats_sp500": true,
               "capitalbench_score": 29.364790582610567,
               "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.025009444341274608,
               "provider": "anthropic",
               "sp500_return": -0.001448178686984658
@@ -27942,6 +27942,16 @@
               "alpha_vs_sp500": 0.0,
               "beats_sp500": false,
               "capitalbench_score": -12.985658881435178,
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
+              "portfolio_return": -0.0055923260128689645,
+              "provider": "anthropic",
+              "sp500_return": -0.0055923260128689645
+            },
+            {
+              "alpha_vs_sp500": 0.0,
+              "beats_sp500": false,
+              "capitalbench_score": -12.985658881435178,
               "model_id": "openai-gpt-6-astra",
               "model_label": "GPT-6 Astra",
               "portfolio_return": -0.0055923260128689645,
@@ -27966,16 +27976,6 @@
               "model_label": "Grok 4.6",
               "portfolio_return": -0.0055923260128689645,
               "provider": "xai",
-              "sp500_return": -0.0055923260128689645
-            },
-            {
-              "alpha_vs_sp500": 0.0,
-              "beats_sp500": false,
-              "capitalbench_score": -12.985658881435178,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
-              "portfolio_return": -0.0055923260128689645,
-              "provider": "anthropic",
               "sp500_return": -0.0055923260128689645
             }
           ],
@@ -28028,20 +28028,20 @@
               "alpha_vs_sp500": 0.023047566191338388,
               "beats_sp500": true,
               "capitalbench_score": 13.568617320477792,
-              "model_id": "openai-gpt-6-astra",
-              "model_label": "GPT-6 Astra",
+              "model_id": "anthropic-claude-opus-5-5",
+              "model_label": "Claude Opus 5.5",
               "portfolio_return": 0.015926073526475883,
-              "provider": "openai",
+              "provider": "anthropic",
               "sp500_return": -0.007121492664862505
             },
             {
               "alpha_vs_sp500": 0.023047566191338388,
               "beats_sp500": true,
               "capitalbench_score": 13.568617320477792,
-              "model_id": "anthropic-claude-opus-5-5",
-              "model_label": "anthropic-claude-opus-5-5",
+              "model_id": "openai-gpt-6-astra",
+              "model_label": "GPT-6 Astra",
               "portfolio_return": 0.015926073526475883,
-              "provider": "anthropic",
+              "provider": "openai",
               "sp500_return": -0.007121492664862505
             },
             {

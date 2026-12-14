@@ -1,0 +1,45 @@
+run_id: official-v3-20261214-1M-clean
+round_id: CB-2026-12-14-1M
+run_type: official
+mode: closed_capability
+mock: false
+created_at_utc: '2026-12-14T16:16:14.120839+00:00'
+models_config_file: configs/models.v2.yaml
+models_path: configs/models.v2.yaml
+pricing_path: null
+replicates: 1
+allow_real_api_calls: true
+official_score_eligible: true
+model_roster_version: portfolio-v3-roster-29e042a4d787
+expected_model_ids:
+- anthropic-claude-opus-5-5
+- openai-gpt-6-3-astra
+- anthropic-claude-fable-5-2
+- google-gemini-4-carbon
+- xai-grok-4-7
+- google-gemini-4-neon
+model_count: 6
+valid_submissions: 6
+invalid_submissions: 0
+model_ids:
+- anthropic-claude-opus-5-5
+- openai-gpt-6-3-astra
+- anthropic-claude-fable-5-2
+- google-gemini-4-carbon
+- xai-grok-4-7
+- google-gemini-4-neon
+loaded_models: 19
+skipped_models: 13
+completed_at_utc: '2026-12-14T23:17:13.967583+00:00'
+format_retry: false
+notes: Four valid first decisions plus the first valid Astra and Neon retries. Astra
+  received two credit errors. Neon exhausted 6000 tokens three times. Its technical
+  retry used a 10000-token combined limit at low thinking with the original timeout,
+  frozen prompt and schema.
+assembly_source_run_ids:
+- official-v3-20261214-1M
+- retry-astra-funded-1M
+- retry-neon-10000-1M
+operator_selected_official: true
+accepted_at_utc: '2026-12-14T23:17:25.918676+00:00'
+resolution_due_at_utc: '2027-01-15T23:30:00+00:00'

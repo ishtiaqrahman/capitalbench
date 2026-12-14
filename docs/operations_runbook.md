@@ -43,6 +43,11 @@ tokens, and raw provider responses.
    repeats the check before publication. The four-model experiment roster must
    never be used for a production portfolio round.
 
+   Beginning with the December 14, 2026 round pair, the six-model roster is
+   Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Carbon,
+   Gemini 4 Neon, and Grok 4.7. Fable 5.1, GPT-6 Astra, Gemini 4 Argon,
+   Grok 4.5, and Grok 4.6 retire from new rounds on that date.
+
    Claude Opus 4.7 is retired from new rounds effective July 21, 2026. It
    remains in the registry and in historical data. Do not remove it from old
    manifests or results. Anthropic credentials are still required while Claude

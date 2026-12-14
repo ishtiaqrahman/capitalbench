@@ -32,6 +32,9 @@ models:
     notes: Retired from new CapitalBench production rounds on September 4, 2026 America/Toronto; preserved for historical and retrospective use.
 
   - model_id: openai-gpt-6-astra
+    retired_at_utc: "2026-12-14T16:11:37Z"
+    retirement_reason: Operator-directed December production roster refresh.
+    successor_model_id: openai-gpt-6-3-astra
     provider: openai
     api_model_name: gpt-6-astra
     enabled: true
@@ -140,6 +143,9 @@ models:
         output: 50.0
 
   - model_id: anthropic-claude-fable-5-1
+    retired_at_utc: "2026-12-14T16:11:37Z"
+    retirement_reason: Operator-directed December production roster refresh.
+    successor_model_id: anthropic-claude-fable-5-2
     provider: anthropic
     api_model_name: claude-fable-5-1
     enabled: true
@@ -177,6 +183,9 @@ models:
     notes: Historical participant; preserve all frozen rounds and results.
 
   - model_id: google-gemini-4-argon
+    retired_at_utc: "2026-12-14T16:11:37Z"
+    retirement_reason: Operator-directed December production roster refresh.
+    successor_model_id: google-gemini-4-carbon
     provider: google
     api_model_name: gemini-4-argon
     enabled: true
@@ -206,6 +215,8 @@ models:
     notes: Historical participant; preserve all submissions, results, profiles, comparison sets, and frozen rosters.
 
   - model_id: xai-grok-4-5
+    retired_at_utc: "2026-12-14T16:11:37Z"
+    retirement_reason: Operator-directed December production roster refresh.
     provider: xai
     api_model_name: grok-4.5
     enabled: true
@@ -220,6 +231,9 @@ models:
     notes: CapitalBench production portfolio participant.
 
   - model_id: xai-grok-4-6
+    retired_at_utc: "2026-12-14T16:11:37Z"
+    retirement_reason: Operator-directed December production roster refresh.
+    successor_model_id: xai-grok-4-7
     provider: xai
     api_model_name: grok-4.6
     enabled: true
@@ -237,3 +251,63 @@ models:
         base_input: 2.0
         cached_input: 0.5
         output: 6.0
+
+  - model_id: openai-gpt-6-3-astra
+    provider: openai
+    api_model_name: gpt-6.3-astra
+    enabled: true
+    mode: closed_capability
+    temperature: 0
+    max_completion_tokens: 6000
+    max_wall_clock_seconds: 180
+    reasoning_effort: low
+    first_eligible_round: CB-2026-12-14-1M
+    first_eligible_date_utc: "2026-12-14T16:11:37Z"
+
+  - model_id: anthropic-claude-fable-5-2
+    provider: anthropic
+    api_model_name: claude-fable-5-2
+    enabled: true
+    mode: closed_capability
+    temperature: 0
+    max_completion_tokens: 6000
+    max_wall_clock_seconds: 180
+    reasoning_effort: low
+    first_eligible_round: CB-2026-12-14-1M
+    first_eligible_date_utc: "2026-12-14T16:11:37Z"
+
+  - model_id: google-gemini-4-carbon
+    provider: google
+    api_model_name: gemini-4-carbon
+    enabled: true
+    mode: closed_capability
+    temperature: 0
+    max_completion_tokens: 6000
+    max_wall_clock_seconds: 180
+    reasoning_effort: low
+    first_eligible_round: CB-2026-12-14-1M
+    first_eligible_date_utc: "2026-12-14T16:11:37Z"
+
+  - model_id: xai-grok-4-7
+    provider: xai
+    api_model_name: grok-4.7
+    enabled: true
+    mode: closed_capability
+    temperature: 0
+    max_completion_tokens: 6000
+    max_wall_clock_seconds: 180
+    reasoning_effort: low
+    first_eligible_round: CB-2026-12-14-1M
+    first_eligible_date_utc: "2026-12-14T16:11:37Z"
+
+  - model_id: google-gemini-4-neon
+    provider: google
+    api_model_name: gemini-4-neon
+    enabled: true
+    mode: closed_capability
+    temperature: 0
+    max_completion_tokens: 6000
+    max_wall_clock_seconds: 180
+    reasoning_effort: low
+    first_eligible_round: CB-2026-12-14-1M
+    first_eligible_date_utc: "2026-12-14T16:11:37Z"

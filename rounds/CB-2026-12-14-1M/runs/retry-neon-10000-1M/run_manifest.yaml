@@ -1,0 +1,31 @@
+run_id: retry-neon-10000-1M
+round_id: CB-2026-12-14-1M
+run_type: official
+mode: closed_capability
+mock: false
+created_at_utc: '2026-12-14T23:16:25.652325+00:00'
+models_config_file: output/retry-configs/dec14-neon-10000.yaml
+models_path: output/retry-configs/dec14-neon-10000.yaml
+pricing_path: null
+replicates: 1
+allow_real_api_calls: true
+official_score_eligible: false
+model_roster_version: portfolio-v3-roster-29e042a4d787
+expected_model_ids:
+- anthropic-claude-opus-5-5
+- openai-gpt-6-3-astra
+- anthropic-claude-fable-5-2
+- google-gemini-4-carbon
+- xai-grok-4-7
+- google-gemini-4-neon
+model_count: 1
+valid_submissions: 1
+invalid_submissions: 0
+model_ids:
+- google-gemini-4-neon
+loaded_models: 1
+skipped_models: 0
+completed_at_utc: '2026-12-14T23:17:11.382374+00:00'
+format_retry: true
+notes: Format-retry source run; preserved for audit and never independently eligible
+  for public official scoring.

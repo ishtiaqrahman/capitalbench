@@ -26,6 +26,19 @@ export interface ChangelogEntry {
 
 export const changelogEntries: ChangelogEntry[] = [
   {
+    id: "2026-12-14-production-roster",
+    date: "2026-12-14",
+    title: "December rounds introduce five model participants",
+    category: "Benchmark",
+    status: "published",
+    summary: "Gemini 4 Carbon, Gemini 4 Neon, GPT-6.3 Astra, Claude Fable 5.2 and Grok 4.7 join Claude Opus 5.5 in the six-model weekly and monthly rounds.",
+    details: [
+      "Gemini 4 Argon, GPT-6 Astra, Claude Fable 5.1, Grok 4.5 and Grok 4.6 retired from new rounds on December 14.",
+      "The new lineup starts a fresh comparison period for each horizon."
+    ],
+    links: [{ label: "Model profiles", href: "/models" }]
+  },
+  {
     id: "2026-09-03-claude-fable-5-1-added",
     date: "2026-09-03",
     title: "Claude Fable 5.1 replaces Fable 5 in future rounds",

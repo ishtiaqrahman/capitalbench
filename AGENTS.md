@@ -32,8 +32,8 @@ provider-supported reasoning setting that still returns the required valid
 structured decision. Technical or formatting retries must remain disclosed and
 must never be used to seek a different portfolio.
 
-The active production roster has six models: GPT-6 Astra, Grok 4.5, Grok 4.6,
-Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.1.
+The active production roster from 2026-12-14T16:11:37Z has six models: GPT-6.3 Astra,
+Grok 4.7, Gemini 4 Carbon, Gemini 4 Neon, Claude Opus 5.5, and Claude Fable 5.2.
 Grok 4.3 is permanently retired from future rounds by operator direction
 effective `2026-10-18T02:19:42Z` (October 17 in America/Toronto), with no
 designated successor. Preserve its registry entry, historical submissions,
