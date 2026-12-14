@@ -1,4 +1,4 @@
-import apiReadModel from "../generated/apiReadModel.js";
+import apiReadModel from "../generated/workerReadModel.js";
 import { benchmarkSetById, buildBenchmarkSetsData } from "./benchmarkSets.js";
 import { cumulativeCapitalBenchScore } from "./capitalBenchScore.js";
 import { featuredInsightRows, publishedInsightRows } from "./insights.js";
