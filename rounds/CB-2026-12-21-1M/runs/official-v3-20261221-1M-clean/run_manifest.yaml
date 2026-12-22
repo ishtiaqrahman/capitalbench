@@ -1,0 +1,43 @@
+run_id: official-v3-20261221-1M-clean
+round_id: CB-2026-12-21-1M
+run_type: official
+mode: closed_capability
+mock: false
+created_at_utc: '2026-12-22T03:10:08.183056+00:00'
+models_config_file: configs/models.v2.yaml
+models_path: configs/models.v2.yaml
+pricing_path: null
+replicates: 1
+allow_real_api_calls: true
+official_score_eligible: true
+model_roster_version: portfolio-v3-roster-07171c5d9540
+expected_model_ids:
+- anthropic-claude-opus-5-6
+- openai-gpt-6-3-astra
+- anthropic-claude-fable-5-2
+- google-gemini-4-carbon
+- xai-grok-4-7
+- google-gemini-4-neon
+model_count: 6
+valid_submissions: 6
+invalid_submissions: 0
+model_ids:
+- anthropic-claude-opus-5-6
+- openai-gpt-6-3-astra
+- anthropic-claude-fable-5-2
+- google-gemini-4-carbon
+- xai-grok-4-7
+- google-gemini-4-neon
+loaded_models: 20
+skipped_models: 14
+completed_at_utc: '2026-12-22T03:15:57.320598+00:00'
+format_retry: false
+notes: Five valid first responses plus the first valid Gemini 4 Neon retry. Neon exhausted
+  its combined 6000 tokens and omitted dispersion_state. Only Neon received a 10000-token
+  limit on retry with unchanged low thinking, timeout, schema and input.
+assembly_source_run_ids:
+- official-v3-20261221-1M
+- retry-neon-10000-1M
+operator_selected_official: true
+accepted_at_utc: '2026-12-22T03:16:27.584687+00:00'
+resolution_due_at_utc: '2027-01-22T23:30:00+00:00'

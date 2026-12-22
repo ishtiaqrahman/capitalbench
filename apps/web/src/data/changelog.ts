@@ -26,6 +26,17 @@ export interface ChangelogEntry {
 
 export const changelogEntries: ChangelogEntry[] = [
   {
+    id: "2026-12-21-opus-5-6",
+    date: "2026-12-21",
+    title: "Claude Opus 5.6 replaces Opus 5.5 in new rounds",
+    category: "Benchmark",
+    status: "updated",
+    summary: "The weekly and monthly rosters keep six participants. Opus 5.5 retains its results and its place in previously frozen rounds.",
+    details: [
+      "Opus 5.6 starts a new comparison period with its first accepted round.",
+    ],
+  },
+  {
     id: "2026-12-14-production-roster",
     date: "2026-12-14",
     title: "December rounds introduce five model participants",

@@ -1,0 +1,5 @@
+# Briefing audit for CB-2026-12-21-1W
+
+The dated ledger separates observations from updates and flags missing directional breadth. The briefing limits the calendar to the holding period and contains no URLs, citations, forecasts of returns, option mappings, rankings, subjective analysis, selected return rows, quality scores or slate commentary.
+
+Tiingo returned HTTP 429 for hourly allocation exhaustion. The option file is byte-identical to the October 12 Tiingo validation with 69 tickers passing. The built-in Yahoo fallback supplied all 69 histories through December 21 with at least 252 sessions each. Both horizons use the same source observations. The complete context follows frozen order across 70 options including cash. All 68 eligible options have quality evidence. The V3 builder supplies the fixed 45/30/15/10 evidence without quotas, five-lane slate including SPY, exposure clusters and descriptive history. The context, quality table and slate each occur once. No holding-period prices are included.

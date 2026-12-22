@@ -38,6 +38,8 @@ const MODEL_LABELS = {
   "anthropic-claude-opus-4-7": "Claude Opus 4.7",
   "anthropic-claude-opus-4-8": "Claude Opus 4.8",
   "anthropic-claude-opus-5": "Claude Opus 5",
+  "anthropic-claude-opus-5-5": "Claude Opus 5.5",
+  "anthropic-claude-opus-5-6": "Claude Opus 5.6",
   "google-gemini-3-1-pro": "Gemini 3.1 Pro",
   "google-gemini-4-argon": "Gemini 4 Argon",
   "openai-gpt-6-3-astra": "GPT-6.3 Astra",

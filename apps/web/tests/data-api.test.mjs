@@ -696,15 +696,21 @@ test("round concentration endpoint returns consensus and concentration data", as
 });
 
 test("model holdings and asset holder endpoints filter correctly", async () => {
-  const holdings = await apiGet("/api/v1/models/openai-gpt-5-5/holdings?scope=active&track=weekly");
-  const holders = await apiGet("/api/v1/assets/SEMICONDUCTORS/model-holders?scope=active&track=all");
+  const roundId = latestRoundId("weekly", { status: "active" });
+  const allocation = officialRowsForReadModel(apiReadModel, apiReadModel.allocations)
+    .find((row) => row.round_id === roundId);
+  assert.ok(allocation);
+  const { model_id: modelId, option_id: optionId } = allocation;
+  const holdings = await apiGet(`/api/v1/models/${modelId}/holdings?scope=active&track=weekly`);
+  const holders = await apiGet(`/api/v1/assets/${optionId}/model-holders?scope=active&track=all`);
 
   assert.equal(holdings.status, 200);
-  assert.equal(holdings.body.model_id, "openai-gpt-5-5");
-  assert.ok(holdings.body.data.every((row) => row.model_id === "openai-gpt-5-5"));
+  assert.equal(holdings.body.model_id, modelId);
+  assert.ok(holdings.body.data.every((row) => row.model_id === modelId && row.track === "weekly"));
+  assert.ok(holdings.body.data.some((row) => row.round_id === roundId && row.option_id === optionId));
   assert.equal(holders.status, 200);
   assert.equal(holders.body.group_by, "model");
-  assert.ok(holders.body.data.length > 0);
+  assert.ok(holders.body.data.some((row) => row.key === modelId));
   assert.equal(holders.body.portfolio_count, holders.body.holder_portfolio_count);
   assert.ok(holders.body.eligible_portfolio_count >= holders.body.holder_portfolio_count);
   assertApproxEqual(

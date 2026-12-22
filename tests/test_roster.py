@@ -47,9 +47,18 @@ EXPECTED_POST_FABLE_5_RETIREMENT_MODEL_IDS = (
 
 def test_canonical_portfolio_v2_roster_preserves_history_and_adds_successors() -> None:
     assert set(canonical_portfolio_v2_model_ids()) == EXPECTED_PORTFOLIO_V2_MODEL_IDS | {
+        "anthropic-claude-opus-5-6",
         "openai-gpt-6-astra", "anthropic-claude-opus-5-5", "google-gemini-4-argon",
         "openai-gpt-6-3-astra", "anthropic-claude-fable-5-2", "google-gemini-4-carbon", "xai-grok-4-7", "google-gemini-4-neon"
     }
+
+
+def test_opus_56_replaces_only_opus_55_at_cutover() -> None:
+    before = set(active_portfolio_v2_model_ids("2026-12-22T03:02:17Z"))
+    after = set(active_portfolio_v2_model_ids("2026-12-22T03:02:18Z"))
+    assert len(before) == len(after) == 6
+    assert before - after == {"anthropic-claude-opus-5-5"}
+    assert after - before == {"anthropic-claude-opus-5-6"}
 
 
 def test_december_refresh_keeps_six_models_and_retires_five() -> None:

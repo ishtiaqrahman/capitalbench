@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "anthropic-claude-opus-5-6": "official-v3-20261221-1W",
+    "openai-gpt-6-3-astra": "official-v3-20261221-1W",
+    "anthropic-claude-fable-5-2": "official-v3-20261221-1W",
+    "google-gemini-4-carbon": "official-v3-20261221-1W",
+    "xai-grok-4-7": "official-v3-20261221-1W",
+    "google-gemini-4-neon": "retry-neon-10000-1W"
+  },
+  "reason": "Five valid first responses plus the first valid Gemini 4 Neon retry. Neon exhausted its combined 6000 tokens and omitted dispersion_state. Only Neon received a 10000-token limit on retry with unchanged low thinking, timeout, schema and input."
+}

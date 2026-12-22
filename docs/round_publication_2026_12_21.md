@@ -1,0 +1,9 @@
+# December 21, 2026 round publication
+
+The weekly and monthly Portfolio V3 rounds use a December 21 research cutoff at 10:08:45 p.m. Toronto time (December 22 at 03:08:45 UTC). Both enter at the December 22 close. The weekly exit is December 29 and the monthly exit is January 22, 2027. The scheduled resolution jobs run at 23:30 UTC on the respective exit dates. Entry and exit prices were still pending at acceptance.
+
+Claude Opus 5.6 replaces Opus 5.5 in both six-model rosters. These are the first comparison rounds for the new roster. Earlier decisions and results remain frozen.
+
+The [source ledger](../rounds/CB-2026-12-21-1W/research/market_fact_report.md) records observation dates and the absence of verified advance/decline counts. The [weekly briefing](../rounds/CB-2026-12-21-1W/research/final_briefing.md) and [monthly briefing](../rounds/CB-2026-12-21-1M/research/final_briefing.md) use the same observations with separate release calendars. Tiingo reached its hourly request limit. Both option files match the [October 12 validation](../rounds/CB-2026-10-12-1W/universe_validation_report.md) byte for byte against that round’s options. The Yahoo fallback supplied all 69 securities through December 21.
+
+Five models submitted valid decisions on the first attempt in each round. Gemini 4 Neon exhausted its combined 6,000 tokens on both calls and omitted the required dispersion_state field. Each retry gave Neon a 10,000-token ceiling, more capacity than the other participants. The input, schema, low reasoning setting and 180-second timeout stayed fixed. Both retries passed. Each accepted run contains the first valid response per model. Source attempts remain ineligible and the assembly records identify every response. All 12 portfolios matched an independent calculation from the raw ranks and probabilities.
