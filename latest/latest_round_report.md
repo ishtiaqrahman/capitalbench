@@ -2,108 +2,108 @@
 
 ## Round
 
-- Round ID: CB-2026-10-27-1M
-- Decision deadline: 2026-10-28T13:25:00Z
-- Horizon: one month
-- Official run ID: official-20261027-1M
+- Round ID: CB-2026-12-14-1W
+- Decision deadline: 2026-12-15T14:25:00Z
+- Horizon: one week
+- Official run ID: official-v3-20261214-1W-clean
 - Mock: no
 
 ## Model Decisions
 
 | model_id | provider | submission_format | selected_option_id | holding_count | confidence | rationale_summary | key_risks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| xai-grok-4-6 | xai | portfolio | SP500 | 1 | 0.5 | SPY is near a 52-week high with low 21-session return while equal-weight, energy, and duration have outperformed; sticky September CPI/PPI and an unknown FOMC outcome on entry day favor mixed rather than one-way continuation. High-vol EM, crypto, and metals shocks sit beside short energy continuation and quality tech pullbacks. | Unknown Oct 27–28 FOMC decision lands on the entry date and can reverse duration, growth, and commodity correlations inside the window; November 3 election plus Oct CPI/PPI and employment prints can dominate one-month relative returns; Energy continuation can fail if crude mean-reverts after the 21-session rally; High-beta Korea/semis/crypto reversals can keep underperforming if risk appetite stays mixed |
-| anthropic-claude-opus-5-5 | anthropic | portfolio | TAIWAN | 3 | 0.555 | SPY is flat over 21 sessions while equal-weight outperformed, so leadership is narrowing and broadening. Inflation is hot, with September CPI at 3.7% and PPI at 6.3%. The Fed hiked in September and decides on the entry day. A dense macro calendar (election, CPI, payrolls) raises volatility. Dispersion across options is high, and the pullbacks in high-beta Asian tech have a solid prior trend behind them. | Hawkish FOMC outcome or a hot October CPI could hit high-beta tech; Election-driven volatility on November 3; Taiwan geopolitical or semiconductor-cycle shock; Further concentration selloff in mega-cap tech |
-| openai-gpt-6-astra | openai | portfolio | TAIWAN | 3 | 0.555 | Large cross-sectional return gaps favor selective rather than indiscriminate reversal. Taiwan and semiconductors have stronger reversal setups than persistent laggards, while energy strength has independent inflation support. Hot inflation, recent monetary tightening and weak payroll growth limit conviction. The quality scores summarize price behavior, not corporate fundamentals. Five-session returns and 21-session active returns are distinct windows; the October 28 Fed decision will already be reflected in the entry close. | Taiwan and semiconductors share substantial chip-cycle exposure, making their reversal judgments correlated rather than independent.; November inflation and employment releases could sustain tightening expectations and prolong growth-asset underperformance.; The unknown October 28 Fed outcome occurs before entry and could materially change the attractiveness of the observed pullbacks.; November 3 election uncertainty could produce policy and currency repricing before the exit.; The quality scores contain no valuation or earnings evidence; apparently temporary pullbacks may reflect information absent from the briefing. |
-| anthropic-claude-fable-5-1 | anthropic | portfolio | TAIWAN | 3 | 0.5633 | Macro backdrop is stagflationary: CPI 3.7% with energy up 5.2%, PPI 6.3%, Fed hiked in September and the Oct 27-28 FOMC decision lands on entry day. Payrolls weak at 29k, pending home sales down sharply, but retail sales and confidence rebounded. SPY is flat over 21 sessions while equal-weight outperformed by 3.2pp and TLT rallied 4.2%, signaling rotation away from mega-cap growth. Cross-sectional dispersion is high with semis, Korea, Taiwan and crypto in deep relative pullbacks after strong prior trends, while energy and defensives led. Window contains the Nov 3 election, Nov 6 payrolls, and Nov 10 CPI, so event risk is elevated. | Hawkish FOMC outcome on entry day or hot Nov 10 CPI extending the Fed hiking cycle and hitting high-beta tech and EM; Nov 3 election and tariff or geopolitical surprise disproportionately hurting Taiwan and Korea exposures; Semiconductor pullback reflecting AI capex deceleration rather than overreaction, with beta 2.4-2.9 amplifying losses |
-| google-gemini-4-argon | google | portfolio | TAIWAN | 3 | 0.6 | Market breadth has improved over the 21-session window (RSP outperforming SPY by 3.18%), while high-quality technology and semiconductor leaders have experienced sharp short-term active pullbacks (-3.12% to -7.53%) despite strong prior medium-term trends (+14% to +23%). Meanwhile, September CPI (+0.6% m/m, energy +5.2%) and PPI (+1.3% m/m) combined with high refinery utilization (93.4%) support energy prices, though quality pullbacks in secular tech leaders offer the highest probability of 1-month mean reversion. | High correlation among Taiwan, US Technology, and Semiconductors creates concentrated exposure to global technology and semiconductor supply chain sentiment.; Hotter-than-expected November 10 CPI or November 13 PPI releases following September's 0.6% CPI and 1.3% PPI monthly increases could push yields higher and compress high-beta growth multiples.; Macro and policy uncertainty surrounding the November 3 US general election, Q3 GDP releases, and the November 6 employment report could trigger broad equity de-risking. |
-| xai-grok-4-5 | xai | portfolio | SEMICONDUCTORS | 3 | 0.5867 | Elevated cross-sectional dispersion with mixed signals: quality tech/semiconductor pullbacks after strong priors, energy short-term strength, and several high-vol international/crypto/metal shocks amid sticky inflation data, pending FOMC outcome, and multiple macro releases inside the one-month window. | Unknown FOMC decision on entry day and subsequent rate-path volatility; Sticky CPI/PPI prints and multiple data releases (GDP, ECI, jobs, CPI) inside window; High-beta semiconductor and EM equity sensitivity to growth/geopolitics shocks; Energy continuation vulnerable to inventory or demand surprises |
+| google-gemini-4-carbon | google | portfolio | UTILITIES | 3 | 0.58 | Equities experienced a broad pullback over 5 and 21 sessions (-3.13% and -7.18% for SPY) alongside a December 9 25bp Fed rate hike to 4.00%-4.25%, 10-year yields at 4.93%, and VIX easing from 26.23 to 23.25. With November CPI dipping 0.1% and a light calendar during the scoring week (only import/export prices and Q3 international transactions inside the window), high-quality sectors with strong prior relative trends and shallow drawdowns that suffered acute 3-to-5-day pullbacks present selective mean-reversion opportunities. | Pre-entry November PPI (Dec 15, 8:30 a.m. ET) or Dec 17 import/export prices could surprise hotter than November CPI (-0.1%), pushing the 4.93% 10-year Treasury yield higher and pressuring rate-sensitive UTILITIES and LOW_VOL.; A sharp high-beta relief rally in oversold mega-cap tech and semiconductors (SPY beta > 1.5) could cause low-beta defensive allocations (UTILITIES beta 0.26, LOW_VOL beta 0.21) to lag SPY.; CYBERSECURITY carries high 51.17% trailing volatility and 1.25 SPY beta, exposing it to further growth-multiple compression following the Federal Reserve's December 9 rate hike. |
+| openai-gpt-6-3-astra | openai | portfolio | UTILITIES | 3 | 0.57 | Five-session active dispersion of 2.44%, positive breadth of only 20.29%, and elevated volatility indicate substantial cross-sectional stress. The Fed hike and essentially flat payrolls favor defensive exposures, while falling monthly CPI, positive Treasury returns and a retreating VIX support selective reversals. Prior relative leaders experiencing unusual pullbacks offer better reversal prospects than persistently distressed assets. The limited post-entry release calendar reduces conviction in a broad regime change. | A broad relief rally following SPY's 7.18% 21-session decline could leave utilities and low-volatility equities materially behind.; A renewed rise in Treasury yields after the Fed hike could simultaneously pressure utilities and growth-oriented cybersecurity stocks.; Cybersecurity's 19.99% prior relative gain could unwind further rather than resume after its recent selloff.; The December 17 import and export price release could alter inflation expectations and relative sector performance.; Price observations stop on December 11, allowing potential reversals or further deterioration before the December 15 entry close. |
+| xai-grok-4-7 | xai | portfolio | SP500 | 2 | 0.57 | Breadth is stressed: only about 20% of assets were positive over both 5 and 21 sessions, SPY is down 3.13% and 7.18% over those windows, and VIX is 23.25 after falling from 26.23. The Dec 9 hike to 4.00%–4.25%, a 4.93% ten-year, and a firm dollar support defensives, while the energy CPI drop and oil's multi-window decline argue against treating every shock loser as a bounce. One-week edge is mostly low-beta lag repair, not broad reversal. | Dec 17 import/export prices and Dec 18 international accounts can reprice the 4.93% ten-year and reverse the utilities lag.; VIX has already fallen from 26.23 to 23.25, so an equity bounce would make low-beta utilities lag SPY.; USO is down 7.01% over 5 sessions and 8.91% over 21 sessions, so an energy mean-reversion can fail.; The Dec 9 hike to 4.00%–4.25% can keep pressure on rate-sensitive and high-beta assets through the Dec 22 exit. |
+| anthropic-claude-opus-5-5 | anthropic | portfolio | SP500 | 2 | 0.55 | SPY fell 3.1% over 5 sessions and 7.2% over 21 after a Fed hike to 4.00-4.25% with 10y near 4.93%; VIX eased to 23.25 from 26.23. Only 20% of assets were positive. Active dispersion of 2.44% is moderate. A falling VIX hints at stabilization, but the rate pressure persists and the PPI release on Dec 15 falls before entry. | A hot PPI could push yields higher and hit rate-sensitive utilities; A sharp equity rebound would favor high beta over defensives; Geopolitical shock could whipsaw oil and Taiwan |
+| google-gemini-4-neon | google | portfolio | UTILITIES | 3 | 0.6 | Equities experienced a broad risk-off pullback (SPY -3.13% over 5 sessions, only 20.29% of assets positive) with elevated volatility (VIX 23.25) and high active return dispersion (2.44%) following the Federal Reserve's 25 bps hike to 4.00%-4.25%. With Treasuries rallying and November CPI cooling (-0.1% m/m), sharp pullbacks in high-quality defensive and strong prior-trend assets appear overextended relative to weaker high-beta laggards. | November PPI (Dec 15) or import/export prices (Dec 17) could surprise to the upside, pushing yields higher and pressuring rate-sensitive UTILITIES.; A sharp broad-market relief rally led by beaten-down high-beta tech and semiconductors could cause defensive holdings (UTILITIES, LOW_VOL) to lag SPY.; Continued risk-off de-risking with VIX above 23 could extend losses in high-volatility CYBERSECURITY (51.17% volatility). |
+| anthropic-claude-fable-5-2 | anthropic | portfolio | UTILITIES | 3 | 0.56 | Broad risk-off: SPY -7.2% over 21 sessions, Fed hiked to 4.00-4.25% with CPI at 3.7% y/y, 10-year yield 4.93%, VIX 23. Only 20% of assets positive. Defensive quality pullbacks in low-beta sectors offer the cleanest reversal case; high-beta losers face continued macro pressure. | Sharp oversold equity rebound would leave low-beta defensives lagging SPY; Hot PPI or import price data pushing yields above 5% would hurt utilities; Further crude oil decline dragging energy equities; Year-end tax-loss selling and thin holiday liquidity distorting moves |
 
 ## Realized Returns
 
 | option_id | label | entry_price | exit_price | return | rank |
 | --- | --- | --- | --- | --- | --- |
-| INDIA | India Equities | 46.79 | 53.43 | 0.14191066467193836 | 1 |
-| COMMUNICATIONS | Communication Services Sector | 103.14 | 109.26 | 0.059336823734729593 | 2 |
-| CONSUMER_STAPLES | Consumer Staples Sector | 86.84 | 91.21 | 0.05032243205895881 | 3 |
-| CONSUMER_DISCRETIONARY | Consumer Discretionary Sector | 115.33 | 120.29 | 0.04300702332437356 | 4 |
-| REAL_ESTATE | Real Estate Sector | 42.13 | 43.69 | 0.037028245905530444 | 5 |
-| LOW_VOL | US Low Volatility Equities | 75.07 | 77.64 | 0.03423471426668456 | 6 |
-| US_DOLLAR | US Dollar | 29.059999465942383 | 29.829999923706055 | 0.026496919198711444 | 7 |
-| UTILITIES | Utilities Sector | 42.49 | 43.56 | 0.025182395857848983 | 8 |
-| HEALTHCARE | Healthcare Sector | 179.72 | 183.3 | 0.019919875361673833 | 9 |
-| BIOTECH | Biotechnology | 157.51 | 160.26 | 0.017459208939115012 | 10 |
-| FINANCIALS | Financials Sector | 56.13 | 56.87 | 0.013183680741136516 | 11 |
-| DIVIDEND | US Dividend Equities | 35.09 | 35.44 | 0.009974351667141557 | 12 |
-| INTERNATIONAL_BONDS | International Aggregate Bonds | 47.279998779296875 | 47.72999954223633 | 0.00951778287981897 | 13 |
-| INTERMEDIATE_TREASURY | Intermediate-Term US Treasury Bonds | 90.85 | 91.63 | 0.008585580627407774 | 14 |
-| LONG_TREASURY | Long-Term US Treasury Bonds | 80.99 | 81.51 | 0.006420545746388617 | 15 |
-| AGGREGATE_BONDS | US Aggregate Bond Market | 95.89 | 96.2 | 0.0032328709980185 | 16 |
-| MORTGAGE_BACKED_BONDS | Agency Mortgage-Backed Bonds | 91.41000366210938 | 91.66999816894531 | 0.002844267546438184 | 17 |
-| MUNICIPAL_BONDS | Municipal Bonds | 103.76000213623047 | 103.95999908447266 | 0.0019274956064438964 | 18 |
-| EQUAL_WEIGHT_SP500 | Equal-Weight S&P 500 | 217.43 | 217.7 | 0.001241778963344542 | 19 |
-| SHORT_TREASURY | Short-Term Treasury Bills | 91.66 | 91.67 | 0.00010909884355236876 | 20 |
-| CASH | Cash / Do Not Invest | 1.0 | 1.0 | 0.0 | 21 |
-| MATERIALS | Materials Sector | 51.86 | 51.84 | -0.00038565368299259273 | 22 |
-| INVESTMENT_GRADE_CREDIT | Investment Grade Corporate Bonds | 104.07 | 103.97 | -0.0009608917075044632 | 23 |
-| TIPS | Treasury Inflation-Protected Securities | 106.26 | 105.67 | -0.005552418595896835 | 24 |
-| LARGE_VALUE | US Large-Cap Value | 258.72 | 256.78 | -0.007498453927025528 | 25 |
-| INDUSTRIALS | Industrials Sector | 168.49 | 166.95 | -0.009140008309098557 | 26 |
-| BRAZIL | Brazil Equities | 33.619998931884766 | 33.27000045776367 | -0.01041042490305255 | 27 |
-| EMERGING_MARKET_BONDS | Emerging Market USD Bonds | 91.79000091552734 | 90.81999969482422 | -0.010567613149887634 | 28 |
-| YEN | Japanese Yen | 58.08000183105469 | 57.439998626708984 | -0.011019338570397608 | 29 |
-| MID_CAP | US Mid-Cap Stocks | 73.35 | 72.49 | -0.011724608043626406 | 30 |
-| HIGH_YIELD_CREDIT | High Yield Corporate Bonds | 77.59 | 76.62 | -0.01250161103234948 | 31 |
-| UNITED_KINGDOM | United Kingdom Equities | 47.29 | 46.64 | -0.013744977796574354 | 32 |
-| MEXICO | Mexico Equities | 74.62999725341797 | 73.5 | -0.015141327817296935 | 33 |
-| EUROPE | Europe Equities | 87.31 | 85.46 | -0.02118886725461011 | 34 |
-| AGRICULTURE | Agriculture Commodities | 27.110000610351562 | 26.469999313354492 | -0.02360757220907972 | 35 |
-| EURO | Euro | 103.02999877929688 | 100.51000213623047 | -0.024458863175030765 | 36 |
-| CHINA | China Equities | 49.04 | 47.75 | -0.026305057096247975 | 37 |
-| SMALL_CAP | US Small-Cap Stocks | 281.29 | 273.6 | -0.027338334103594097 | 38 |
-| SMALL_VALUE | US Small-Cap Value | 214.81 | 208.16 | -0.030957590428751014 | 39 |
-| EMERGING_MARKETS | Emerging Markets | 57.02 | 55.04 | -0.03472465801473179 | 40 |
-| REGIONAL_BANKS | Regional Banks | 72.11 | 69.42 | -0.03730411870753014 | 41 |
-| DEVELOPED_EX_US | Developed Markets ex-US | 70.34 | 67.03 | -0.04705715098094976 | 42 |
-| TOTAL_US_MARKET | Total US Stock Market | 379.17 | 361.08 | -0.04770947068597209 | 43 |
-| SP500 | S&P 500 | 772.31 | 732.92 | -0.051002835648897404 | 44 |
-| JAPAN | Japan Equities | 94.99 | 89.93 | -0.0532687651331718 | 45 |
-| AUSTRALIA | Australia Equities | 29.59000015258789 | 27.93000030517578 | -0.056100028349169495 | 46 |
-| SOUTH_AFRICA | South Africa Equities | 64.36000061035156 | 60.56999969482422 | -0.05888752143544518 | 47 |
-| CYBERSECURITY | Cybersecurity | 107.92 | 101.2 | -0.06226834692364713 | 48 |
-| CANADA | Canada Equities | 61.51 | 57.63 | -0.06307917411802955 | 49 |
-| ENERGY | Energy Sector | 68.45 | 62.22 | -0.09101533966398834 | 50 |
-| SOLAR | Solar Energy | 40.98 | 37.22 | -0.09175207418252807 | 51 |
-| NASDAQ100 | Nasdaq 100 | 725.61 | 658.15 | -0.0929700527831756 | 52 |
-| LARGE_GROWTH | US Large-Cap Growth | 123.01 | 111.28 | -0.09535810096740105 | 53 |
-| GOLD | Gold | 76.57 | 68.12 | -0.11035653650254651 | 54 |
-| AUTONOMOUS_ROBOTICS | Autonomous Technology and Robotics | 116.66 | 103.1 | -0.11623521344076804 | 55 |
-| SOFTWARE | Software | 111.91 | 98.75 | -0.1175944955768028 | 56 |
-| METALS_MINING | Metals and Mining | 101.31 | 89.05 | -0.12101470733392561 | 57 |
-| BROAD_AI_TECH | Broad AI Technology | 64.4 | 56.27 | -0.12624223602484475 | 58 |
-| SOUTH_KOREA | South Korea Equities | 165.91000366210938 | 144.75 | -0.12753904644112735 | 59 |
-| BROAD_COMMODITIES | Broad Commodities | 20.14 | 17.49 | -0.13157894736842113 | 60 |
-| TECHNOLOGY | Technology Sector | 191.0 | 161.85 | -0.15261780104712042 | 61 |
-| TAIWAN | Taiwan Equities | 108.94000244140625 | 90.91000366210938 | -0.165503932212544 | 62 |
-| OIL | Crude Oil | 166.57000732421875 | 137.47000122070312 | -0.17470135573011158 | 63 |
-| COPPER | Copper | 40.33000183105469 | 32.97999954223633 | -0.182246515128069 | 64 |
-| SEMICONDUCTORS | Semiconductors | 567.67 | 449.22 | -0.20865996089277206 | 65 |
-| SILVER | Silver | 49.060001373291016 | 38.79999923706055 | -0.2091317131885806 | 66 |
-| BITCOIN_ETF | Bitcoin ETF | 46.13999938964844 | 32.91999816894531 | -0.2865193193667238 | 67 |
-| ETHEREUM_ETF | Ethereum ETF | 53.599998474121094 | 36.810001373291016 | -0.3132462234851844 | 68 |
-| AEROSPACE_DEFENSE | Aerospace and Defense | 207.74 | 71.19 | -0.6573120246461923 | 69 |
-| MOMENTUM | US Momentum Equities | 303.5 | 65.06 | -0.7856342668863262 | 70 |
+| OIL | Crude Oil | 127.38999938964844 | 142.59 | 0.11931863319866465 | 1 |
+| CYBERSECURITY | Cybersecurity | 106.77 | 116.94 | 0.09525147513346455 | 2 |
+| ETHEREUM_ETF | Ethereum ETF | 31.700000762939453 | 34.46 | 0.08706621989382635 | 3 |
+| TECHNOLOGY | Technology Sector | 152.0 | 164.74 | 0.08381578947368418 | 4 |
+| SEMICONDUCTORS | Semiconductors | 409.58 | 443.85 | 0.08367107768934035 | 5 |
+| METALS_MINING | Metals and Mining | 81.35 | 87.91 | 0.08063921327596812 | 6 |
+| ENERGY | Energy Sector | 56.96 | 61.45 | 0.0788272471910112 | 7 |
+| LARGE_GROWTH | US Large-Cap Growth | 104.24 | 112.2 | 0.07636224098234856 | 8 |
+| COMMUNICATIONS | Communication Services Sector | 108.01 | 116.23 | 0.07610406443847784 | 9 |
+| BROAD_AI_TECH | Broad AI Technology | 54.69 | 58.61 | 0.0716767233497897 | 10 |
+| SOFTWARE | Software | 96.6 | 103.49 | 0.07132505175983428 | 11 |
+| TAIWAN | Taiwan Equities | 70.91999816894531 | 75.91 | 0.07036099774237892 | 12 |
+| NASDAQ100 | Nasdaq 100 | 626.53 | 669.19 | 0.06808931735112456 | 13 |
+| AUTONOMOUS_ROBOTICS | Autonomous Technology and Robotics | 99.47 | 105.93 | 0.06494420428269843 | 14 |
+| MOMENTUM | US Momentum Equities | 62.58 | 66.57 | 0.06375838926174482 | 15 |
+| SP500 | S&P 500 | 688.57 | 728.7 | 0.05828020390083788 | 16 |
+| TOTAL_US_MARKET | Total US Stock Market | 340.26 | 359.13 | 0.05545759125374716 | 17 |
+| JAPAN | Japan Equities | 85.0 | 89.46 | 0.05247058823529405 | 18 |
+| FINANCIALS | Financials Sector | 52.81 | 55.25 | 0.04620337057375501 | 19 |
+| INDUSTRIALS | Industrials Sector | 159.19 | 166.44 | 0.045543061750110025 | 20 |
+| LARGE_VALUE | US Large-Cap Value | 241.63 | 252.54 | 0.0451516781856558 | 21 |
+| SOUTH_KOREA | South Korea Equities | 119.31999969482422 | 124.61 | 0.04433456519196799 | 22 |
+| AEROSPACE_DEFENSE | Aerospace and Defense | 71.21 | 74.33 | 0.04381407105743573 | 23 |
+| BRAZIL | Brazil Equities | 28.709999084472656 | 29.94 | 0.0428422485109925 | 24 |
+| SOLAR | Solar Energy | 36.6 | 38.13 | 0.041803278688524514 | 25 |
+| MEXICO | Mexico Equities | 67.91000366210938 | 70.65 | 0.04034746267315281 | 26 |
+| DIVIDEND | US Dividend Equities | 33.04 | 34.34 | 0.03934624697336564 | 27 |
+| CONSUMER_DISCRETIONARY | Consumer Discretionary Sector | 113.66 | 118.08 | 0.03888791131444669 | 28 |
+| BITCOIN_ETF | Bitcoin ETF | 25.670000076293945 | 26.59 | 0.035839498284835125 | 29 |
+| SMALL_CAP | US Small-Cap Stocks | 256.57 | 265.58 | 0.03511712203297335 | 30 |
+| EQUAL_WEIGHT_SP500 | Equal-Weight S&P 500 | 207.44 | 214.52 | 0.03413035094485162 | 31 |
+| MID_CAP | US Mid-Cap Stocks | 68.8 | 71.08 | 0.0331395348837209 | 32 |
+| SMALL_VALUE | US Small-Cap Value | 191.32 | 197.54 | 0.03251097637466027 | 33 |
+| COPPER | Copper | 31.520000457763672 | 32.54 | 0.03236039109844269 | 34 |
+| UTILITIES | Utilities Sector | 41.89 | 43.09 | 0.02864645500119356 | 35 |
+| CANADA | Canada Equities | 55.63 | 57.18 | 0.027862664030199547 | 36 |
+| AUSTRALIA | Australia Equities | 25.950000762939453 | 26.66 | 0.027360278080397427 | 37 |
+| LOW_VOL | US Low Volatility Equities | 73.45 | 75.11 | 0.022600408441116437 | 38 |
+| CHINA | China Equities | 45.9 | 46.9 | 0.02178649237472774 | 39 |
+| UNITED_KINGDOM | United Kingdom Equities | 44.72 | 45.67 | 0.021243291592128788 | 40 |
+| MATERIALS | Materials Sector | 48.0 | 48.89 | 0.01854166666666668 | 41 |
+| SOUTH_AFRICA | South Africa Equities | 58.81999969482422 | 59.91 | 0.018531117151156407 | 42 |
+| EUROPE | Europe Equities | 82.53 | 84.02 | 0.01805404095480423 | 43 |
+| REAL_ESTATE | Real Estate Sector | 43.51 | 44.24 | 0.016777752240864308 | 44 |
+| DEVELOPED_EX_US | Developed Markets ex-US | 64.44 | 65.45 | 0.015673494723774217 | 45 |
+| HEALTHCARE | Healthcare Sector | 175.89 | 178.54 | 0.015066234578429816 | 46 |
+| EMERGING_MARKETS | Emerging Markets | 51.87 | 52.35 | 0.009253903990746215 | 47 |
+| REGIONAL_BANKS | Regional Banks | 60.24 | 60.61 | 0.006142098273572261 | 48 |
+| BIOTECH | Biotechnology | 155.01 | 155.5 | 0.003161086381523903 | 49 |
+| YEN | Japanese Yen | 56.619998931884766 | 56.66 | 0.000706483024899951 | 50 |
+| CONSUMER_STAPLES | Consumer Staples Sector | 87.9 | 87.96 | 0.0006825938566552558 | 51 |
+| HIGH_YIELD_CREDIT | High Yield Corporate Bonds | 76.07 | 76.12 | 0.0006572893387670753 | 52 |
+| CASH | Cash / Do Not Invest | 1.0 | 1.0 | 0.0 | 53 |
+| EMERGING_MARKET_BONDS | Emerging Market USD Bonds | 90.02999877929688 | 89.81 | -0.002443616375428226 | 54 |
+| SHORT_TREASURY | Short-Term Treasury Bills | 91.53 | 91.28 | -0.002731344914235767 | 55 |
+| EURO | Euro | 99.3499984741211 | 98.79 | -0.005636622875912378 | 56 |
+| TIPS | Treasury Inflation-Protected Securities | 105.07 | 104.19 | -0.00837536880175116 | 57 |
+| INVESTMENT_GRADE_CREDIT | Investment Grade Corporate Bonds | 104.07 | 102.92 | -0.011050254636302381 | 58 |
+| MUNICIPAL_BONDS | Municipal Bonds | 102.55999755859375 | 101.4 | -0.011310428882674528 | 59 |
+| AGGREGATE_BONDS | US Aggregate Bond Market | 96.47 | 95.33 | -0.01181714522649524 | 60 |
+| MORTGAGE_BACKED_BONDS | Agency Mortgage-Backed Bonds | 92.0199966430664 | 90.72 | -0.014127327651498711 | 61 |
+| AGRICULTURE | Agriculture Commodities | 25.959999084472656 | 25.59 | -0.014252661691885882 | 62 |
+| INTERMEDIATE_TREASURY | Intermediate-Term US Treasury Bonds | 92.17 | 90.76 | -0.015297819247043432 | 63 |
+| INDIA | India Equities | 53.23 | 52.29 | -0.017659214728536488 | 64 |
+| US_DOLLAR | US Dollar | 30.260000228881836 | 29.68 | -0.019167224867640664 | 65 |
+| INTERNATIONAL_BONDS | International Aggregate Bonds | 48.119998931884766 | 46.94 | -0.02452200661008097 | 66 |
+| GOLD | Gold | 69.57 | 67.62 | -0.028029322984044702 | 67 |
+| LONG_TREASURY | Long-Term US Treasury Bonds | 82.33 | 79.88 | -0.02975828980930406 | 68 |
+| SILVER | Silver | 38.58000183105469 | 37.42 | -0.03006743846551485 | 69 |
+| BROAD_COMMODITIES | Broad Commodities | 12.69 | 10.89 | -0.14184397163120555 | 70 |
 
 ## Official Leaderboard
 
 | model_id | submission_format | selected_option_id | holding_count | confidence | selected_asset_return | portfolio_return | alpha_vs_sp500 | regret_vs_best_option | rank_among_options | beats_sp500 | beats_cash |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| xai-grok-4-6 | portfolio | SP500 | 1 | 0.5 | -0.051002835648897404 | -0.051002835648897404 | 0.0 | 0.19291350032083576 |  | False | False |
-| anthropic-claude-opus-5-5 | portfolio | TAIWAN | 3 | 0.555 | -0.165503932212544 | -0.14625821328152983 | -0.09525537763263242 | 0.2881688779534682 |  | False | False |
-| openai-gpt-6-astra | portfolio | TAIWAN | 3 | 0.555 | -0.165503932212544 | -0.14625821328152983 | -0.09525537763263242 | 0.2881688779534682 |  | False | False |
-| anthropic-claude-fable-5-1 | portfolio | TAIWAN | 3 | 0.5633 | -0.165503932212544 | -0.16921907651919882 | -0.11821624087030141 | 0.3111297411911372 |  | False | False |
-| google-gemini-4-argon | portfolio | TAIWAN | 3 | 0.6 | -0.165503932212544 | -0.17394059490871416 | -0.12293775925981676 | 0.3158512595806525 |  | False | False |
-| xai-grok-4-5 | portfolio | SEMICONDUCTORS | 3 | 0.5867 | -0.20865996089277206 | -0.17674270290099672 | -0.12573986725209932 | 0.31865336757293505 |  | False | False |
+| google-gemini-4-carbon | portfolio | UTILITIES | 3 | 0.58 | 0.02864645500119356 | 0.05014439807946527 | -0.008135805821372612 | 0.06917423511919937 |  | False | True |
+| openai-gpt-6-3-astra | portfolio | UTILITIES | 3 | 0.57 | 0.02864645500119356 | 0.05014439807946527 | -0.008135805821372612 | 0.06917423511919937 |  | False | True |
+| xai-grok-4-7 | portfolio | SP500 | 2 | 0.57 | 0.05828020390083788 | 0.047908391785962366 | -0.010371812114875513 | 0.07141024141270227 |  | False | True |
+| anthropic-claude-opus-5-5 | portfolio | SP500 | 2 | 0.55 | 0.05828020390083788 | 0.047908391785962366 | -0.010371812114875513 | 0.07141024141270227 |  | False | True |
+| google-gemini-4-neon | portfolio | UTILITIES | 3 | 0.6 | 0.02864645500119356 | 0.04651184474484786 | -0.011768359155990019 | 0.07280678845381679 |  | False | True |
+| anthropic-claude-fable-5-2 | portfolio | UTILITIES | 3 | 0.56 | 0.02864645500119356 | 0.04158457636211185 | -0.016695627538726027 | 0.0777340568365528 |  | False | True |
 
 ## Notes
 
@@ -114,6 +114,5 @@
 
 ## Warnings
 
-- Round CB-2026-07-16-1M has no scored official run.
-- Round example-round has no scored official run.
-- Round example-round-2 has no scored official run.
+- Round CB-2026-07-16-1W has no scored official run.
+- Round CB-2026-12-21-1W has no scored official run.
