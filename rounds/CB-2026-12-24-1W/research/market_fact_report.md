@@ -1,0 +1,17 @@
+# Market fact report for December 24, 2026
+
+Research cutoff 2026-12-24T07:26:10Z, 2:26 a.m. Eastern. All December observations refer to 2026. Series have different publication lags. The complete mechanical history is documented separately in market_data/universe_decision_context.md.
+
+| Publisher and source | Release or update | Measurement and limitations |
+|---|---|---|
+| [BEA national accounts](https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd) | December 23 | Third estimate of Q3 real GDP growth 4.3%, following 2.2% in Q2. Both quarterly changes annualized. Real GDI grew 4.6%, revised up 0.2 percentage point. |
+| [BEA income and outlays](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) | December 23 | November current-dollar income and disposable income each rose 0.3% monthly. Spending rose 0.4%. The PCE price index rose 0.1% monthly and 3.8% yearly. Excluding food and energy the changes were 0.2% and 3.4%. Estimates subject to revision. |
+| [Department of Labor weekly claims](https://www.dol.gov/ui/data.pdf) | December 23, 8:30 a.m. Eastern. Rolling release URL. | Advance adjusted initial claims 181,000 for week ending December 19. Insured unemployment 1,652,000 for December 12 week, down 19,000. Different reference periods. |
+| [Federal Reserve policy statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) | December 9 | Target range raised by 25 basis points to 4.00–4.25%. Future action depends on incoming data. |
+| [S&P DJI](https://fred.stlouisfed.org/series/SP500) and [Nasdaq](https://fred.stlouisfed.org/series/NASDAQCOM) via FRED | December 23 at 7:02 and 10:40 p.m. Central respectively | December 23 closes 7,378.44 and 25,028.96. |
+| [Nasdaq Trader](https://www.nasdaqtrader.com/Trader.aspx?id=DailyMarketSummary) | December 22 session, posting time unspecified | All venues trading Nasdaq issues reported 8,213,034,310 shares across 5,785 issues. Directional breadth could not be verified from this activity count. |
+| [Cboe](https://fred.stlouisfed.org/series/VIXCLS), [Federal Reserve H.15](https://fred.stlouisfed.org/series/DGS10) and [ICE BofA](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) via FRED | December 23 | December 22 VIX close 17.35, ten-year Treasury yield 5.02%, US high-yield option-adjusted spread 3.58 percentage points. |
+| [EIA](https://fred.stlouisfed.org/series/DCOILWTICO) and [Federal Reserve H.10](https://fred.stlouisfed.org/series/DTWEXBGS) via FRED | December 23 and 21 respectively | December 22 WTI spot $86.64 per barrel. December 18 broad nominal dollar index 125.8799, January 2006 = 100. |
+| [NYSE calendar](https://www.nyse.com/markets/hours-calendars) | Reviewed December 24, no separate update date shown | December 24 equity close 1 p.m. Eastern. Closed December 25, January 1 and January 18. Monthly anniversary falls on Sunday, so exit moves to January 25. |
+| [Federal Reserve calendar](https://www.federalreserve.gov/newsevents/2026-december.htm) | December calendar reviewed December 24 | December 8–9 minutes scheduled December 30 at 2 p.m. Eastern, inside both windows. No content assumed. |
+| [BLS calendar](https://www.bls.gov/schedule/2027/01_sched.htm) | November 9 update | Monthly only. January 5, 2027 November job openings at 10 a.m. Eastern. December employment, CPI, PPI and trade prices on January 8, 13, 14 and 15 at 8:30 a.m. Eastern. Release schedules may change. |
