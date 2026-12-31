@@ -1,0 +1,5 @@
+# Research and input review for CB-2026-12-31-1W
+
+The December 31 claims release includes a revision to the prior week. The December 30 minutes describe meeting participants’ conditional forecasts. Market observations end before the December 31 entry session. The ledger records publication lags, unavailable directional breadth and the prior BLS schedule review. No calendar outcomes, URLs, citations, recommendations, asset mappings, selected returns, quality rankings or candidate analysis appear in the briefing.
+
+The frozen options match the December 24 Tiingo validation. Tiingo supplied 50 histories before HTTP 429. The Yahoo fallback supplied 19. Each has 296 observations through December 30. Both horizons share the observations. The builder supplies one ordered 70-option context with exposure clusters, relative returns, risk and path measures and descriptive language, one 45/30/15/10 quality table covering all 68 eligible securities without quotas and one deterministic five-lane slate including SPY. No entry or exit observations enter these calculations.
