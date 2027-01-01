@@ -18,16 +18,16 @@ Each round is a separate market decision with its own declared scoring window. O
 | 8 | anthropic-claude-opus-5 | anthropic | 34 | 0.47% | 0.47% | 0.00% | 52.94% | 11.00% | 16.54% | 16.80% |
 | 9 | xai-grok-4-3 | xai | 78 | 0.15% | 0.15% | -0.01% | 39.74% | 14.30% | 8.67% | 11.46% |
 | 10 | anthropic-claude-opus-4-8 | anthropic | 50 | -0.12% | 0.21% | -0.33% | 40.00% | 10.21% | -7.14% | 10.11% |
-| 11 | anthropic-claude-opus-4-7 | anthropic | 35 | -0.45% | -0.04% | -0.41% | 42.86% | 9.39% | -15.83% | -1.58% |
-| 12 | xai-grok-4-7 | xai | 2 | 2.91% | 3.43% | -0.52% | 0.00% | 4.63% | 5.88% | 6.93% |
-| 13 | anthropic-claude-opus-5-6 | anthropic | 1 | 0.50% | 1.04% | -0.54% | 0.00% | 2.66% | 0.50% | 1.04% |
+| 11 | xai-grok-4-7 | xai | 3 | 1.19% | 1.53% | -0.35% | 0.00% | 6.99% | 3.47% | 4.50% |
+| 12 | anthropic-claude-opus-4-7 | anthropic | 35 | -0.45% | -0.04% | -0.41% | 42.86% | 9.39% | -15.83% | -1.58% |
+| 13 | anthropic-claude-opus-5-6 | anthropic | 2 | -1.06% | -0.62% | -0.44% | 0.00% | 7.36% | -2.13% | -1.26% |
 | 14 | anthropic-claude-fable-5-1 | anthropic | 18 | -0.65% | -0.10% | -0.55% | 44.44% | 28.98% | -11.77% | -1.93% |
 | 15 | google-gemini-3-1-pro | google | 78 | -0.41% | 0.15% | -0.56% | 39.74% | 14.85% | -31.03% | 11.46% |
 | 16 | openai-gpt-5-5 | openai | 49 | -0.25% | 0.34% | -0.59% | 40.82% | 9.37% | -14.84% | 16.94% |
-| 17 | google-gemini-4-carbon | google | 2 | 2.34% | 3.43% | -1.09% | 0.00% | 5.20% | 4.67% | 6.93% |
-| 18 | anthropic-claude-fable-5-2 | anthropic | 2 | 2.17% | 3.43% | -1.27% | 0.00% | 5.38% | 4.34% | 6.93% |
-| 19 | openai-gpt-6-3-astra | openai | 2 | 2.11% | 3.43% | -1.32% | 0.00% | 5.44% | 4.18% | 6.93% |
-| 20 | google-gemini-4-neon | google | 2 | 1.96% | 3.43% | -1.47% | 0.00% | 5.59% | 3.89% | 6.93% |
+| 17 | google-gemini-4-neon | google | 3 | 0.88% | 1.53% | -0.65% | 33.33% | 7.29% | 2.57% | 4.50% |
+| 18 | google-gemini-4-carbon | google | 3 | 0.76% | 1.53% | -0.77% | 0.00% | 7.41% | 2.16% | 4.50% |
+| 19 | anthropic-claude-fable-5-2 | anthropic | 3 | 0.76% | 1.53% | -0.77% | 33.33% | 7.42% | 2.20% | 4.50% |
+| 20 | openai-gpt-6-3-astra | openai | 3 | 0.61% | 1.53% | -0.92% | 0.00% | 7.57% | 1.68% | 4.50% |
 
 ## Cumulative Stability Leaderboard
 
@@ -120,6 +120,7 @@ _No rows._
 | CB-2026-10-27-1W | official-20261027-1W |  | yes | no |  |
 | CB-2026-12-14-1W | official-v3-20261214-1W-clean |  | yes | no |  |
 | CB-2026-12-21-1W | official-v3-20261221-1W-clean |  | yes | no |  |
+| CB-2026-12-24-1W | official-v3-20261224-1W-clean |  | yes | no |  |
 
 ## Methodology
 
@@ -145,5 +146,5 @@ The official leaderboard measures the saved public model decision. The stability
 ## Warnings
 
 - Round CB-2026-07-16-1W has no scored official or stability runs.
-- Round CB-2026-12-24-1W has no scored official or stability runs.
 - Round CB-2026-12-30-1W has no scored official or stability runs.
+- Round CB-2026-12-31-1W has no scored official or stability runs.

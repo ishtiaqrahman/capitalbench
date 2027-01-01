@@ -1,7 +1,7 @@
 {
   "data_as_of": "2026-12-31",
   "engine_version": "deterministic_insights_v4",
-  "generated_at": "2027-01-01T11:13:07Z",
+  "generated_at": "2027-01-01T18:16:58Z",
   "insight_count": 29,
   "insights": [
     {
@@ -66,7 +66,7 @@
           "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "consensus-performance-CB-2026-10-27-1M",
       "importance_score": 92.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -95,58 +95,58 @@
           "formula": "sum(average_model_allocation * asset_return)",
           "name": "consensus_portfolio_return",
           "unit": "percent",
-          "value": -0.0221
+          "value": -2.1677
         },
         {
           "formula": "average resolved model portfolio return",
           "name": "average_model_return",
           "unit": "percent",
-          "value": -0.0221
+          "value": -2.1677
         },
         {
           "formula": "100 * consensus_return / oracle_return",
           "name": "consensus_capitalbench_score",
           "unit": "points",
-          "value": -0.6988
+          "value": -22.9751
         }
       ],
       "category": "consensus_performance",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-12-29",
-        "decision_date": "2026-12-22",
-        "entry_date": "2026-12-22",
-        "exit_date": "2026-12-29",
+        "data_as_of": "2026-12-31",
+        "decision_date": "2026-12-24",
+        "entry_date": "2026-12-24",
+        "exit_date": "2026-12-31",
         "model_count": 6,
         "oracle_asset": {
-          "display": "Cybersecurity (CIBR)",
-          "name": "Cybersecurity",
-          "option_id": "CYBERSECURITY",
-          "return_pct": 3.164,
-          "ticker": "CIBR"
+          "display": "Copper (CPER)",
+          "name": "Copper",
+          "option_id": "COPPER",
+          "return_pct": 9.4351,
+          "ticker": "CPER"
         },
         "primary_label": "Weekly result",
         "result_count": 6,
-        "round_id": "CB-2026-12-21-1W",
-        "run_id": "official-v3-20261221-1W-clean",
+        "round_id": "CB-2026-12-24-1W",
+        "run_id": "official-v3-20261224-1W-clean",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-12-21-1W",
+          "href": "/rounds/CB-2026-12-24-1W",
           "label": "Weekly result",
-          "source": "rounds/CB-2026-12-21-1W/runs/official-v3-20261221-1W-clean/results"
+          "source": "rounds/CB-2026-12-24-1W/runs/official-v3-20261224-1W-clean/results"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
-      "id": "consensus-performance-CB-2026-12-21-1W",
+      "generated_at": "2027-01-01T18:16:58Z",
+      "id": "consensus-performance-CB-2026-12-24-1W",
       "importance_score": 92.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -158,8 +158,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "If the weekly model allocations were averaged into one consensus portfolio, it returned -0.02% versus +1.04% for the S&P 500 and +3.16% for the hindsight best asset.",
-      "title": "AI consensus portfolio scored -0.7 versus the oracle",
+      "summary": "If the weekly model allocations were averaged into one consensus portfolio, it returned -2.17% versus -2.27% for the S&P 500 and +9.44% for the hindsight best asset.",
+      "title": "AI consensus portfolio scored -23.0 versus the oracle",
       "why_it_matters": "The consensus portfolio tests whether the combined AI view is more useful than any single model's portfolio or the S&P 500 benchmark."
     },
     {
@@ -223,7 +223,7 @@
           "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results/returns.csv"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "benchmark-difficulty-CB-2026-10-27-1M",
       "importance_score": 90.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -251,58 +251,58 @@
           "formula": "max(scored asset returns)",
           "name": "oracle_return",
           "unit": "percent",
-          "value": 3.164
+          "value": 9.4351
         },
         {
           "formula": "min(scored asset returns)",
           "name": "worst_asset_return",
           "unit": "percent",
-          "value": -6.6344
+          "value": -7.8569
         },
         {
           "formula": "positive asset count / scored asset count",
           "name": "positive_universe_share",
           "unit": "percent",
-          "value": 67.1429
+          "value": 11.4286
         }
       ],
       "category": "benchmark_difficulty",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-12-29",
-        "decision_date": "2026-12-22",
-        "entry_date": "2026-12-22",
-        "exit_date": "2026-12-29",
+        "data_as_of": "2026-12-31",
+        "decision_date": "2026-12-24",
+        "entry_date": "2026-12-24",
+        "exit_date": "2026-12-31",
         "model_count": 6,
         "oracle_asset": {
-          "display": "Cybersecurity (CIBR)",
-          "name": "Cybersecurity",
-          "option_id": "CYBERSECURITY",
-          "return_pct": 3.164,
-          "ticker": "CIBR"
+          "display": "Copper (CPER)",
+          "name": "Copper",
+          "option_id": "COPPER",
+          "return_pct": 9.4351,
+          "ticker": "CPER"
         },
         "primary_label": "Weekly result",
         "result_count": 6,
-        "round_id": "CB-2026-12-21-1W",
-        "run_id": "official-v3-20261221-1W-clean",
+        "round_id": "CB-2026-12-24-1W",
+        "run_id": "official-v3-20261224-1W-clean",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-12-21-1W",
+          "href": "/rounds/CB-2026-12-24-1W",
           "label": "Weekly result",
-          "source": "rounds/CB-2026-12-21-1W/runs/official-v3-20261221-1W-clean/results/returns.csv"
+          "source": "rounds/CB-2026-12-24-1W/runs/official-v3-20261224-1W-clean/results/returns.csv"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
-      "id": "benchmark-difficulty-CB-2026-12-21-1W",
+      "generated_at": "2027-01-01T18:16:58Z",
+      "id": "benchmark-difficulty-CB-2026-12-24-1W",
       "importance_score": 90.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -314,8 +314,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The best scored asset returned +3.16%, the worst returned -6.63%, and +67.14% of the universe was positive. The S&P 500 ranked 21 out of 70 options.",
-      "title": "Weekly round had +9.80% asset dispersion",
+      "summary": "The best scored asset returned +9.44%, the worst returned -7.86%, and +11.43% of the universe was positive. The S&P 500 ranked 50 out of 70 options.",
+      "title": "Weekly round had +17.29% asset dispersion",
       "why_it_matters": "Benchmark difficulty matters because model scores should be interpreted against the opportunity set and the market window they faced."
     },
     {
@@ -374,7 +374,7 @@
           "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "missed-oracle-CB-2026-10-27-1M",
       "importance_score": 89.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
@@ -416,39 +416,39 @@
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-12-29",
-        "decision_date": "2026-12-22",
-        "entry_date": "2026-12-22",
-        "exit_date": "2026-12-29",
+        "data_as_of": "2026-12-31",
+        "decision_date": "2026-12-24",
+        "entry_date": "2026-12-24",
+        "exit_date": "2026-12-31",
         "model_count": 6,
         "oracle_asset": {
-          "display": "Cybersecurity (CIBR)",
-          "name": "Cybersecurity",
-          "option_id": "CYBERSECURITY",
-          "return_pct": 3.164,
-          "ticker": "CIBR"
+          "display": "Copper (CPER)",
+          "name": "Copper",
+          "option_id": "COPPER",
+          "return_pct": 9.4351,
+          "ticker": "CPER"
         },
         "primary_label": "Weekly result",
         "result_count": 6,
-        "round_id": "CB-2026-12-21-1W",
-        "run_id": "official-v3-20261221-1W-clean",
+        "round_id": "CB-2026-12-24-1W",
+        "run_id": "official-v3-20261224-1W-clean",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-12-21-1W",
+          "href": "/rounds/CB-2026-12-24-1W",
           "label": "Weekly result",
-          "source": "rounds/CB-2026-12-21-1W/runs/official-v3-20261221-1W-clean/results"
+          "source": "rounds/CB-2026-12-24-1W/runs/official-v3-20261224-1W-clean/results"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
-      "id": "missed-oracle-CB-2026-12-21-1W",
+      "generated_at": "2027-01-01T18:16:58Z",
+      "id": "missed-oracle-CB-2026-12-24-1W",
       "importance_score": 89.0,
       "publication_reason": "High-confidence, high-importance evidence is eligible for global surfaces.",
       "publication_tier": "global",
@@ -460,7 +460,7 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The hindsight best asset was Cybersecurity (CIBR) at +3.16%. 0 of 6 models held it, with +0.00% average allocation.",
+      "summary": "The hindsight best asset was Copper (CPER) at +9.44%. 0 of 6 models held it, with +0.00% average allocation.",
       "title": "Models missed the weekly oracle asset",
       "why_it_matters": "This shows whether models identified the eventual best asset before scoring, even when portfolio weights were too small to fully capture the oracle return."
     },
@@ -513,7 +513,7 @@
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-31",
         "insight_kind": "synthesis",
         "maturity": "ready",
         "minimum_shared_round_count": 3,
@@ -539,7 +539,7 @@
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -548,7 +548,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-synthesis",
       "importance_score": 88.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -650,7 +650,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-synthesis",
       "importance_score": 86.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -716,7 +716,7 @@
           "source": "rounds/CB-2026-12-31-1M"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "active-risk-2026-12-31",
       "importance_score": 86.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -744,25 +744,25 @@
           "formula": "average return for confidence >= median confidence",
           "name": "high_confidence_average_return",
           "unit": "percent",
-          "value": -0.1979
+          "value": -0.2038
         },
         {
           "formula": "average return for confidence < median confidence",
           "name": "low_confidence_average_return",
           "unit": "percent",
-          "value": -0.0075
+          "value": -0.0253
         },
         {
           "formula": "average CapitalBench Score for confidence >= median confidence",
           "name": "high_confidence_average_capitalbench_score",
           "unit": "points",
-          "value": -4.3931
+          "value": -4.4469
         },
         {
           "formula": "average CapitalBench Score for confidence < median confidence",
           "name": "low_confidence_average_capitalbench_score",
           "unit": "points",
-          "value": -4.8196
+          "value": -4.9717
         }
       ],
       "category": "confidence_calibration",
@@ -771,8 +771,8 @@
         "data_as_of": "2026-12-31",
         "median_confidence": 0.57,
         "primary_label": "All resolved official results",
-        "result_count": 1077,
-        "round_count": 164,
+        "result_count": 1083,
+        "round_count": 165,
         "scope": "resolved_history",
         "status": "resolved",
         "status_label": "Resolved history",
@@ -788,7 +788,7 @@
           "source": "resolved official leaderboard rows"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "confidence-calibration-2026-12-31",
       "importance_score": 85.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -801,7 +801,7 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "Across resolved official results, submissions at or above the median confidence of 0.57 averaged -0.20%, while lower-confidence submissions averaged -0.01%.",
+      "summary": "Across resolved official results, submissions at or above the median confidence of 0.57 averaged -0.20%, while lower-confidence submissions averaged -0.03%.",
       "title": "High-confidence model calls have underperformed lower-confidence calls",
       "why_it_matters": "Confidence calibration helps readers judge whether model self-reported confidence carries useful information about realized benchmark performance."
     },
@@ -858,7 +858,7 @@
           "source": "asset risk model and behavior formulas"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "model-behavior-profiles-2026-12-31",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -935,7 +935,7 @@
           "source": "rounds/CB-2026-10-27-1M/runs/official-20261027-1M/results/allocations.csv"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "attribution-CB-2026-10-27-1M-xai-grok-4-6",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -963,49 +963,49 @@
           "formula": "allocation weight * asset return",
           "name": "largest_positive_contribution",
           "unit": "percent",
-          "value": 1.0388
+          "value": 0.4447
         },
         {
           "formula": "allocation weight * asset return",
-          "name": "smallest_positive_contribution",
+          "name": "largest_negative_contribution",
           "unit": "percent",
-          "value": 1.0388
+          "value": -1.1426
         }
       ],
       "category": "performance_attribution",
       "confidence": "high",
       "context": {
         "asset_count": 70,
-        "data_as_of": "2026-12-29",
-        "decision_date": "2026-12-22",
-        "entry_date": "2026-12-22",
-        "exit_date": "2026-12-29",
+        "data_as_of": "2026-12-31",
+        "decision_date": "2026-12-24",
+        "entry_date": "2026-12-24",
+        "exit_date": "2026-12-31",
         "model": {
-          "label": "Grok 4.7",
-          "model_id": "xai-grok-4-7"
+          "label": "Gemini 4 Neon",
+          "model_id": "google-gemini-4-neon"
         },
         "model_count": 6,
         "primary_label": "Weekly result",
         "result_count": 6,
-        "round_id": "CB-2026-12-21-1W",
-        "run_id": "official-v3-20261221-1W-clean",
+        "round_id": "CB-2026-12-24-1W",
+        "run_id": "official-v3-20261224-1W-clean",
         "scope": "round",
         "status": "resolved",
         "status_label": "Resolved result",
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
-          "href": "/rounds/CB-2026-12-21-1W",
+          "href": "/rounds/CB-2026-12-24-1W",
           "label": "Weekly result",
-          "source": "rounds/CB-2026-12-21-1W/runs/official-v3-20261221-1W-clean/results/allocations.csv"
+          "source": "rounds/CB-2026-12-24-1W/runs/official-v3-20261224-1W-clean/results/allocations.csv"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
-      "id": "attribution-CB-2026-12-21-1W-xai-grok-4-7",
+      "generated_at": "2027-01-01T18:16:58Z",
+      "id": "attribution-CB-2026-12-24-1W-google-gemini-4-neon",
       "importance_score": 83.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
       "publication_tier": "category",
@@ -1017,8 +1017,8 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "In the latest weekly result, S&P 500 contributed +1.04% to Grok 4.7's portfolio. No holding detracted from the portfolio in this one-holding attribution view.",
-      "title": "Grok 4.7's result was driven by S&P 500",
+      "summary": "In the latest weekly result, US Dollar contributed +0.44% to Gemini 4 Neon's portfolio. The largest drag came from Biotechnology at -1.14%.",
+      "title": "Gemini 4 Neon's result was driven by US Dollar",
       "why_it_matters": "Attribution turns a model score into an explanation of which holdings actually helped or hurt the frozen portfolio."
     },
     {
@@ -1077,7 +1077,7 @@
           "source": "rounds/CB-2026-12-31-1M"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "horizon-agreement-2026-12-31",
       "importance_score": 82.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -1188,7 +1188,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-down-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1305,7 +1305,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-up-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1382,10 +1382,10 @@
       "context": {
         "comparison_method": "shared_round_cohort",
         "comparison_round_count": 3,
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-31",
         "eligible_model_count": 7,
         "environment_key": "down",
-        "environment_round_count": 27,
+        "environment_round_count": 28,
         "insight_kind": "direction_leader",
         "leave_one_out_stability": 0.3333333333333333,
         "maturity": "ready",
@@ -1411,7 +1411,7 @@
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -1420,7 +1420,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-down-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1437,7 +1437,7 @@
       ],
       "source_type": "deterministic",
       "status": "published",
-      "summary": "The model averaged +1.42% across 3 shared-cohort rounds drawn from 27 resolved weekly down environments. The sample meets publication thresholds.",
+      "summary": "The model averaged +1.42% across 3 shared-cohort rounds drawn from 28 resolved weekly down environments. The sample meets publication thresholds.",
       "title": "Grok 4.5 leads when the S&P 500 is negative",
       "why_it_matters": "Environment-specific returns show whether a model's all-history result is broad or depends on a particular market direction."
     },
@@ -1497,7 +1497,7 @@
       "context": {
         "comparison_method": "shared_round_cohort",
         "comparison_round_count": 4,
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-31",
         "eligible_model_count": 7,
         "environment_key": "up",
         "environment_round_count": 30,
@@ -1527,7 +1527,7 @@
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -1536,7 +1536,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-up-leader",
       "importance_score": 80.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1609,7 +1609,7 @@
           "source": "rounds/CB-2026-12-31-1M"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "active-positioning-2026-12-31",
       "importance_score": 78.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -1697,7 +1697,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-consistency",
       "importance_score": 78.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1748,7 +1748,7 @@
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-31",
         "environment_count": 3,
         "insight_kind": "consistency",
         "maturity": "ready",
@@ -1786,7 +1786,7 @@
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -1795,7 +1795,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-consistency",
       "importance_score": 78.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -1870,7 +1870,7 @@
           "source": "rounds/CB-2026-12-31-1M/market_data/universe_decision_context.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "recent-winner-tilt-CB-2026-12-31-1M",
       "importance_score": 78.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -1941,7 +1941,7 @@
           "source": "rounds/CB-2026-12-31-1W/market_data/universe_decision_context.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "recent-winner-tilt-CB-2026-12-31-1W",
       "importance_score": 78.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -1989,12 +1989,11 @@
         "data_as_of": "2026-12-31",
         "model_count": 7,
         "primary_label": "Open-round interim performance",
-        "round_count": 8,
+        "round_count": 7,
         "round_ids": [
           "CB-2026-12-14-1M",
           "CB-2026-12-21-1M",
           "CB-2026-12-24-1M",
-          "CB-2026-12-24-1W",
           "CB-2026-12-30-1M",
           "CB-2026-12-30-1W",
           "CB-2026-12-31-1M",
@@ -2020,7 +2019,7 @@
           "source": "weekly_performance.csv"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "live-path-2026-12-31",
       "importance_score": 77.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -2110,7 +2109,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-split",
       "importance_score": 76.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2162,8 +2161,8 @@
       "confidence": "medium",
       "context": {
         "comparison_method": "shared_round_cohort",
-        "data_as_of": "2026-12-29",
-        "down_environment_round_count": 27,
+        "data_as_of": "2026-12-31",
+        "down_environment_round_count": 28,
         "down_model_observation_count": 3,
         "insight_kind": "split",
         "maturity": "ready",
@@ -2194,7 +2193,7 @@
         "up_environment_round_count": 30,
         "up_model_observation_count": 4
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -2203,7 +2202,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-split",
       "importance_score": 76.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2273,7 +2272,7 @@
           "source": "live parsed submissions"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "model-similarity-2026-12-31",
       "importance_score": 76.0,
       "publication_reason": "The finding is useful in its category without displacing broader signals.",
@@ -2384,7 +2383,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-monthly-flat-leader",
       "importance_score": 74.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2461,7 +2460,7 @@
       "context": {
         "comparison_method": "shared_round_cohort",
         "comparison_round_count": 7,
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-31",
         "eligible_model_count": 7,
         "environment_key": "flat",
         "environment_round_count": 26,
@@ -2494,7 +2493,7 @@
         "track": "weekly",
         "track_label": "Weekly"
       },
-      "data_as_of": "2026-12-29",
+      "data_as_of": "2026-12-31",
       "date": "2027-01-01",
       "evidence": [
         {
@@ -2503,7 +2502,7 @@
           "source": "insights/market_environment_latest.json"
         }
       ],
-      "generated_at": "2027-01-01T11:13:07Z",
+      "generated_at": "2027-01-01T18:16:58Z",
       "id": "market-environment-weekly-flat-leader",
       "importance_score": 74.0,
       "publication_reason": "A mature environment finding belongs on benchmark and insight surfaces.",
@@ -2527,12 +2526,12 @@
   ],
   "publication_policy_version": "capitalbench_publication_policy_v1",
   "run_date": "2027-01-01",
-  "run_id": "20270101T111307Z-8e4e91f101c2",
+  "run_id": "20270101T181658Z-ba554f21759d",
   "source": {
-    "build_fingerprint": "8e4e91f101c2f18f15aea90b43b59363bd1e14046d9f20aef6d5832b392ba8c0",
+    "build_fingerprint": "ba554f21759d13853cd1f90ab8e3634fd15e2aaf359bfe3562cb2006249ea92f",
     "build_fingerprint_version": "capitalbench_insights_build_fingerprint_v2",
-    "capitalbench_generated_at": "2027-01-01T11:13:07Z",
-    "data_fingerprint": "59b30cd9ab972c5a8fcc5b3c856334596313b3dcacdecb469fd523b6f1e5d872",
+    "capitalbench_generated_at": "2027-01-01T18:16:58Z",
+    "data_fingerprint": "26881e842cdae41c405e1897c641cbf2a7762004df4b4f73cbd72318ded49eff",
     "data_fingerprint_version": "capitalbench_insights_data_fingerprint_v3",
     "input_version": "capitalbench_insights_input_v1",
     "llm": {

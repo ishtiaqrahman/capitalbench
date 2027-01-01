@@ -2,108 +2,108 @@
 
 ## Round
 
-- Round ID: CB-2026-12-21-1W
-- Decision deadline: 2026-12-22T14:25:00Z
+- Round ID: CB-2026-12-24-1W
+- Decision deadline: 2026-12-24T14:25:00Z
 - Horizon: one week
-- Official run ID: official-v3-20261221-1W-clean
+- Official run ID: official-v3-20261224-1W-clean
 - Mock: no
 
 ## Model Decisions
 
 | model_id | provider | submission_format | selected_option_id | holding_count | confidence | rationale_summary | key_risks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| xai-grok-4-7 | xai | portfolio | SP500 | 1 | 0.5 | SPY is already up about 5.4% over the latest week with 74% of assets positive, VIX at 17.39, and equal-weight lagging. Soft monthly CPI and PPI conflict with a fresh 25 bp hike, a 4.98% 10-year yield, and 5.7% year-over-year PPI, so equity momentum and rate-sensitive lag are both only partially supported into the Dec 23 GDP and PCE prints. Cross-sectional dispersion of 3.58% is normal, not a high-conviction shock regime. | Dec 23 GDP and personal-income releases can extend the equity rally and further pressure duration; A hot year-over-year inflation impulse or another hawkish read of the 4.98% 10-year yield can invalidate rate-sensitive catch-up; Year-end liquidity can squeeze semiconductors, cybersecurity, or bitcoin despite poor one-week relative setups; India's low correlation can fail if a global risk-off move hits emerging equities rather than producing catch-up |
-| anthropic-claude-opus-5-6 | anthropic | portfolio | SP500 | 2 | 0.55 | SPY rebounded 5.22% in five sessions, led narrowly by high-beta technology, while equal weight lagged by 2.67 points and bonds, the dollar and gold fell. Year-end seasonality is mildly supportive for equities, but a 4.98% ten-year yield, a recent Fed hike and flat payrolls limit conviction. After so sharp a move, some catch-up by laggards is plausible, though defensive assets mostly lag only because SPY surged. | Biotech's relative pullback could extend given 36.95% volatility and no supplied catalyst; Narrow technology leadership could continue and lift SPY above laggards; December 23 GDP and personal income and outlays data could move yields and reprice equities; Thin holiday trading could amplify a reversal of the sharp equity rebound |
-| anthropic-claude-fable-5-2 | anthropic | portfolio | SP500 | 2 | 0.55 | SPY surged about 5% in five sessions led by high-beta tech, while bonds, dollar and defensives lagged sharply. Fed hiked to 4.00-4.25% with 10-year at 4.98%; weak payrolls and soft CPI but PPI 5.7% y/y. After a sharp narrow rally (RSP lagging SPY by 2.67%), a holiday week favors modest mean reversion in relative terms, but edge is small. | Continued high-beta tech-led rally leaves low-beta India lagging SPY; December 23 GDP and personal income/outlays data shifting rate expectations; Thin holiday liquidity amplifying moves in either direction; Further rise in yields toward 5% pressuring equities and EM flows |
-| google-gemini-4-carbon | google | portfolio | LONG_TREASURY | 3 | 0.5767 | SPY rallied 5.22% over 5 sessions on narrow mega-cap growth leadership (RSP lagged SPY by -2.67%, active return dispersion 3.58%). Simultaneously, November macro data shows flat employment (-6k payrolls) and cooling monthly CPI/PPI (-0.1% MoM), while the 10-year Treasury yield sits elevated at 4.98% following the Dec 9 Fed hike to 4.00-4.25%. This divergence creates relative overreaction in high-quality duration and low-beta equity pullbacks heading into the Dec 23 GDP and PCE release. | Hotter-than-expected November core PCE or upward Q3 GDP revision on December 23 could push the 10-year yield above 5.00%, pressuring LONG_TREASURY.; Year-end holiday liquidity and institutional window-dressing could extend narrow US mega-cap growth momentum, causing low-beta and international assets to lag SPY.; A sudden risk-off dollar spike following the Fed's recent hike to 4.00-4.25% could weigh on non-US equities (DEVELOPED_EX_US and INDIA). |
-| google-gemini-4-neon | google | portfolio | LONG_TREASURY | 3 | 0.5867 | SPY surged 5.22% over the last 5 sessions on narrow mega-cap tech leadership (RSP lagged SPY by 2.67%), pushing 5-session active return dispersion to 3.58%. With November CPI at -0.1% MoM, payrolls flat at -6,000, the 10-year Treasury yield at 4.98%, and November PCE/income due December 23, high-quality defensive and uncorrelated assets that suffered sharp active pullbacks offer a favorable one-week mean-reversion setup against extended growth equities. | A stronger-than-expected December 23 PCE inflation or personal income print could push yields above 4.98% and extend losses in LONG_TREASURY and INTERNATIONAL_BONDS.; Continued narrow mega-cap tech momentum during low-liquidity holiday trading could cause defensive and uncorrelated assets to lag SPY.; Country-specific or currency volatility in India could weigh on INDA independently of US equity direction. |
-| openai-gpt-6-3-astra | openai | portfolio | BIOTECH | 3 | 0.56 | Five-session active-return dispersion of 3.58% and equal-weight underperformance of 2.67 points suggest a concentrated rebound despite broad positive participation. Flat payrolls and softer monthly headline inflation support selective reversals ahead of December 23 data, although the recent Fed hike and persistent services inflation argue against an indiscriminate duration bet. | December 23 income and outlays data could reveal persistent inflation, raising yields and hurting both biotechnology and long Treasuries.; Continued mega-cap growth leadership could extend the relative losses of otherwise resilient laggards.; Oil's 6.46% five-session gain could pressure India and complicate the disinflation case.; Thin holiday trading could amplify momentum or produce abrupt reversals unrelated to the macro releases. |
+| google-gemini-4-neon | google | portfolio | INDIA | 3 | 0.5833 | SPY rallied 5.84% over the past five sessions on narrow mega-cap leadership (RSP lagged by 2.05%), creating high cross-sectional active dispersion (3.06%) ahead of a holiday-shortened week. With Q3 GDP at 4.3%, sticky y/y PCE at 3.8%, a 5.02% 10-year Treasury yield, and December 8-9 Fed hike minutes due December 30, quality pullbacks and rate-resilient assets offer better 1-week reversal asymmetry than chasing extended equities. | Continued year-end mega-cap US equity melt-up in thin holiday liquidity causing SPY to outperform defensive and non-US holdings.; Unexpectedly dovish language in the December 30 Fed minutes weakening US_DOLLAR and sparking a sharp rally in long duration and high-beta tech.; Idiosyncratic clinical or financing news driving elevated volatility in BIOTECH (32.19% 21s vol).; Year-end tax-loss selling or rebalancing flows amplifying short-term price dislocations across low-liquidity sessions. |
+| anthropic-claude-fable-5-2 | anthropic | portfolio | SP500 | 2 | 0.55 | SPY rallied 5.84% over the last 5 sessions, leaving low-beta assets with large negative active returns that mostly reflect the SPY surge rather than asset-specific shocks. Macro is hawkish: Fed hiked to 4.00-4.25%, 10-year yield 5.02%, core PCE 3.4% y/y, GDP 4.3%, with Fed minutes due December 30. After a sharp rally, a thin holiday week gives modest odds of SPY consolidation, but there is little strong evidence of edge versus SPY. | Year-end rally continues, with SPY outpacing low-beta India; Fed minutes on December 30 read hawkish, hitting rate-sensitive and emerging-market assets; Thin holiday liquidity amplifies idiosyncratic moves; Dollar strength or foreign outflows weigh on Indian equities |
+| xai-grok-4-7 | xai | portfolio | SP500 | 1 | 0.5 | A short holiday week follows a broad equity advance: SPY is up 5.84% over five sessions, 81% of assets are positive, and VIX is 17.35. Strong Q3 GDP, firm spending, and 3.8% PCE inflation sit with a Dec 9 hike and a 5.02% ten-year yield, so duration and precious-metals lags look rate-driven rather than a clean cross-asset reversal. The only scheduled catalyst inside the window is Dec 30 FOMC minutes. | Dec 30 FOMC minutes can reprice the 5.02% ten-year and reverse both duration weakness and equity leadership; Half-day Dec 24 and the Dec 25 close compress the window and can distort closes; SPY's 5.84% five-session gain can mean-revert even with calm 17.35 VIX; Metals, silver, cybersecurity, and ethereum volatility can gap through a four-session week; Sticky 3.8% PCE and solid claims can extend the higher-for-longer rate pressure |
+| google-gemini-4-carbon | google | portfolio | BIOTECH | 3 | 0.575 | SPY surged 5.84% over 5 sessions following strong Q3 real GDP growth of 4.3% and steady 181,000 initial claims, creating broad relative underperformance in high-quality, low-beta, and strong prior-trend assets despite a 5.02% 10-year Treasury yield and 3.8% YoY PCE inflation. In the holiday-shortened Dec 24-31 window featuring Dec 30 FOMC minutes, mean reversion of oversold quality trends and equity pullbacks outweighs chasing extended beta. | December 30 FOMC minutes from the Dec 8-9 rate-hike meeting could reinforce hawkish rate expectations above 5.02% on the 10-year yield, pressuring BIOTECH valuation multiples.; Continued narrow US mega-cap momentum into year-end window dressing could cause SPY to outperform diversified international equities like INDIA.; Thin holiday liquidity around the Dec 24 early close and Dec 25 market closure could amplify idiosyncratic volatility and tracking error against SPY. |
+| openai-gpt-6-3-astra | openai | portfolio | BIOTECH | 3 | 0.56 | Five-session active dispersion of 3.06% and SPY's 5.84% rebound, versus 3.79% for equal weight, favor selective relative reversals rather than indiscriminate buying of laggards. Strong growth and employment support equities, but elevated yields and December 30 Fed minutes constrain speculative continuation. Much of the defensive assets' relative weakness reflects benchmark strength rather than genuine overselling. | Hawkish December 30 Fed minutes could lift yields further, impairing biotech financing conditions and pressuring emerging-market currencies.; Continued US large-cap leadership could extend India's relative weakness despite its favorable quality metrics.; Holiday-thinned trading and year-end rebalancing could amplify price moves or delay mean reversion beyond December 31.; Biotech's 32.19% volatility leaves substantial downside if the recent pullback represents a sustained sector rotation. |
+| anthropic-claude-opus-5-6 | anthropic | portfolio | SP500 | 2 | 0.55 | SPY rebounded 5.84% in five sessions, so most large negative active returns reflect the benchmark's surge rather than outright selloffs. Growth is strong, but core PCE at 3.4%, a recent Fed hike and a 5.02% ten-year yield limit the case for duration and metals reversals. The holding window has only four sessions after entry, is thin, and includes Fed minutes, so evidence of an edge over SPY is modest. | Biotech is volatile and may keep lagging or suffer adverse clinical or financing news; Fed minutes on December 30 could lift yields and hurt rate-sensitive risk assets; Thin holiday liquidity and year-end rebalancing or tax-loss selling could distort relative returns; SPY's sharp rebound could continue under large-cap leadership, leaving pullback candidates behind |
 
 ## Realized Returns
 
 | option_id | label | entry_price | exit_price | return | rank |
 | --- | --- | --- | --- | --- | --- |
-| CYBERSECURITY | Cybersecurity | 116.94 | 120.63999938964844 | 0.03164015212629079 | 1 |
-| ENERGY | Energy Sector | 61.45 | 63.11000061035156 | 0.027013842316542913 | 2 |
-| METALS_MINING | Metals and Mining | 87.91 | 90.0999984741211 | 0.024911824298954555 | 3 |
-| MATERIALS | Materials Sector | 48.89 | 49.97999954223633 | 0.02229493847895947 | 4 |
-| BITCOIN_ETF | Bitcoin ETF | 26.59 | 27.110000610351562 | 0.01955624709859216 | 5 |
-| DIVIDEND | US Dividend Equities | 34.34 | 34.970001220703125 | 0.018345987789840423 | 6 |
-| AUSTRALIA | Australia Equities | 26.66 | 27.139999389648438 | 0.018004478231374188 | 7 |
-| HEALTHCARE | Healthcare Sector | 178.54 | 181.7100067138672 | 0.017755162506257305 | 8 |
-| INDUSTRIALS | Industrials Sector | 166.44 | 169.1300048828125 | 0.01616200962997172 | 9 |
-| LOW_VOL | US Low Volatility Equities | 75.11 | 76.26000213623047 | 0.015310905821201759 | 10 |
-| CONSUMER_STAPLES | Consumer Staples Sector | 87.96 | 89.23999786376953 | 0.014552044835942857 | 11 |
-| REAL_ESTATE | Real Estate Sector | 44.24 | 44.869998931884766 | 0.014240482185460257 | 12 |
-| MOMENTUM | US Momentum Equities | 66.57 | 67.47000122070312 | 0.013519621762102085 | 13 |
-| CANADA | Canada Equities | 57.18 | 57.95000076293945 | 0.013466260282257059 | 14 |
-| SOLAR | Solar Energy | 38.13 | 38.63999938964844 | 0.013375279036150989 | 15 |
-| EQUAL_WEIGHT_SP500 | Equal-Weight S&P 500 | 214.52 | 217.3800048828125 | 0.013332113009567825 | 16 |
-| LARGE_VALUE | US Large-Cap Value | 252.54 | 255.88999938964844 | 0.013265222893990902 | 17 |
-| FINANCIALS | Financials Sector | 55.25 | 55.970001220703125 | 0.01303169630231893 | 18 |
-| UTILITIES | Utilities Sector | 43.09 | 43.59000015258789 | 0.011603623870686697 | 19 |
-| SOFTWARE | Software | 103.49 | 104.66000366210938 | 0.011305475525262176 | 20 |
-| SP500 | S&P 500 | 728.7 | 736.27001953125 | 0.010388389640798579 | 21 |
-| BRAZIL | Brazil Equities | 29.94 | 30.25 | 0.010354041416165582 | 22 |
-| UNITED_KINGDOM | United Kingdom Equities | 45.67 | 46.13999938964844 | 0.010291206254618768 | 23 |
-| TOTAL_US_MARKET | Total US Stock Market | 359.13 | 362.760009765625 | 0.010107787613468755 | 24 |
-| MUNICIPAL_BONDS | Municipal Bonds | 101.4 | 102.37000274658203 | 0.00956610203729813 | 25 |
-| AEROSPACE_DEFENSE | Aerospace and Defense | 74.33 | 75.04000091552734 | 0.009552010164500802 | 26 |
-| TECHNOLOGY | Technology Sector | 164.74 | 166.3000030517578 | 0.009469485563662783 | 27 |
-| REGIONAL_BANKS | Regional Banks | 60.61 | 61.18000030517578 | 0.009404393749806728 | 28 |
-| SMALL_VALUE | US Small-Cap Value | 197.54 | 199.30999755859375 | 0.008960198231212635 | 29 |
-| TAIWAN | Taiwan Equities | 75.91 | 76.58999633789062 | 0.00895792830839981 | 30 |
-| EUROPE | Europe Equities | 84.02 | 84.7300033569336 | 0.008450408913753815 | 31 |
-| DEVELOPED_EX_US | Developed Markets ex-US | 65.45 | 66.0 | 0.008403361344537785 | 32 |
-| NASDAQ100 | Nasdaq 100 | 669.19 | 674.719970703125 | 0.008263678033331168 | 33 |
-| US_DOLLAR | US Dollar | 29.68 | 29.920000076293945 | 0.008086255939822928 | 34 |
-| MEXICO | Mexico Equities | 70.65 | 71.18000030517578 | 0.007501773604752682 | 35 |
-| LARGE_GROWTH | US Large-Cap Growth | 112.2 | 112.95999908447266 | 0.0067736103785440704 | 36 |
-| MID_CAP | US Mid-Cap Stocks | 71.08 | 71.55999755859375 | 0.006752920070255408 | 37 |
-| ETHEREUM_ETF | Ethereum ETF | 34.46 | 34.650001525878906 | 0.005513683281453963 | 38 |
-| BROAD_AI_TECH | Broad AI Technology | 58.61 | 58.93000030517578 | 0.00545982435038006 | 39 |
-| SMALL_CAP | US Small-Cap Stocks | 265.58 | 266.5799865722656 | 0.003765293215850729 | 40 |
-| CONSUMER_DISCRETIONARY | Consumer Discretionary Sector | 118.08 | 118.41999816894531 | 0.002879388287138518 | 41 |
-| JAPAN | Japan Equities | 89.46 | 89.66000366210938 | 0.0022356769741715965 | 42 |
-| HIGH_YIELD_CREDIT | High Yield Corporate Bonds | 76.12 | 76.27999877929688 | 0.002101928261913688 | 43 |
-| SOUTH_KOREA | South Korea Equities | 124.61 | 124.86000061035156 | 0.0020062644278273645 | 44 |
-| SOUTH_AFRICA | South Africa Equities | 59.91 | 60.0099983215332 | 0.0016691424058288273 | 45 |
-| SHORT_TREASURY | Short-Term Treasury Bills | 91.28 | 91.3499984741211 | 0.0007668544491794549 | 46 |
-| SEMICONDUCTORS | Semiconductors | 443.85 | 444.0299987792969 | 0.00040553966271672515 | 47 |
-| CASH | Cash / Do Not Invest | 1.0 | 1.0 | 0.0 | 48 |
-| AGGREGATE_BONDS | US Aggregate Bond Market | 95.33 | 95.23999786376953 | -0.0009441113629546916 | 49 |
-| MORTGAGE_BACKED_BONDS | Agency Mortgage-Backed Bonds | 90.72 | 90.62999725341797 | -0.0009920937674385844 | 50 |
-| INTERNATIONAL_BONDS | International Aggregate Bonds | 46.94 | 46.8849983215332 | -0.00117174432183198 | 51 |
-| EMERGING_MARKET_BONDS | Emerging Market USD Bonds | 89.81 | 89.69999694824219 | -0.0012248419080037598 | 52 |
-| INVESTMENT_GRADE_CREDIT | Investment Grade Corporate Bonds | 102.92 | 102.77999877929688 | -0.0013602916896922057 | 53 |
-| TIPS | Treasury Inflation-Protected Securities | 104.19 | 104.04000091552734 | -0.0014396687251430063 | 54 |
-| COMMUNICATIONS | Communication Services Sector | 116.23 | 116.0199966430664 | -0.0018067913355725995 | 55 |
-| EMERGING_MARKETS | Emerging Markets | 52.35 | 52.22999954223633 | -0.002292272354606939 | 56 |
-| INTERMEDIATE_TREASURY | Intermediate-Term US Treasury Bonds | 90.76 | 90.51000213623047 | -0.002754493871414021 | 57 |
-| BIOTECH | Biotechnology | 155.5 | 154.72000122070312 | -0.0050160693202371265 | 58 |
-| LONG_TREASURY | Long-Term US Treasury Bonds | 79.88 | 79.44999694824219 | -0.0053831128161968556 | 59 |
-| AGRICULTURE | Agriculture Commodities | 25.59 | 25.450000762939453 | -0.005470857251291372 | 60 |
-| CHINA | China Equities | 46.9 | 46.630001068115234 | -0.005756906863214617 | 61 |
-| AUTONOMOUS_ROBOTICS | Autonomous Technology and Robotics | 105.93 | 105.23999786376953 | -0.006513755652133302 | 62 |
-| EURO | Euro | 98.79 | 98.0999984741211 | -0.006984528048171956 | 63 |
-| YEN | Japanese Yen | 56.66 | 56.25 | -0.0072361454288739635 | 64 |
-| COPPER | Copper | 32.54 | 32.29999923706055 | -0.007375561245834383 | 65 |
-| SILVER | Silver | 37.42 | 37.08000183105469 | -0.009086001307998748 | 66 |
-| INDIA | India Equities | 52.29 | 51.540000915527344 | -0.014343069123592622 | 67 |
-| GOLD | Gold | 67.62 | 66.5 | -0.016563146997929712 | 68 |
-| BROAD_COMMODITIES | Broad Commodities | 10.89 | 10.539999961853027 | -0.032139581097059056 | 69 |
-| OIL | Crude Oil | 142.59 | 133.1300048828125 | -0.06634402915483206 | 70 |
+| COPPER | Copper | 32.75 | 35.84000015258789 | 0.09435114969734015 | 1 |
+| CYBERSECURITY | Cybersecurity | 119.2 | 122.77 | 0.029949664429530065 | 2 |
+| US_DOLLAR | US Dollar | 29.68000030517578 | 30.1200008392334 | 0.014824815685088977 | 3 |
+| ENERGY | Energy Sector | 62.08 | 62.74 | 0.010631443298969145 | 4 |
+| ETHEREUM_ETF | Ethereum ETF | 35.560001373291016 | 35.849998474121094 | 0.008155148752269081 | 5 |
+| MUNICIPAL_BONDS | Municipal Bonds | 101.76000213623047 | 102.12000274658203 | 0.003537741772741132 | 6 |
+| OIL | Crude Oil | 136.02000427246094 | 136.25 | 0.0016908963410879885 | 7 |
+| SHORT_TREASURY | Short-Term Treasury Bills | 91.32 | 91.41 | 0.000985545335085547 | 8 |
+| CASH | Cash / Do Not Invest | 1.0 | 1.0 | 0.0 | 9 |
+| SOFTWARE | Software | 104.87 | 104.72 | -0.0014303423285974004 | 10 |
+| TAIWAN | Taiwan Equities | 75.44999694824219 | 75.22000122070312 | -0.003048319905126551 | 11 |
+| BROAD_COMMODITIES | Broad Commodities | 10.75 | 10.7 | -0.0046511627906977715 | 12 |
+| JAPAN | Japan Equities | 89.87 | 89.45 | -0.00467341715811731 | 13 |
+| CHINA | China Equities | 47.6 | 47.33 | -0.005672268907563116 | 14 |
+| TIPS | Treasury Inflation-Protected Securities | 104.12 | 103.46 | -0.0063388398002306445 | 15 |
+| YEN | Japanese Yen | 56.59000015258789 | 56.209999084472656 | -0.006714986165234249 | 16 |
+| SILVER | Silver | 38.29999923706055 | 38.029998779296875 | -0.007049620447574512 | 17 |
+| INTERNATIONAL_BONDS | International Aggregate Bonds | 46.959999084472656 | 46.61000061035156 | -0.007453119270541486 | 18 |
+| BITCOIN_ETF | Bitcoin ETF | 28.100000381469727 | 27.860000610351562 | -0.008540917005696147 | 19 |
+| DIVIDEND | US Dividend Equities | 34.82 | 34.52 | -0.00861573808156224 | 20 |
+| EMERGING_MARKETS | Emerging Markets | 52.53 | 52.07 | -0.008756900818579827 | 21 |
+| AGGREGATE_BONDS | US Aggregate Bond Market | 95.39 | 94.44 | -0.009959115211238156 | 22 |
+| HEALTHCARE | Healthcare Sector | 181.48 | 179.66 | -0.01002865329512892 | 23 |
+| HIGH_YIELD_CREDIT | High Yield Corporate Bonds | 76.37 | 75.58 | -0.010344376063899485 | 24 |
+| MEXICO | Mexico Equities | 71.22000122070312 | 70.41000366210938 | -0.01137317529781634 | 25 |
+| INTERMEDIATE_TREASURY | Intermediate-Term US Treasury Bonds | 90.73 | 89.62 | -0.01223410117932322 | 26 |
+| CONSUMER_STAPLES | Consumer Staples Sector | 89.01 | 87.88 | -0.012695202786203952 | 27 |
+| MOMENTUM | US Momentum Equities | 67.46 | 66.59 | -0.01289653127779411 | 28 |
+| BRAZIL | Brazil Equities | 30.31999969482422 | 29.90999984741211 | -0.013522422544156476 | 29 |
+| UNITED_KINGDOM | United Kingdom Equities | 46.53 | 45.9 | -0.013539651837524258 | 30 |
+| MORTGAGE_BACKED_BONDS | Agency Mortgage-Backed Bonds | 90.8499984741211 | 89.61000061035156 | -0.013648848482069598 | 31 |
+| AGRICULTURE | Agriculture Commodities | 25.790000915527344 | 25.43000030517578 | -0.013958921968661775 | 32 |
+| INVESTMENT_GRADE_CREDIT | Investment Grade Corporate Bonds | 103.04 | 101.57 | -0.014266304347826164 | 33 |
+| EMERGING_MARKET_BONDS | Emerging Market USD Bonds | 89.95999908447266 | 88.62000274658203 | -0.0148954685585575 | 34 |
+| LARGE_VALUE | US Large-Cap Value | 256.12 | 252.09 | -0.015734811806965454 | 35 |
+| CANADA | Canada Equities | 58.09 | 57.17 | -0.015837493544499925 | 36 |
+| EURO | Euro | 98.87000274658203 | 97.29000091552734 | -0.015980598636215815 | 37 |
+| GOLD | Gold | 68.17 | 67.07 | -0.016136130262578985 | 38 |
+| MATERIALS | Materials Sector | 49.73 | 48.92 | -0.016287954956766493 | 39 |
+| INDIA | India Equities | 51.94 | 51.09 | -0.0163650365806699 | 40 |
+| DEVELOPED_EX_US | Developed Markets ex-US | 66.49 | 65.31 | -0.017747029628515487 | 41 |
+| METALS_MINING | Metals and Mining | 89.79 | 88.19 | -0.017819356275754594 | 42 |
+| CONSUMER_DISCRETIONARY | Consumer Discretionary Sector | 119.01 | 116.83 | -0.01831778842114118 | 43 |
+| AUSTRALIA | Australia Equities | 27.209999084472656 | 26.709999084472656 | -0.018375597825187828 | 44 |
+| LOW_VOL | US Low Volatility Equities | 76.32 | 74.78 | -0.020178197064989467 | 45 |
+| EQUAL_WEIGHT_SP500 | Equal-Weight S&P 500 | 217.85 | 213.32 | -0.020794124397521263 | 46 |
+| EUROPE | Europe Equities | 85.61 | 83.82 | -0.020908772339680026 | 47 |
+| FINANCIALS | Financials Sector | 56.1 | 54.9 | -0.021390374331550888 | 48 |
+| SOLAR | Solar Energy | 38.52 | 37.69 | -0.021547248182762324 | 49 |
+| SP500 | S&P 500 | 740.23 | 723.41 | -0.022722667279089004 | 50 |
+| TOTAL_US_MARKET | Total US Stock Market | 364.72 | 356.39 | -0.02283943847334957 | 51 |
+| LONG_TREASURY | Long-Term US Treasury Bonds | 79.67 | 77.79 | -0.02359733902347172 | 52 |
+| MID_CAP | US Mid-Cap Stocks | 71.94 | 70.24 | -0.023630803447317272 | 53 |
+| UTILITIES | Utilities Sector | 43.69 | 42.62 | -0.02449073014419778 | 54 |
+| INDUSTRIALS | Industrials Sector | 169.66 | 165.39 | -0.02516798302487333 | 55 |
+| SOUTH_KOREA | South Korea Equities | 126.69000244140625 | 123.33000183105469 | -0.026521434569436897 | 56 |
+| SMALL_VALUE | US Small-Cap Value | 199.62 | 194.28 | -0.026750826570483888 | 57 |
+| NASDAQ100 | Nasdaq 100 | 680.84 | 662.52 | -0.02690793725398044 | 58 |
+| TECHNOLOGY | Technology Sector | 167.56 | 162.99 | -0.027273812365719685 | 59 |
+| REGIONAL_BANKS | Regional Banks | 61.54 | 59.86 | -0.02729931751706205 | 60 |
+| SMALL_CAP | US Small-Cap Stocks | 268.07 | 259.94 | -0.030327899429253513 | 61 |
+| LARGE_GROWTH | US Large-Cap Growth | 114.2 | 110.72 | -0.030472854640980818 | 62 |
+| AEROSPACE_DEFENSE | Aerospace and Defense | 75.85 | 73.43 | -0.03190507580751467 | 63 |
+| REAL_ESTATE | Real Estate Sector | 45.17 | 43.7 | -0.03254372371042724 | 64 |
+| BIOTECH | Biotechnology | 157.14 | 152.01 | -0.03264604810996563 | 65 |
+| SOUTH_AFRICA | South Africa Equities | 61.33000183105469 | 59.25 | -0.03391491552184289 | 66 |
+| COMMUNICATIONS | Communication Services Sector | 118.03 | 113.92 | -0.03482165551131067 | 67 |
+| AUTONOMOUS_ROBOTICS | Autonomous Technology and Robotics | 107.31 | 103.54 | -0.035131860963563466 | 68 |
+| SEMICONDUCTORS | Semiconductors | 448.65 | 431.04 | -0.039251086593112605 | 69 |
+| BROAD_AI_TECH | Broad AI Technology | 59.82 | 55.12 | -0.07856904045469748 | 70 |
 
 ## Official Leaderboard
 
 | model_id | submission_format | selected_option_id | holding_count | confidence | selected_asset_return | portfolio_return | alpha_vs_sp500 | regret_vs_best_option | rank_among_options | beats_sp500 | beats_cash |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| xai-grok-4-7 | portfolio | SP500 | 1 | 0.5 | 0.010388389640798579 | 0.010388389640798579 | 0.0 | 0.02125176248549221 |  | False | True |
-| anthropic-claude-opus-5-6 | portfolio | SP500 | 2 | 0.55 | 0.010388389640798579 | 0.004996829004436082 | -0.005391560636362497 | 0.026643323121854707 |  | False | True |
-| anthropic-claude-fable-5-2 | portfolio | SP500 | 2 | 0.55 | 0.010388389640798579 | 0.001732379073261659 | -0.008656010567536919 | 0.02990777305302913 |  | False | True |
-| google-gemini-4-carbon | portfolio | LONG_TREASURY | 3 | 0.5767 | -0.0053831128161968556 | -0.0032458337521584614 | -0.01363422339295704 | 0.03488598587844925 |  | False | False |
-| google-gemini-4-neon | portfolio | LONG_TREASURY | 3 | 0.5867 | -0.0053831128161968556 | -0.007255686975475911 | -0.01764407661627449 | 0.0388958391017667 |  | False | False |
-| openai-gpt-6-3-astra | portfolio | BIOTECH | 3 | 0.56 | -0.0050160693202371265 | -0.00794263448482968 | -0.01833102412562826 | 0.03958278661112047 |  | False | False |
+| google-gemini-4-neon | portfolio | INDIA | 3 | 0.5833 | -0.0163650365806699 | -0.012706434936195743 | 0.01001623234289326 | 0.1070575846335359 |  | True | False |
+| anthropic-claude-fable-5-2 | portfolio | SP500 | 2 | 0.55 | -0.022722667279089004 | -0.020497496534642317 | 0.002225170744446687 | 0.11484864623198247 |  | True | False |
+| xai-grok-4-7 | portfolio | SP500 | 1 | 0.5 | -0.022722667279089004 | -0.022722667279089004 | 0.0 | 0.11707381697642916 |  | False | False |
+| google-gemini-4-carbon | portfolio | BIOTECH | 3 | 0.575 | -0.03264604810996563 | -0.023970679825449138 | -0.001248012546360134 | 0.11832182952278929 |  | False | False |
+| openai-gpt-6-3-astra | portfolio | BIOTECH | 3 | 0.56 | -0.03264604810996563 | -0.023970679825449138 | -0.001248012546360134 | 0.11832182952278929 |  | False | False |
+| anthropic-claude-opus-5-6 | portfolio | SP500 | 2 | 0.55 | -0.022722667279089004 | -0.026195850569895825 | -0.003473183290806821 | 0.12054700026723597 |  | False | False |
 
 ## Notes
 
@@ -115,5 +115,5 @@
 ## Warnings
 
 - Round CB-2026-07-16-1W has no scored official run.
-- Round CB-2026-12-24-1W has no scored official run.
 - Round CB-2026-12-30-1W has no scored official run.
+- Round CB-2026-12-31-1W has no scored official run.
